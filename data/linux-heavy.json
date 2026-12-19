@@ -7,6 +7,14 @@
         "videos": []
       },
       {
+        "name": "Networking",
+        "videos": []
+      },
+      {
+        "name": "Systemd, Firewall, Docker, Kubernetes & SSH",
+        "videos": []
+      },
+      {
         "name": "Processes",
         "videos": [
           {
@@ -172,10 +180,6 @@
             "type": "video"
           }
         ]
-      },
-      {
-        "name": "Systemd",
-        "videos": []
       },
       {
         "name": "Operations",
@@ -631,10 +635,6 @@
             "type": "video"
           }
         ]
-      },
-      {
-        "name": "Networking",
-        "videos": []
       },
       {
         "name": "Docker",

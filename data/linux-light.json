@@ -328,6 +328,56 @@
         ]
       },
       {
+        "name": "Systemd, Firewall, Docker, Kubernetes & SSH",
+        "videos": [
+          {
+            "channel_name": "LinuxCloudHacks",
+            "name": "SystemD",
+            "channel_link": "https://www.youtube.com/@LinuxCloudHacks",
+            "link": "https://www.youtube.com/playlist?list=PLUF494I4KUvoHEw2RBakxJ6Alq-M8nBr8",
+            "minutes": "90",
+            "description": "course · 6 lessons · 1h 30m · using systemd to limit what users and services can take — resource limits on users' slices (for all users, each user or one user, freezing a slice, systemctl set-property), services a normal user runs without root (lingering, targets, starting at boot), locking down a service's network (IP accounting, allowing or denying addresses in and out, drop-in files, eBPF filters, restricting which ports it can bind, nftables integration), disk bandwidth and IOPS limits measured with fio and tried as transient units, memory explained (used, available, cache, swap, resident against virtual, overcommit and the OOM killer) before setting MemoryMax and MemoryHigh, and CPU limits on a service and on slices that group services. From 2025",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "LinuxCloudHacks",
+            "name": "Nftables Firewall",
+            "channel_link": "https://www.youtube.com/@LinuxCloudHacks",
+            "link": "https://www.youtube.com/playlist?list=PLUF494I4KUvqwDjhOoP3IFUpgEhE1OVDO",
+            "minutes": "143",
+            "description": "course · 8 lessons · 2h 23m · nftables built up rule by rule — a firewall for incoming traffic tested with netcat (tables and chains, counters, matching connections by state, anonymous and named sets, concatenations), dynamic sets, sets with timeouts and constant sets, jumping between chains and verdict maps, source NAT (why NAT exists, masquerade, regular SNAT, NAT pools, 1:1 NAT, balancing source addresses), destination NAT (redirect, DNAT to localhost, port forwarding to expose services, maps), load balancing with round-robin, weighted, random and hash distribution, Direct Server Return compared with traditional load balancing, and rate limits and meters for ICMP, SYN floods, bandwidth and connection counts. From 2023–2024",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "LinuxCloudHacks",
+            "name": "Docker Networking",
+            "channel_link": "https://www.youtube.com/@LinuxCloudHacks",
+            "link": "https://www.youtube.com/playlist?list=PLUF494I4KUvrzIVjpTAPOuLAfrfjW02_U",
+            "minutes": "70",
+            "description": "course · 4 lessons · 1h 10m · how Docker networking works underneath — network namespaces, veth pairs and bridges, how two containers on a bridge reach each other and find each other by name through Docker's DNS, how containers reach the internet through source NAT and connection tracking, publishing a port with destination NAT, and Docker Swarm's overlay network, the containers' way out through the gateway bridge, and the routing mesh that answers on every node. From 2023",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "LinuxCloudHacks",
+            "name": "Kubernetes",
+            "channel_link": "https://www.youtube.com/@LinuxCloudHacks",
+            "link": "https://www.youtube.com/playlist?list=PLUF494I4KUvrhxoXoA2GAb1LCYPTAkDRP",
+            "minutes": "242",
+            "description": "course · 11 lessons · 4h 2m · Kubernetes on your own hardware, networking first — getting around a cluster with the k9s terminal UI, how pods talk and the service types (headless, ClusterIP, external IP, NodePort, LoadBalancer) with MetalLB handing out addresses, building a dual-stack IPv4 and IPv6 cluster on Ubuntu 24.04 (preparing the OS, the container runtime, bootstrapping from a config file, the Flannel network plugin, adding worker nodes), a fully routed cluster with Calico and BGP (measured against Flannel, ECMP, MetalLB in BGP mode and the external traffic policy), Calico network policies with labels and selectors, then K3s home labs — Traefik ingress reached through a Cloudflare tunnel, MetalLB with MikroTik and ExternalDNS giving local names (Pi-hole, code-server), private access to workloads through Tailscale, three ways to put a highly available K3s cluster on the internet (a floating IP with keepalived, MetalLB, Cloudflare tunnels), and Cloudflare WARP with hostname routes for zero-trust access to private services. From 2024–2025",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "Learn Linux TV",
+            "name": "SSH for Beginners: Everything You Need to Get Started",
+            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
+            "link": "https://www.youtube.com/watch?v=YS5Zh7KExvE",
+            "minutes": "88",
+            "description": "88 min · a full beginner's course on OpenSSH — what it is and the path a connection takes across the internet, the client, the ~/.ssh folder and known_hosts (and the warning you get when a server's host key changes, which can mean a man-in-the-middle), a client config file for short host names, then password logins against key pairs: making a key, why a passphrase protects a stolen key, what someone can do with a leaked private key, copying the public key into authorized_keys the manual way and the quick way, a separate key per client, and ssh-agent. Then the server side — the sshd service, its host keys, and turning password authentication off while testing before you log out — and troubleshooting with ssh -v, the log of failed login attempts, and the permissions ~/.ssh must have. From 2020",
+            "type": "video"
+          }
+        ]
+      },
+      {
         "name": "Processes",
         "videos": [
           {
@@ -405,31 +455,8 @@
         ]
       },
       {
-        "name": "Systemd",
-        "videos": [
-          {
-            "channel_name": "LinuxCloudHacks",
-            "name": "SystemD",
-            "channel_link": "https://www.youtube.com/@LinuxCloudHacks",
-            "link": "https://www.youtube.com/playlist?list=PLUF494I4KUvoHEw2RBakxJ6Alq-M8nBr8",
-            "minutes": "90",
-            "description": "course · 6 lessons · 1h 30m · using systemd to limit what users and services can take — resource limits on users' slices (for all users, each user or one user, freezing a slice, systemctl set-property), services a normal user runs without root (lingering, targets, starting at boot), locking down a service's network (IP accounting, allowing or denying addresses in and out, drop-in files, eBPF filters, restricting which ports it can bind, nftables integration), disk bandwidth and IOPS limits measured with fio and tried as transient units, memory explained (used, available, cache, swap, resident against virtual, overcommit and the OOM killer) before setting MemoryMax and MemoryHigh, and CPU limits on a service and on slices that group services. From 2025",
-            "type": "playlist"
-          }
-        ]
-      },
-      {
         "name": "Operations",
         "videos": [
-          {
-            "channel_name": "Learn Linux TV",
-            "name": "SSH for Beginners: Everything You Need to Get Started",
-            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
-            "link": "https://www.youtube.com/watch?v=YS5Zh7KExvE",
-            "minutes": "88",
-            "description": "88 min · a full beginner's course on OpenSSH — what it is and the path a connection takes across the internet, the client, the ~/.ssh folder and known_hosts (and the warning you get when a server's host key changes, which can mean a man-in-the-middle), a client config file for short host names, then password logins against key pairs: making a key, why a passphrase protects a stolen key, what someone can do with a leaked private key, copying the public key into authorized_keys the manual way and the quick way, a separate key per client, and ssh-agent. Then the server side — the sshd service, its host keys, and turning password authentication off while testing before you log out — and troubleshooting with ssh -v, the log of failed login attempts, and the permissions ~/.ssh must have. From 2020",
-            "type": "video"
-          },
           {
             "channel_name": "Learn Linux TV",
             "name": "Linux Crash Course - Scheduling Tasks with Cron",
@@ -565,24 +592,6 @@
             "minutes": "4",
             "description": "4 min · how one thread can watch 10,000 connections — why a thread per connection wastes memory and select and poll copy and scan every descriptor on each call, and how epoll registers sockets once and wakes the process only with the ones that are ready; the reason Redis, Node.js and Go perform the way they do on Linux. From 2026",
             "type": "video"
-          },
-          {
-            "channel_name": "LinuxCloudHacks",
-            "name": "Nftables Firewall",
-            "channel_link": "https://www.youtube.com/@LinuxCloudHacks",
-            "link": "https://www.youtube.com/playlist?list=PLUF494I4KUvqwDjhOoP3IFUpgEhE1OVDO",
-            "minutes": "143",
-            "description": "course · 8 lessons · 2h 23m · nftables built up rule by rule — a firewall for incoming traffic tested with netcat (tables and chains, counters, matching connections by state, anonymous and named sets, concatenations), dynamic sets, sets with timeouts and constant sets, jumping between chains and verdict maps, source NAT (why NAT exists, masquerade, regular SNAT, NAT pools, 1:1 NAT, balancing source addresses), destination NAT (redirect, DNAT to localhost, port forwarding to expose services, maps), load balancing with round-robin, weighted, random and hash distribution, Direct Server Return compared with traditional load balancing, and rate limits and meters for ICMP, SYN floods, bandwidth and connection counts. From 2023–2024",
-            "type": "playlist"
-          },
-          {
-            "channel_name": "LinuxCloudHacks",
-            "name": "Docker Networking",
-            "channel_link": "https://www.youtube.com/@LinuxCloudHacks",
-            "link": "https://www.youtube.com/playlist?list=PLUF494I4KUvrzIVjpTAPOuLAfrfjW02_U",
-            "minutes": "70",
-            "description": "course · 4 lessons · 1h 10m · how Docker networking works underneath — network namespaces, veth pairs and bridges, how two containers on a bridge reach each other and find each other by name through Docker's DNS, how containers reach the internet through source NAT and connection tracking, publishing a port with destination NAT, and Docker Swarm's overlay network, the containers' way out through the gateway bridge, and the routing mesh that answers on every node. From 2023",
-            "type": "playlist"
           }
         ]
       }
@@ -594,15 +603,6 @@
       {
         "name": "Containers",
         "videos": [
-          {
-            "channel_name": "LinuxCloudHacks",
-            "name": "Kubernetes",
-            "channel_link": "https://www.youtube.com/@LinuxCloudHacks",
-            "link": "https://www.youtube.com/playlist?list=PLUF494I4KUvrhxoXoA2GAb1LCYPTAkDRP",
-            "minutes": "242",
-            "description": "course · 11 lessons · 4h 2m · Kubernetes on your own hardware, networking first — getting around a cluster with the k9s terminal UI, how pods talk and the service types (headless, ClusterIP, external IP, NodePort, LoadBalancer) with MetalLB handing out addresses, building a dual-stack IPv4 and IPv6 cluster on Ubuntu 24.04 (preparing the OS, the container runtime, bootstrapping from a config file, the Flannel network plugin, adding worker nodes), a fully routed cluster with Calico and BGP (measured against Flannel, ECMP, MetalLB in BGP mode and the external traffic policy), Calico network policies with labels and selectors, then K3s home labs — Traefik ingress reached through a Cloudflare tunnel, MetalLB with MikroTik and ExternalDNS giving local names (Pi-hole, code-server), private access to workloads through Tailscale, three ways to put a highly available K3s cluster on the internet (a floating IP with keepalived, MetalLB, Cloudflare tunnels), and Cloudflare WARP with hostname routes for zero-trust access to private services. From 2024–2025",
-            "type": "playlist"
-          },
           {
             "channel_name": "BashLab",
             "name": "Introduction to Namespace: UTS Namespace Explained",
