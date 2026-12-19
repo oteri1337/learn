@@ -296,6 +296,38 @@
         ]
       },
       {
+        "name": "Networking",
+        "videos": [
+          {
+            "channel_name": "Sunny Classroom",
+            "name": "OSI model and related",
+            "channel_link": "https://www.youtube.com/@sunnyclassroom24",
+            "link": "https://www.youtube.com/playlist?list=PLSNNzog5eydtQcezP4OrrLL5preHLLkGA",
+            "minutes": "48",
+            "description": "course · 7 lessons · 48 min · the OSI model’s seven layers, encapsulation and the protocol data unit at each layer, TCP against UDP, how TCP opens and closes a session, collision and broadcast domains with hubs, switches and routers, ARP, and the TCP/IP model and its suite of protocols. From 2018–2019",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "Sunny Classroom",
+            "name": "IPv4 Basics",
+            "channel_link": "https://www.youtube.com/@sunnyclassroom24",
+            "link": "https://www.youtube.com/playlist?list=PLSNNzog5eydt_plAtt3k_LYuIXrAS4aDZ",
+            "minutes": "134",
+            "description": "course · 15 lessons · 2h 14m · IP addressing from the ground up — the five classes of IPv4 addresses, converting between binary, decimal and hexadecimal, what a subnet mask does, how a computer decides whether to talk to a host directly or through a router, counting usable host IDs, subnetting (a class B network and subnetting a subnet included), VLSM worked through as a CompTIA Network+ simulation question, special and private addresses, NAT in its SNAT, DNAT, PAT and port-forwarding forms, and how DHCP hands out addresses. From 2018–2020",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "Sunny Classroom",
+            "name": "Networking Security Devices",
+            "channel_link": "https://www.youtube.com/@sunnyclassroom24",
+            "link": "https://www.youtube.com/playlist?list=PLSNNzog5eyds5VyHxsbeh6LRMVkjnvm15",
+            "minutes": "25",
+            "description": "playlist · 5 videos · 25 min · the devices that guard a network — IDS against IPS, honeynets and the DMZ, proxy servers, firewalls, and access control lists on a router. From 2018",
+            "type": "playlist"
+          }
+        ]
+      },
+      {
         "name": "Processes",
         "videos": [
           {
@@ -487,38 +519,6 @@
             "minutes": "18",
             "description": "18 min · local port forwarding: reaching a service a firewall blocks, such as a Postgres database on port 5432, through the SSH port the firewall does allow. SSH carries the traffic inside its own connection and hands it out on a port on your machine, so your client talks to localhost. Then remote port forwarding, which does the reverse and exposes a service on your machine to the far end, and the GatewayPorts setting it needs. From 2020",
             "type": "video"
-          }
-        ]
-      },
-      {
-        "name": "Networking",
-        "videos": [
-          {
-            "channel_name": "Sunny Classroom",
-            "name": "OSI model and related",
-            "channel_link": "https://www.youtube.com/@sunnyclassroom24",
-            "link": "https://www.youtube.com/playlist?list=PLSNNzog5eydtQcezP4OrrLL5preHLLkGA",
-            "minutes": "48",
-            "description": "course · 7 lessons · 48 min · the OSI model’s seven layers, encapsulation and the protocol data unit at each layer, TCP against UDP, how TCP opens and closes a session, collision and broadcast domains with hubs, switches and routers, ARP, and the TCP/IP model and its suite of protocols. From 2018–2019",
-            "type": "playlist"
-          },
-          {
-            "channel_name": "Sunny Classroom",
-            "name": "IPv4 Basics",
-            "channel_link": "https://www.youtube.com/@sunnyclassroom24",
-            "link": "https://www.youtube.com/playlist?list=PLSNNzog5eydt_plAtt3k_LYuIXrAS4aDZ",
-            "minutes": "134",
-            "description": "course · 15 lessons · 2h 14m · IP addressing from the ground up — the five classes of IPv4 addresses, converting between binary, decimal and hexadecimal, what a subnet mask does, how a computer decides whether to talk to a host directly or through a router, counting usable host IDs, subnetting (a class B network and subnetting a subnet included), VLSM worked through as a CompTIA Network+ simulation question, special and private addresses, NAT in its SNAT, DNAT, PAT and port-forwarding forms, and how DHCP hands out addresses. From 2018–2020",
-            "type": "playlist"
-          },
-          {
-            "channel_name": "Sunny Classroom",
-            "name": "Networking Security Devices",
-            "channel_link": "https://www.youtube.com/@sunnyclassroom24",
-            "link": "https://www.youtube.com/playlist?list=PLSNNzog5eyds5VyHxsbeh6LRMVkjnvm15",
-            "minutes": "25",
-            "description": "playlist · 5 videos · 25 min · the devices that guard a network — IDS against IPS, honeynets and the DMZ, proxy servers, firewalls, and access control lists on a router. From 2018",
-            "type": "playlist"
           }
         ]
       },
