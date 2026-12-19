@@ -494,6 +494,15 @@
         "name": "Containers",
         "videos": [
           {
+            "channel_name": "Network Direction",
+            "name": "Docker for Beginners: Learn Containers Step by Step",
+            "channel_link": "https://www.youtube.com/@NetworkDirection",
+            "link": "https://www.youtube.com/playlist?list=PLcW2Aeg3jC9o",
+            "minutes": "66",
+            "description": "playlist · 6 videos · 1h 06m · Docker from scratch — what containers are and why they’re used, running a first container, storage with volumes and bind mounts, container networking with the bridge, MACVLAN and IPVLAN drivers compared, writing a Dockerfile to build your own image, and Docker Compose with volumes, networks and environment variables. From 2026",
+            "type": "playlist"
+          },
+          {
             "channel_name": "LinuxCloudHacks",
             "name": "Docker Networking",
             "channel_link": "https://www.youtube.com/@LinuxCloudHacks",
@@ -509,15 +518,6 @@
             "link": "https://www.youtube.com/playlist?list=PLUF494I4KUvrhxoXoA2GAb1LCYPTAkDRP",
             "minutes": "242",
             "description": "course · 11 lessons · 4h 2m · Kubernetes on your own hardware, networking first — getting around a cluster with the k9s terminal UI, how pods talk and the service types (headless, ClusterIP, external IP, NodePort, LoadBalancer) with MetalLB handing out addresses, building a dual-stack IPv4 and IPv6 cluster on Ubuntu 24.04 (preparing the OS, the container runtime, bootstrapping from a config file, the Flannel network plugin, adding worker nodes), a fully routed cluster with Calico and BGP (measured against Flannel, ECMP, MetalLB in BGP mode and the external traffic policy), Calico network policies with labels and selectors, then K3s home labs — Traefik ingress reached through a Cloudflare tunnel, MetalLB with MikroTik and ExternalDNS giving local names (Pi-hole, code-server), private access to workloads through Tailscale, three ways to put a highly available K3s cluster on the internet (a floating IP with keepalived, MetalLB, Cloudflare tunnels), and Cloudflare WARP with hostname routes for zero-trust access to private services. From 2024–2025",
-            "type": "playlist"
-          },
-          {
-            "channel_name": "Network Direction",
-            "name": "Docker for Beginners: Learn Containers Step by Step",
-            "channel_link": "https://www.youtube.com/@NetworkDirection",
-            "link": "https://www.youtube.com/playlist?list=PLcW2Aeg3jC9o",
-            "minutes": "66",
-            "description": "playlist · 6 videos · 1h 06m · Docker from scratch — what containers are and why they’re used, running a first container, storage with volumes and bind mounts, container networking with the bridge, MACVLAN and IPVLAN drivers compared, writing a Dockerfile to build your own image, and Docker Compose with volumes, networks and environment variables. From 2026",
             "type": "playlist"
           },
           {
