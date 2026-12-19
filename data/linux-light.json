@@ -477,25 +477,16 @@
         ]
       },
       {
-        "name": "Version Control",
+        "name": "Databases",
         "videos": [
           {
-            "channel_name": "Engineer Man",
-            "name": "Git Good",
-            "channel_link": "https://www.youtube.com/@EngineerMan",
-            "link": "https://www.youtube.com/playlist?list=PLlcnQQJK8SUjuzpRx0U-VEUzhmJD7vGbO",
-            "minutes": "46",
-            "description": "playlist · 4 videos · 46 min · Git from the beginning — what it is, why you need it and how to install it, then the everyday commands (clone, remote, status, staging with add, commit, reset, push, how fetch differs from pull, branch, checkout, merge, log and diff). It goes on to working alone: going back to any earlier commit, tagging releases, trying ideas on a branch you can throw away, and keeping a central copy to deploy from. The last part is on using Git in a team. From 2021",
+            "channel_name": "Arcade Cat Academy",
+            "name": "Guide to managing databases using PostgreSQL",
+            "channel_link": "https://www.youtube.com/@ArcadeCatAcademy",
+            "link": "https://www.youtube.com/playlist?list=PLowddb-adq50rlXbwtTgsLEtPBeI733-v",
+            "minutes": "70",
+            "description": "course · 4 lessons · 1h 10m · beginner PostgreSQL management told through a fictional cat hotel — choosing how to install Postgres (a standard install with psql and pgAdmin, Docker or Docker Compose, a managed cloud service, or an easier app on a Mac); the postgres system account against the postgres database role, fixing “command not found: psql” and failed logins, peer authentication and account separation; creating group roles and users in psql and pgAdmin, granting rights, changing passwords, least privilege and giving a developer a schema; and database normalisation from the first to the fifth normal form. From 2025",
             "type": "playlist"
-          },
-          {
-            "channel_name": "CodeLucky",
-            "name": "Git Hooks Explained: Automate Your Workflow (Client-side & Server-side)",
-            "channel_link": "https://www.youtube.com/@thecodelucky",
-            "link": "https://www.youtube.com/watch?v=E936kwrsAIQ",
-            "minutes": "3",
-            "description": "3 min · what Git hooks are, where they live and how to create one, and how client-side hooks differ from server-side ones — pre-commit to stop bad code being committed, commit-msg to enforce a message format, pre-receive to protect the server, and post-receive to trigger a deployment. From 2026",
-            "type": "video"
           }
         ]
       },
@@ -766,20 +757,6 @@
         ]
       },
       {
-        "name": "Databases",
-        "videos": [
-          {
-            "channel_name": "Arcade Cat Academy",
-            "name": "Guide to managing databases using PostgreSQL",
-            "channel_link": "https://www.youtube.com/@ArcadeCatAcademy",
-            "link": "https://www.youtube.com/playlist?list=PLowddb-adq50rlXbwtTgsLEtPBeI733-v",
-            "minutes": "70",
-            "description": "course · 4 lessons · 1h 10m · beginner PostgreSQL management told through a fictional cat hotel — choosing how to install Postgres (a standard install with psql and pgAdmin, Docker or Docker Compose, a managed cloud service, or an easier app on a Mac); the postgres system account against the postgres database role, fixing “command not found: psql” and failed logins, peer authentication and account separation; creating group roles and users in psql and pgAdmin, granting rights, changing passwords, least privilege and giving a developer a schema; and database normalisation from the first to the fifth normal form. From 2025",
-            "type": "playlist"
-          }
-        ]
-      },
-      {
         "name": "Web Servers",
         "videos": [
           {
@@ -799,6 +776,29 @@
             "minutes": "530",
             "description": "playlist · 23 videos · 8h 50m · one Caddy feature per episode, every one run in Docker — the basics of a reverse proxy and serving static files, then blocking bots and IP addresses, CORS, your own TLS certificates, forward authentication, load balancing, custom error pages and logs, rate limiting, caching, mock responses, basic and API-key authentication, a file server, Prometheus and Grafana metrics, request headers and correlation IDs, a layer-4 proxy for SSH, Docker containers as upstreams, rewriting responses and country-based content with GeoIP2. Rate limiting, caching, layer 4 and GeoIP2 come from plugins rather than stock Caddy. The last video is all the episodes joined into one 4-hour course; the episodes alone come to about 4h 40m. One video is unavailable, and two episodes are both numbered 21. From 2024–2026",
             "type": "playlist"
+          }
+        ]
+      },
+      {
+        "name": "Version Control",
+        "videos": [
+          {
+            "channel_name": "Engineer Man",
+            "name": "Git Good",
+            "channel_link": "https://www.youtube.com/@EngineerMan",
+            "link": "https://www.youtube.com/playlist?list=PLlcnQQJK8SUjuzpRx0U-VEUzhmJD7vGbO",
+            "minutes": "46",
+            "description": "playlist · 4 videos · 46 min · Git from the beginning — what it is, why you need it and how to install it, then the everyday commands (clone, remote, status, staging with add, commit, reset, push, how fetch differs from pull, branch, checkout, merge, log and diff). It goes on to working alone: going back to any earlier commit, tagging releases, trying ideas on a branch you can throw away, and keeping a central copy to deploy from. The last part is on using Git in a team. From 2021",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "CodeLucky",
+            "name": "Git Hooks Explained: Automate Your Workflow (Client-side & Server-side)",
+            "channel_link": "https://www.youtube.com/@thecodelucky",
+            "link": "https://www.youtube.com/watch?v=E936kwrsAIQ",
+            "minutes": "3",
+            "description": "3 min · what Git hooks are, where they live and how to create one, and how client-side hooks differ from server-side ones — pre-commit to stop bad code being committed, commit-msg to enforce a message format, pre-receive to protect the server, and post-receive to trigger a deployment. From 2026",
+            "type": "video"
           }
         ]
       },
