@@ -292,6 +292,33 @@
             "minutes": "18",
             "description": "18 min · a slow machine with a low CPU: why I/O wait is the bottleneck to look at, and how to find which disk and process causes it. From 2025",
             "type": "video"
+          },
+          {
+            "channel_name": "Learn Linux TV",
+            "name": "SSH for Beginners: Everything You Need to Get Started",
+            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
+            "link": "https://www.youtube.com/watch?v=YS5Zh7KExvE",
+            "minutes": "88",
+            "description": "88 min · a full beginner's course on OpenSSH — what it is and the path a connection takes across the internet, the client, the ~/.ssh folder and known_hosts (and the warning you get when a server's host key changes, which can mean a man-in-the-middle), a client config file for short host names, then password logins against key pairs: making a key, why a passphrase protects a stolen key, what someone can do with a leaked private key, copying the public key into authorized_keys the manual way and the quick way, a separate key per client, and ssh-agent. Then the server side — the sshd service, its host keys, and turning password authentication off while testing before you log out — and troubleshooting with ssh -v, the log of failed login attempts, and the permissions ~/.ssh must have. From 2020",
+            "type": "video"
+          },
+          {
+            "channel_name": "Learn Linux TV",
+            "name": "Linux Crash Course - Scheduling Tasks with Cron",
+            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
+            "link": "https://www.youtube.com/watch?v=7cbP7fzn0D8",
+            "minutes": "19",
+            "description": "19 min · scheduling commands with cron — editing a crontab with crontab -e, the five time fields (minute, hour, day of month, month, day of week) and what an asterisk means, always giving the full path to the script, running jobs as root or as a purpose-made user such as www-data with crontab -u, listing a user's jobs with crontab -l, and building the line with crontabgenerator.org. From 2021",
+            "type": "video"
+          },
+          {
+            "channel_name": "Codegiz — Built by Claude AI",
+            "name": "Zsh Shell Tutorial #24: Automate with cron & launchd",
+            "channel_link": "https://www.youtube.com/@codegiz",
+            "link": "https://www.youtube.com/watch?v=BQOxVGnYVxU&t=461s",
+            "minutes": "13",
+            "description": "13 min · part 24 of a Zsh shell series, on scheduling jobs. It covers cron syntax and managing a crontab, with a live cron job firing, then common cron patterns and shortcuts. On macOS it moves to launchd, scheduling a job with a plist agent. The link opens at 7:41, where the launchd part begins. The code is at github.com/GoCelesteAI/zsh_scheduling_tasks. From 2026",
+            "type": "video"
           }
         ]
       },
@@ -428,7 +455,7 @@
         ]
       },
       {
-        "name": "Linux Networking & Processes",
+        "name": "Linux Networking",
         "videos": [
           {
             "channel_name": "Awesome Linux",
@@ -458,24 +485,6 @@
             "type": "video"
           },
           {
-            "channel_name": "Learn Linux TV",
-            "name": "SSH for Beginners: Everything You Need to Get Started",
-            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
-            "link": "https://www.youtube.com/watch?v=YS5Zh7KExvE",
-            "minutes": "88",
-            "description": "88 min · a full beginner's course on OpenSSH — what it is and the path a connection takes across the internet, the client, the ~/.ssh folder and known_hosts (and the warning you get when a server's host key changes, which can mean a man-in-the-middle), a client config file for short host names, then password logins against key pairs: making a key, why a passphrase protects a stolen key, what someone can do with a leaked private key, copying the public key into authorized_keys the manual way and the quick way, a separate key per client, and ssh-agent. Then the server side — the sshd service, its host keys, and turning password authentication off while testing before you log out — and troubleshooting with ssh -v, the log of failed login attempts, and the permissions ~/.ssh must have. From 2020",
-            "type": "video"
-          },
-          {
-            "channel_name": "Learn Linux TV",
-            "name": "Linux Crash Course - Scheduling Tasks with Cron",
-            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
-            "link": "https://www.youtube.com/watch?v=7cbP7fzn0D8",
-            "minutes": "19",
-            "description": "19 min · scheduling commands with cron — editing a crontab with crontab -e, the five time fields (minute, hour, day of month, month, day of week) and what an asterisk means, always giving the full path to the script, running jobs as root or as a purpose-made user such as www-data with crontab -u, listing a user's jobs with crontab -l, and building the line with crontabgenerator.org. From 2021",
-            "type": "video"
-          },
-          {
             "channel_name": "LinuxCloudHacks",
             "name": "Nftables Firewall",
             "channel_link": "https://www.youtube.com/@LinuxCloudHacks",
@@ -483,15 +492,6 @@
             "minutes": "143",
             "description": "course · 8 lessons · 2h 23m · nftables built up rule by rule — a firewall for incoming traffic tested with netcat (tables and chains, counters, matching connections by state, anonymous and named sets, concatenations), dynamic sets, sets with timeouts and constant sets, jumping between chains and verdict maps, source NAT (why NAT exists, masquerade, regular SNAT, NAT pools, 1:1 NAT, balancing source addresses), destination NAT (redirect, DNAT to localhost, port forwarding to expose services, maps), load balancing with round-robin, weighted, random and hash distribution, Direct Server Return compared with traditional load balancing, and rate limits and meters for ICMP, SYN floods, bandwidth and connection counts. From 2023–2024",
             "type": "playlist"
-          },
-          {
-            "channel_name": "Codegiz — Built by Claude AI",
-            "name": "Zsh Shell Tutorial #24: Automate with cron & launchd",
-            "channel_link": "https://www.youtube.com/@codegiz",
-            "link": "https://www.youtube.com/watch?v=BQOxVGnYVxU&t=461s",
-            "minutes": "13",
-            "description": "13 min · part 24 of a Zsh shell series, on scheduling jobs. It covers cron syntax and managing a crontab, with a live cron job firing, then common cron patterns and shortcuts. On macOS it moves to launchd, scheduling a job with a plist agent. The link opens at 7:41, where the launchd part begins. The code is at github.com/GoCelesteAI/zsh_scheduling_tasks. From 2026",
-            "type": "video"
           }
         ]
       },
