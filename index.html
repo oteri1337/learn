@@ -65,7 +65,7 @@ body {
 
 .landing {
   width: 100%;
-  max-width: 640px; /* room for two cards a row */
+  max-width: 420px; /* one column of cards */
 }
 
 h1 {
@@ -80,12 +80,8 @@ h1 {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 14px;
-}
-/* narrower screens: every card takes the full width */
-@media (max-width: 560px) {
-  .grid { grid-template-columns: 1fr; }
 }
 
 .card {
@@ -125,6 +121,34 @@ h1 {
   font: 600 18px/1.2 var(--sans);
   letter-spacing: -.01em;
 }
+/* Same ring as the course page's top bar. Blank until the progress is worked out. */
+.ring {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  flex: none;
+  margin-left: auto;
+  visibility: hidden;
+}
+.ring.ready { visibility: visible; }
+.ring svg { width: 40px; height: 40px; display: block; transform: rotate(-90deg); }
+.ring circle { fill: none; stroke-width: 3.5; }
+.ring-track { stroke: var(--rule); }
+.ring-fill {
+  stroke: var(--ink-soft);
+  stroke-linecap: round;
+  stroke-dasharray: 103.67;
+  stroke-dashoffset: 103.67;
+}
+.ring.zero .ring-fill { stroke: none; } /* a round cap would leave a dot at 0% */
+.ring-pct {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font: 500 10px/1 var(--mono);
+  color: var(--ink-soft);
+}
 .card-desc {
   font: 400 13px/1.45 var(--mono);
   color: var(--ink-soft);
@@ -140,14 +164,6 @@ h1 {
 @media (max-width: 500px) {
   h1 { font-size: 32px; }
 }
-.foot {
-  margin-top: 40px;
-  text-align: center;
-  font: 400 12px/1.4 var(--mono);
-  color: var(--ghost);
-}
-.foot a { color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid var(--rule); }
-.foot a:hover { color: var(--accent); border-color: var(--accent); }
 </style>
 
 </head>
@@ -168,34 +184,106 @@ h1 {
 <!--      <span class="card-desc">Gain clarity on Linux Commands</span>-->
 <!--    </a>-->
 
-  <a class="card" href="linux.html">
-    <span class="card-head"><svg class="card-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#1a1a18"/><rect x=".75" y=".75" width="30.5" height="30.5" rx="7.25" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/><path d="M16 5.25c-3 0-4.75 2.4-4.75 5.4 0 1.6.3 2.6-.8 4.1-1.6 2.1-2.5 4.3-2.5 6.6 0 2.9 3.2 4.4 8.05 4.4s8.05-1.5 8.05-4.4c0-2.3-.9-4.5-2.5-6.6-1.1-1.5-.8-2.5-.8-4.1 0-3-1.75-5.4-4.75-5.4z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><ellipse cx="16" cy="19.6" rx="3.5" ry="4.5" fill="#fff"/><circle cx="14.35" cy="9.9" r="1.15" fill="#fff"/><circle cx="17.65" cy="9.9" r="1.15" fill="#fff"/><path d="M14.5 12.4h3l-1.5 1.7z" fill="#e07a6b" stroke="#e07a6b" stroke-width="1" stroke-linejoin="round"/><path d="M9.6 26.2h4.2M18.2 26.2h4.2" stroke="#e07a6b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="card-name">Linux</span></span>
+  <a class="card" href="linux.html" data-key="infra-board-v4" data-light="data/linux-light.json" data-heavy="data/linux-heavy.json">
+    <span class="card-head"><svg class="card-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#1a1a18"/><rect x=".75" y=".75" width="30.5" height="30.5" rx="7.25" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/><path d="M16 5.25c-3 0-4.75 2.4-4.75 5.4 0 1.6.3 2.6-.8 4.1-1.6 2.1-2.5 4.3-2.5 6.6 0 2.9 3.2 4.4 8.05 4.4s8.05-1.5 8.05-4.4c0-2.3-.9-4.5-2.5-6.6-1.1-1.5-.8-2.5-.8-4.1 0-3-1.75-5.4-4.75-5.4z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><ellipse cx="16" cy="19.6" rx="3.5" ry="4.5" fill="#fff"/><circle cx="14.35" cy="9.9" r="1.15" fill="#fff"/><circle cx="17.65" cy="9.9" r="1.15" fill="#fff"/><path d="M14.5 12.4h3l-1.5 1.7z" fill="#e07a6b" stroke="#e07a6b" stroke-width="1" stroke-linejoin="round"/><path d="M9.6 26.2h4.2M18.2 26.2h4.2" stroke="#e07a6b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="card-name">Linux</span><span class="ring" role="img"><svg viewBox="0 0 40 40" aria-hidden="true"><circle class="ring-track" cx="20" cy="20" r="16.5"/><circle class="ring-fill" cx="20" cy="20" r="16.5"/></svg><span class="ring-pct"></span></span></span>
 <!--      <span class="card-desc">Gain clarity on how Linux Works</span>-->
   </a>
 
-  <a class="card" href="cryptography.html">
-    <span class="card-head"><svg class="card-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#1a1a18"/><rect x=".75" y=".75" width="30.5" height="30.5" rx="7.25" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/><g fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 14.5v-3a5 5 0 0 1 10 0v3"/><rect x="8.5" y="14.5" width="15" height="11" rx="2"/><path d="M16 19v2.5" stroke="#e07a6b"/></g></svg><span class="card-name">Cryptography</span></span>
+  <a class="card" href="cryptography.html" data-key="crypto-board-v1" data-light="data/cryptography-light.json" data-heavy="data/cryptography-heavy.json">
+    <span class="card-head"><svg class="card-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#1a1a18"/><rect x=".75" y=".75" width="30.5" height="30.5" rx="7.25" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/><g fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 14.5v-3a5 5 0 0 1 10 0v3"/><rect x="8.5" y="14.5" width="15" height="11" rx="2"/><path d="M16 19v2.5" stroke="#e07a6b"/></g></svg><span class="card-name">Cryptography</span><span class="ring" role="img"><svg viewBox="0 0 40 40" aria-hidden="true"><circle class="ring-track" cx="20" cy="20" r="16.5"/><circle class="ring-fill" cx="20" cy="20" r="16.5"/></svg><span class="ring-pct"></span></span></span>
   </a>
 
-  <a class="card" href="electronics-digital.html">
-    <span class="card-head"><svg class="card-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#1a1a18"/><rect x=".75" y=".75" width="30.5" height="30.5" rx="7.25" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/><g fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19h4.5v-9h6.5v9h6.5v-9H27"/><path d="M13 25h6" stroke="#e07a6b"/></g></svg><span class="card-name">Digital Electronics</span></span>
+  <a class="card" href="electronics-digital.html" data-key="alu-board-v1" data-light="data/electronics-digital.json">
+    <span class="card-head"><svg class="card-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#1a1a18"/><rect x=".75" y=".75" width="30.5" height="30.5" rx="7.25" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/><g fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19h4.5v-9h6.5v9h6.5v-9H27"/><path d="M13 25h6" stroke="#e07a6b"/></g></svg><span class="card-name">Digital Electronics</span><span class="ring" role="img"><svg viewBox="0 0 40 40" aria-hidden="true"><circle class="ring-track" cx="20" cy="20" r="16.5"/><circle class="ring-fill" cx="20" cy="20" r="16.5"/></svg><span class="ring-pct"></span></span></span>
 <!--      <span class="card-desc">Gain clarity on how an arithmetic logic unit works, from logic gates and adders to multipliers and floating point</span>-->
   </a>
 
-  <a class="card" href="electronics-analog.html">
-    <span class="card-head"><svg class="card-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#1a1a18"/><rect x=".75" y=".75" width="30.5" height="30.5" rx="7.25" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/><g fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 14c2.2-6 4.4-6 6.6 0s4.4 6 6.6 0 4.4-6 6.6 0"/><path d="M13 25h6" stroke="#e07a6b"/></g></svg><span class="card-name">Analog Electronics</span></span>
+  <a class="card" href="electronics-analog.html" data-key="analog-board-v1" data-light="data/electronics-analog.json">
+    <span class="card-head"><svg class="card-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#1a1a18"/><rect x=".75" y=".75" width="30.5" height="30.5" rx="7.25" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/><g fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 14c2.2-6 4.4-6 6.6 0s4.4 6 6.6 0 4.4-6 6.6 0"/><path d="M13 25h6" stroke="#e07a6b"/></g></svg><span class="card-name">Analog Electronics</span><span class="ring" role="img"><svg viewBox="0 0 40 40" aria-hidden="true"><circle class="ring-track" cx="20" cy="20" r="16.5"/><circle class="ring-fill" cx="20" cy="20" r="16.5"/></svg><span class="ring-pct"></span></span></span>
 <!--      <span class="card-desc">Gain clarity on how a radio works, from signals and modulation to oscillators, filters and amplifiers</span>-->
   </a>
 
-  <a class="card" href="computer-systems.html">
-    <span class="card-head"><svg class="card-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#1a1a18"/><rect x=".75" y=".75" width="30.5" height="30.5" rx="7.25" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/><g fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="10" width="12" height="12" rx="2"/><path d="M13.5 6v4M18.5 6v4M13.5 22v4M18.5 22v4M6 13.5h4M6 18.5h4M22 13.5h4M22 18.5h4"/></g><rect x="14" y="14" width="4" height="4" rx=".75" fill="#e07a6b"/></svg><span class="card-name">Computer Systems</span></span>
+  <a class="card" href="computer-systems.html" data-key="systems-board-v1" data-light="data/computer-systems.json">
+    <span class="card-head"><svg class="card-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#1a1a18"/><rect x=".75" y=".75" width="30.5" height="30.5" rx="7.25" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/><g fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="10" width="12" height="12" rx="2"/><path d="M13.5 6v4M18.5 6v4M13.5 22v4M18.5 22v4M6 13.5h4M6 18.5h4M22 13.5h4M22 18.5h4"/></g><rect x="14" y="14" width="4" height="4" rx=".75" fill="#e07a6b"/></svg><span class="card-name">Computer Systems</span><span class="ring" role="img"><svg viewBox="0 0 40 40" aria-hidden="true"><circle class="ring-track" cx="20" cy="20" r="16.5"/><circle class="ring-fill" cx="20" cy="20" r="16.5"/></svg><span class="ring-pct"></span></span></span>
 <!--      <span class="card-desc">Gain clarity on how code runs on hardware, from bits and the call stack to compilers, GPUs and training AI models</span>-->
   </a>
 
   </div>
-
-  <p class="foot">part of <a href="https://oteri1337.github.io/clarity/">Clarity</a></p>
 </div>
+
+<script>
+(() => {
+"use strict";
+
+/* Each card shows the same percentage as its course page's ring: minutes ticked off over all the minutes in Light.
+   Heavy is extra, so it never counts. Read only: the course pages do all the saving. */
+const CIRC = 2 * Math.PI * 16.5;
+const LINUX_KEY = "infra-board-v4";
+const CRYPTO_KEY = "crypto-board-v1";
+
+const getJson = url => fetch(url, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(url); return r.json(); });
+const ticksOf = key => { try { return JSON.parse(localStorage.getItem(key)) || {}; } catch (e) { return {}; } };
+const visited = key => { try { return localStorage.getItem(key) !== null; } catch (e) { return false; } };
+const slugOf = id => id.slice(id.indexOf(":") + 1);
+
+/* a course file as rows, with the ids the course pages save ticks under */
+const rowsOf = course => Object.entries(course).filter(([k]) => /^\d+$/.test(k)).flatMap(([k, ch]) =>
+    (ch.sections || []).flatMap(sec => sec.videos.map(v => ({
+        id: "ch" + k + ":" + v.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40),
+        mins: +v.minutes || 0
+    }))));
+
+function percent(key, light, heavy) {
+    const ticks = ticksOf(key);
+    const ids = new Set([...light, ...heavy].map(r => r.id));
+    const done = new Set([...ids].filter(id => ticks[id]));
+
+    /* a video that moved to another chapter keeps its tick, as on the course page */
+    const bySlug = new Map();
+    ids.forEach(id => bySlug.set(slugOf(id), [...(bySlug.get(slugOf(id)) || []), id]));
+    for (const id of Object.keys(ticks)) {
+        const to = ids.has(id) ? [] : bySlug.get(slugOf(id)) || [];
+        if (to.length === 1) done.add(to[0]);
+    }
+    /* before its first visit, Cryptography starts from the ticks its videos had on the Linux page */
+    if (key === CRYPTO_KEY && !visited(key)) {
+        const linux = ticksOf(LINUX_KEY);
+        const ticked = new Set(Object.keys(linux).filter(id => linux[id]).map(slugOf));
+        ids.forEach(id => { if (ticked.has(slugOf(id))) done.add(id); });
+    }
+
+    const sum = rows => rows.reduce((a, r) => a + r.mins, 0);
+    const total = sum(light);
+    return total ? Math.round(sum(light.filter(r => done.has(r.id))) / total * 100) : 0;
+}
+
+const cards = [...document.querySelectorAll(".card[data-key]")].map(el => ({ el, key: el.dataset.key, light: null, heavy: [] }));
+
+function paint(card) {
+    if (!card.light) return;
+    const pct = percent(card.key, card.light, card.heavy);
+    const ring = card.el.querySelector(".ring");
+    ring.querySelector(".ring-pct").textContent = pct + "%";
+    ring.querySelector(".ring-fill").style.strokeDashoffset = CIRC * (1 - pct / 100);
+    ring.setAttribute("aria-label", pct + "% complete");
+    ring.classList.toggle("zero", pct === 0);
+    ring.classList.add("ready");
+}
+
+cards.forEach(card => {
+    const { light, heavy } = card.el.dataset;
+    Promise.all([getJson(light), heavy ? getJson(heavy).catch(() => ({})) : {}]).then(([l, h]) => {
+        card.light = rowsOf(l);
+        card.heavy = rowsOf(h);
+        paint(card);
+    }).catch(() => {}); /* no data, no ring: the card still opens the course */
+});
+
+/* coming back from a course, or ticking one in another tab */
+addEventListener("pageshow", e => { if (e.persisted) cards.forEach(paint); });
+addEventListener("storage", () => cards.forEach(paint));
+})();
+</script>
 
 </body>
 </html>
