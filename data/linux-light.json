@@ -494,15 +494,6 @@
         "name": "Containers",
         "videos": [
           {
-            "channel_name": "Network Direction",
-            "name": "Docker for Beginners: Learn Containers Step by Step",
-            "channel_link": "https://www.youtube.com/@NetworkDirection",
-            "link": "https://www.youtube.com/playlist?list=PLcW2Aeg3jC9o",
-            "minutes": "66",
-            "description": "playlist · 6 videos · 1h 06m · Docker from scratch — what containers are and why they’re used, running a first container, storage with volumes and bind mounts, container networking with the bridge, MACVLAN and IPVLAN drivers compared, writing a Dockerfile to build your own image, and Docker Compose with volumes, networks and environment variables. From 2026",
-            "type": "playlist"
-          },
-          {
             "channel_name": "LinuxCloudHacks",
             "name": "Docker Networking",
             "channel_link": "https://www.youtube.com/@LinuxCloudHacks",
@@ -518,6 +509,33 @@
             "link": "https://www.youtube.com/playlist?list=PLUF494I4KUvrhxoXoA2GAb1LCYPTAkDRP",
             "minutes": "242",
             "description": "course · 11 lessons · 4h 2m · Kubernetes on your own hardware, networking first — getting around a cluster with the k9s terminal UI, how pods talk and the service types (headless, ClusterIP, external IP, NodePort, LoadBalancer) with MetalLB handing out addresses, building a dual-stack IPv4 and IPv6 cluster on Ubuntu 24.04 (preparing the OS, the container runtime, bootstrapping from a config file, the Flannel network plugin, adding worker nodes), a fully routed cluster with Calico and BGP (measured against Flannel, ECMP, MetalLB in BGP mode and the external traffic policy), Calico network policies with labels and selectors, then K3s home labs — Traefik ingress reached through a Cloudflare tunnel, MetalLB with MikroTik and ExternalDNS giving local names (Pi-hole, code-server), private access to workloads through Tailscale, three ways to put a highly available K3s cluster on the internet (a floating IP with keepalived, MetalLB, Cloudflare tunnels), and Cloudflare WARP with hostname routes for zero-trust access to private services. From 2024–2025",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "Network Direction",
+            "name": "Docker for Beginners: Learn Containers Step by Step",
+            "channel_link": "https://www.youtube.com/@NetworkDirection",
+            "link": "https://www.youtube.com/playlist?list=PLcW2Aeg3jC9o",
+            "minutes": "66",
+            "description": "playlist · 6 videos · 1h 06m · Docker from scratch — what containers are and why they’re used, running a first container, storage with volumes and bind mounts, container networking with the bridge, MACVLAN and IPVLAN drivers compared, writing a Dockerfile to build your own image, and Docker Compose with volumes, networks and environment variables. From 2026",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "Datadog",
+            "name": "Container Security Fundamentals - Datadog",
+            "channel_link": "https://www.youtube.com/@DatadogHQ",
+            "link": "https://www.youtube.com/playlist?list=PLyPJCkaAbecPfbYCQ9l0X0oO3NvmDIgAo",
+            "minutes": "52",
+            "description": "playlist · 8 videos · 52 min · Datadog's container security series in order, saved into one playlist by Jansen du Plessis — containers as ordinary processes, then the mount, PID, network and user namespaces one at a time, capabilities in two parts (what they are, then dropping Docker's default ones to harden a container), and cgroups limiting what a container can use. From 2023",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "Hack the Clown",
+            "name": "Container Security",
+            "channel_link": "https://www.youtube.com/@hacktheclown",
+            "link": "https://www.youtube.com/playlist?list=PL08nYpWQJ_zNqguHA3G_Nolk3g269YUwW",
+            "minutes": "87",
+            "description": "playlist · 19 videos · 1h 27m · short demos, most under five minutes — containers as ordinary Linux processes, what root cannot do on its own and the capabilities its power is split into, each namespace in turn (PID, user, network, mount, IPC and time), cgroups limiting CPU and containing a fork bomb, why a container given every capability still could not escape, runc and containerd underneath Docker, the veth pairs and docker0 bridge behind container networking, the idea behind rootless Docker, Podman as a rootless and daemonless alternative to Docker, five Docker security myths — read-only containers and a mounted Docker socket among them — and sandboxing an AI coding agent in Docker. Also covers Podman and rootless Docker. Three entries are private, and it runs newest first. From 2026, and still being added to",
             "type": "playlist"
           },
           {
@@ -699,24 +717,6 @@
             "minutes": "4",
             "description": "4 min · part 9 of Datadog’s container security series: mandatory access control, which still restricts a process running as root — AppArmor on Debian and Ubuntu against SELinux on Red Hat, aa-status listing the installed profiles, Docker putting every container under its docker-default profile (built for compatibility rather than strictness), and a one-rule custom profile that stops root inside a container from writing to /etc. From 2023",
             "type": "video"
-          },
-          {
-            "channel_name": "Datadog",
-            "name": "Container Security Fundamentals - Datadog",
-            "channel_link": "https://www.youtube.com/@DatadogHQ",
-            "link": "https://www.youtube.com/playlist?list=PLyPJCkaAbecPfbYCQ9l0X0oO3NvmDIgAo",
-            "minutes": "52",
-            "description": "playlist · 8 videos · 52 min · Datadog's container security series in order, saved into one playlist by Jansen du Plessis — containers as ordinary processes, then the mount, PID, network and user namespaces one at a time, capabilities in two parts (what they are, then dropping Docker's default ones to harden a container), and cgroups limiting what a container can use. From 2023",
-            "type": "playlist"
-          },
-          {
-            "channel_name": "Hack the Clown",
-            "name": "Container Security",
-            "channel_link": "https://www.youtube.com/@hacktheclown",
-            "link": "https://www.youtube.com/playlist?list=PL08nYpWQJ_zNqguHA3G_Nolk3g269YUwW",
-            "minutes": "87",
-            "description": "playlist · 19 videos · 1h 27m · short demos, most under five minutes — containers as ordinary Linux processes, what root cannot do on its own and the capabilities its power is split into, each namespace in turn (PID, user, network, mount, IPC and time), cgroups limiting CPU and containing a fork bomb, why a container given every capability still could not escape, runc and containerd underneath Docker, the veth pairs and docker0 bridge behind container networking, the idea behind rootless Docker, Podman as a rootless and daemonless alternative to Docker, five Docker security myths — read-only containers and a mounted Docker socket among them — and sandboxing an AI coding agent in Docker. Also covers Podman and rootless Docker. Three entries are private, and it runs newest first. From 2026, and still being added to",
-            "type": "playlist"
           },
           {
             "channel_name": "theurbanpenguin",
