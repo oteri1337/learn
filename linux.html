@@ -231,13 +231,17 @@ a.by{color:var(--ghost);text-decoration:none}
 .sec.collapsed ul{display:none}
 .sec.collapsed h3{margin-bottom:0}
 .sec.collapsed:not(:last-child){margin-bottom:20px}
-/* a closed section shows just its number and progress */
-.sec.collapsed .sec-sep,
-.sec.collapsed .sec-time,
+/* a closed section shows just its number, short name, time and progress */
 .sec.collapsed .sec-name{display:none}
 .sec.collapsed .sec-n{margin-bottom:0}
 .sec-short{display:none}
 .sec.collapsed .sec-short{display:inline} /* "Section 1 - Access Control": the name's first two words, only when closed */
+/* phones: a closed section's time goes under its name, so it never splits in two */
+@media (max-width:480px){
+    .sec.collapsed .sec-n{line-height:1.35}
+    .sec.collapsed .sec-sep{display:none}
+    .sec.collapsed .sec-time{display:block}
+}
 
 ul{list-style:none;margin:0;padding:0}
 li{
@@ -650,10 +654,11 @@ function render(light, heavy) {
             for (let si = 0; si < chHeavy.sections.length; si++) {
                 const sec = chHeavy.sections[si];
                 const sNum = si + 1;
-                let rowsHtml = "";
+                let rowsHtml = "", secSecs = 0;
                 chItems += sec.videos.length;
                 for (const v of sec.videos) {
                     const secs = (+v.minutes || 0) * 60;
+                    secSecs += secs;
                     const tag = v.type === "playlist" ? "p" + (++hp) : "v" + (++hv);
                     const id = slug(chId, v.name);
                     const byHtml = v.channel_name
@@ -671,9 +676,10 @@ function render(light, heavy) {
                             </div>
                         </li>`;
                 }
+                const secTime = secSecs ? `<span class="sec-sep"> · </span><span class="sec-time">${hhmm(secSecs)}</span>` : "";
                 bodyHtml += `
                     <div class="sec" data-key="g:${chId}/${esc(sec.name)}">
-                        <h3><button class="sec-toggle" type="button" aria-expanded="true" aria-controls="${chId}-read-s${sNum}"><span class="ch-caret sec-caret" aria-hidden="true"></span><span class="sec-n">Section ${sNum}${shortName(sec.name)}</span><span class="sec-name">${esc(sec.name)}</span>${SEC_RING}</button></h3>
+                        <h3><button class="sec-toggle" type="button" aria-expanded="true" aria-controls="${chId}-read-s${sNum}"><span class="ch-caret sec-caret" aria-hidden="true"></span><span class="sec-n">Section ${sNum}${shortName(sec.name)}${secTime}</span><span class="sec-name">${esc(sec.name)}</span>${SEC_RING}</button></h3>
                         <ul id="${chId}-read-s${sNum}">${rowsHtml}</ul>
                     </div>`;
             }

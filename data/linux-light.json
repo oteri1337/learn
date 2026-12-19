@@ -328,7 +328,7 @@
         ]
       },
       {
-        "name": "Systemd, Firewall, Docker, Kubernetes & SSH",
+        "name": "Systemd, Processes, Networking, SSH & Scheduling",
         "videos": [
           {
             "channel_name": "LinuxCloudHacks",
@@ -349,24 +349,6 @@
             "type": "playlist"
           },
           {
-            "channel_name": "LinuxCloudHacks",
-            "name": "Docker Networking",
-            "channel_link": "https://www.youtube.com/@LinuxCloudHacks",
-            "link": "https://www.youtube.com/playlist?list=PLUF494I4KUvrzIVjpTAPOuLAfrfjW02_U",
-            "minutes": "70",
-            "description": "course · 4 lessons · 1h 10m · how Docker networking works underneath — network namespaces, veth pairs and bridges, how two containers on a bridge reach each other and find each other by name through Docker's DNS, how containers reach the internet through source NAT and connection tracking, publishing a port with destination NAT, and Docker Swarm's overlay network, the containers' way out through the gateway bridge, and the routing mesh that answers on every node. From 2023",
-            "type": "playlist"
-          },
-          {
-            "channel_name": "LinuxCloudHacks",
-            "name": "Kubernetes",
-            "channel_link": "https://www.youtube.com/@LinuxCloudHacks",
-            "link": "https://www.youtube.com/playlist?list=PLUF494I4KUvrhxoXoA2GAb1LCYPTAkDRP",
-            "minutes": "242",
-            "description": "course · 11 lessons · 4h 2m · Kubernetes on your own hardware, networking first — getting around a cluster with the k9s terminal UI, how pods talk and the service types (headless, ClusterIP, external IP, NodePort, LoadBalancer) with MetalLB handing out addresses, building a dual-stack IPv4 and IPv6 cluster on Ubuntu 24.04 (preparing the OS, the container runtime, bootstrapping from a config file, the Flannel network plugin, adding worker nodes), a fully routed cluster with Calico and BGP (measured against Flannel, ECMP, MetalLB in BGP mode and the external traffic policy), Calico network policies with labels and selectors, then K3s home labs — Traefik ingress reached through a Cloudflare tunnel, MetalLB with MikroTik and ExternalDNS giving local names (Pi-hole, code-server), private access to workloads through Tailscale, three ways to put a highly available K3s cluster on the internet (a floating IP with keepalived, MetalLB, Cloudflare tunnels), and Cloudflare WARP with hostname routes for zero-trust access to private services. From 2024–2025",
-            "type": "playlist"
-          },
-          {
             "channel_name": "Learn Linux TV",
             "name": "SSH for Beginners: Everything You Need to Get Started",
             "channel_link": "https://www.youtube.com/@LearnLinuxTV",
@@ -374,12 +356,61 @@
             "minutes": "88",
             "description": "88 min · a full beginner's course on OpenSSH — what it is and the path a connection takes across the internet, the client, the ~/.ssh folder and known_hosts (and the warning you get when a server's host key changes, which can mean a man-in-the-middle), a client config file for short host names, then password logins against key pairs: making a key, why a passphrase protects a stolen key, what someone can do with a leaked private key, copying the public key into authorized_keys the manual way and the quick way, a separate key per client, and ssh-agent. Then the server side — the sshd service, its host keys, and turning password authentication off while testing before you log out — and troubleshooting with ssh -v, the log of failed login attempts, and the permissions ~/.ssh must have. From 2020",
             "type": "video"
-          }
-        ]
-      },
-      {
-        "name": "Processes",
-        "videos": [
+          },
+          {
+            "channel_name": "Learn Linux TV",
+            "name": "Linux Crash Course - Scheduling Tasks with Cron",
+            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
+            "link": "https://www.youtube.com/watch?v=7cbP7fzn0D8",
+            "minutes": "19",
+            "description": "19 min · scheduling commands with cron — editing a crontab with crontab -e, the five time fields (minute, hour, day of month, month, day of week) and what an asterisk means, always giving the full path to the script, running jobs as root or as a purpose-made user such as www-data with crontab -u, listing a user's jobs with crontab -l, and building the line with crontabgenerator.org. From 2021",
+            "type": "video"
+          },
+          {
+            "channel_name": "Learn Linux TV",
+            "name": "Automate Your Tasks with systemd Timers: A Step-by-Step Guide",
+            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
+            "link": "https://www.youtube.com/watch?v=n6BuUgkZ5T0",
+            "minutes": "33",
+            "description": "33 min · systemd timers as an alternative to cron. It covers how they differ: they need systemd, can run a job the machine was switched off for, and give finer control. Then it builds an example that sends a weather report to every logged-in user with wall and curl wttr.in. That starts with a service unit in /etc/systemd/system that waits for network-online.target, with its ExecStart wrapped in /bin/sh -c because a service doesn't get a full shell. Next come daemon-reload and a matching .timer unit with OnCalendar=Mon..Fri 10:00 and WantedBy=timers.target. It explains the difference between enabling a timer, which arms it at boot, and starting it, which starts the countdown now. After that: Persistent=true to catch up on missed runs, and OnBootSec to delay the first run after a boot. It shows the OnCalendar format (day of week, date and time, with * wildcards) through yearly, monthly, daily and every-minute schedules. Last, it combines OnBootSec with OnUnitActiveSec to repeat a job every few minutes. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Codegiz — Built by Claude AI",
+            "name": "Zsh Shell Tutorial #24: Automate with cron & launchd",
+            "channel_link": "https://www.youtube.com/@codegiz",
+            "link": "https://www.youtube.com/watch?v=BQOxVGnYVxU&t=461s",
+            "minutes": "13",
+            "description": "13 min · part 24 of a Zsh shell series, on scheduling jobs. It covers cron syntax and managing a crontab, with a live cron job firing, then common cron patterns and shortcuts. On macOS it moves to launchd, scheduling a job with a plist agent. The link opens at 7:41, where the launchd part begins. The code is at github.com/GoCelesteAI/zsh_scheduling_tasks. From 2026",
+            "type": "video"
+          },
+          {
+            "channel_name": "Awesome Linux",
+            "name": "The Linux Network Stack, Top to Bottom",
+            "channel_link": "https://www.youtube.com/@awesomelinux",
+            "link": "https://www.youtube.com/watch?v=SF9Zfyhicx8",
+            "minutes": "4",
+            "description": "4 min · a request's path down through the kernel — the socket layer (a socket is just a file descriptor), TCP or UDP breaking data into segments, IP addressing and routing, the device driver and the network card — each layer doing one job. From 2026",
+            "type": "video"
+          },
+          {
+            "channel_name": "Awesome Linux",
+            "name": "How a Packet Travels Through iptables",
+            "channel_link": "https://www.youtube.com/@awesomelinux",
+            "link": "https://www.youtube.com/watch?v=N5Y58p3Wzwc",
+            "minutes": "3",
+            "description": "3 min · where a rule actually applies — the raw, mangle, nat and filter tables in their fixed order, a packet entering through PREROUTING, the routing decision sending it to INPUT or FORWARD, locally generated replies leaving through OUTPUT and POSTROUTING, and why the first matching rule wins and the chain's default policy catches the rest. From 2026",
+            "type": "video"
+          },
+          {
+            "channel_name": "Awesome Linux",
+            "name": "epoll: How Linux Handles 10,000 Connections",
+            "channel_link": "https://www.youtube.com/@awesomelinux",
+            "link": "https://www.youtube.com/watch?v=MzLZhAShgs0",
+            "minutes": "4",
+            "description": "4 min · how one thread can watch 10,000 connections — why a thread per connection wastes memory and select and poll copy and scan every descriptor on each call, and how epoll registers sockets once and wakes the process only with the ones that are ready; the reason Redis, Node.js and Go perform the way they do on Linux. From 2026",
+            "type": "video"
+          },
           {
             "channel_name": "Awesome Linux",
             "name": "systemd vs OpenRC vs SysVinit",
@@ -455,102 +486,30 @@
         ]
       },
       {
-        "name": "Operations",
+        "name": "Git",
         "videos": [
           {
-            "channel_name": "Learn Linux TV",
-            "name": "Linux Crash Course - Scheduling Tasks with Cron",
-            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
-            "link": "https://www.youtube.com/watch?v=7cbP7fzn0D8",
-            "minutes": "19",
-            "description": "19 min · scheduling commands with cron — editing a crontab with crontab -e, the five time fields (minute, hour, day of month, month, day of week) and what an asterisk means, always giving the full path to the script, running jobs as root or as a purpose-made user such as www-data with crontab -u, listing a user's jobs with crontab -l, and building the line with crontabgenerator.org. From 2021",
-            "type": "video"
+            "channel_name": "Engineer Man",
+            "name": "Git Good",
+            "channel_link": "https://www.youtube.com/@EngineerMan",
+            "link": "https://www.youtube.com/playlist?list=PLlcnQQJK8SUjuzpRx0U-VEUzhmJD7vGbO",
+            "minutes": "46",
+            "description": "playlist · 4 videos · 46 min · Git from the beginning — what it is, why you need it and how to install it, then the everyday commands (clone, remote, status, staging with add, commit, reset, push, how fetch differs from pull, branch, checkout, merge, log and diff). It goes on to working alone: going back to any earlier commit, tagging releases, trying ideas on a branch you can throw away, and keeping a central copy to deploy from. The last part is on using Git in a team. From 2021",
+            "type": "playlist"
           },
           {
-            "channel_name": "Learn Linux TV",
-            "name": "Automate Your Tasks with systemd Timers: A Step-by-Step Guide",
-            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
-            "link": "https://www.youtube.com/watch?v=n6BuUgkZ5T0",
-            "minutes": "33",
-            "description": "33 min · systemd timers as an alternative to cron. It covers how they differ: they need systemd, can run a job the machine was switched off for, and give finer control. Then it builds an example that sends a weather report to every logged-in user with wall and curl wttr.in. That starts with a service unit in /etc/systemd/system that waits for network-online.target, with its ExecStart wrapped in /bin/sh -c because a service doesn't get a full shell. Next come daemon-reload and a matching .timer unit with OnCalendar=Mon..Fri 10:00 and WantedBy=timers.target. It explains the difference between enabling a timer, which arms it at boot, and starting it, which starts the countdown now. After that: Persistent=true to catch up on missed runs, and OnBootSec to delay the first run after a boot. It shows the OnCalendar format (day of week, date and time, with * wildcards) through yearly, monthly, daily and every-minute schedules. Last, it combines OnBootSec with OnUnitActiveSec to repeat a job every few minutes. From 2023",
-            "type": "video"
-          },
-          {
-            "channel_name": "Codegiz — Built by Claude AI",
-            "name": "Zsh Shell Tutorial #24: Automate with cron & launchd",
-            "channel_link": "https://www.youtube.com/@codegiz",
-            "link": "https://www.youtube.com/watch?v=BQOxVGnYVxU&t=461s",
-            "minutes": "13",
-            "description": "13 min · part 24 of a Zsh shell series, on scheduling jobs. It covers cron syntax and managing a crontab, with a live cron job firing, then common cron patterns and shortcuts. On macOS it moves to launchd, scheduling a job with a plist agent. The link opens at 7:41, where the launchd part begins. The code is at github.com/GoCelesteAI/zsh_scheduling_tasks. From 2026",
-            "type": "video"
-          },
-          {
-            "channel_name": "Learn Linux TV",
-            "name": "3 Important Tweaks for Improving OpenSSH Security on Your Cloud Instance",
-            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
-            "link": "https://www.youtube.com/watch?v=xVW1fGRlRkE",
-            "minutes": "39",
-            "description": "39 min · three changes for a new cloud server, done live — creating your own user with sudo and then stopping root from logging in, switching to key-based logins (making the key, what is in the private and public halves, copying the public one over and testing it against password logins), and moving SSH to another port — plus letting only your own account log in over SSH, checking the logs when a change locks you out, and copying files with scp on the new port. From 2019",
-            "type": "video"
-          },
-          {
-            "channel_name": "Learn Linux TV",
-            "name": "5 Must Have Tweaks to Secure OpenSSH",
-            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
-            "link": "https://www.youtube.com/watch?v=sBrAVQumqjs",
-            "minutes": "22",
-            "description": "22 min · the baseline — turning the SSH service off if you don't need it, moving it off port 22, stopping root from logging in once you have a sudo user, switching password logins off entirely in sshd_config, a firewall rule so only your addresses can reach it, and a hardware key on top. From 2022",
-            "type": "video"
-          },
-          {
-            "channel_name": "Hack the Clown",
-            "name": "This Hidden Linux Feature Controls SSH Access",
-            "channel_link": "https://www.youtube.com/@hacktheclown",
-            "link": "https://www.youtube.com/watch?v=aee0aTsjP-Q",
-            "minutes": "5",
-            "description": "5 min · an SSH login that fails even though the SSH configuration looks right, traced to PAM — what PAM is, following the failure through it, and the pam_access module, which decides which users may log in and from where. From 2026",
-            "type": "video"
-          },
-          {
-            "channel_name": "Hack the Clown",
-            "name": "SSH Hardening Options You've Never Heard Of",
-            "channel_link": "https://www.youtube.com/@hacktheclown",
-            "link": "https://www.youtube.com/watch?v=msiDeqs3vwc",
-            "minutes": "6",
-            "description": "6 min · options you can put in front of a key in ~/.ssh/authorized_keys to limit what that key may do — forcing it to run one command, refusing it a terminal with no-pty, accepting it only from certain IP addresses, and giving it an expiry time. From 2026",
-            "type": "video"
-          },
-          {
-            "channel_name": "Learn Linux TV",
-            "name": "Securing your Cloud Server with Fail2ban",
-            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
-            "link": "https://www.youtube.com/watch?v=WMYVqUGMAHM",
-            "minutes": "41",
-            "description": "41 min · fail2ban, which watches log files and bans addresses that keep failing to log in — installing it on an Ubuntu cloud server, what it is for, configuring it in its own local file rather than the one updates replace, exempting your own address, jails, enabling the SSH jail (also when SSH is on another port) and one for Apache, why not to enable everything, reading its log, and unbanning an address. From 2019",
-            "type": "video"
-          },
-          {
-            "channel_name": "Learn Linux TV",
-            "name": "Resetting OpenSSH Host Keys (the easy method)",
-            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
-            "link": "https://www.youtube.com/watch?v=oAULun3KNaI",
-            "minutes": "23",
-            "description": "23 min · why every machine cloned from the same image needs its own SSH host keys — the duplicate host keys and machine-id a template passes on, then a systemd unit that clears the host keys so new ones are made on first boot, built into a Proxmox template. From 2021",
-            "type": "video"
-          },
-          {
-            "channel_name": "Hussein Nasser",
-            "name": "SSH tunneling: local and remote port forwarding (by example)",
-            "channel_link": "https://www.youtube.com/@hnasr",
-            "link": "https://www.youtube.com/watch?v=N8f5zv9UUMI",
-            "minutes": "18",
-            "description": "18 min · local port forwarding: reaching a service a firewall blocks, such as a Postgres database on port 5432, through the SSH port the firewall does allow. SSH carries the traffic inside its own connection and hands it out on a port on your machine, so your client talks to localhost. Then remote port forwarding, which does the reverse and exposes a service on your machine to the far end, and the GatewayPorts setting it needs. From 2020",
+            "channel_name": "CodeLucky",
+            "name": "Git Hooks Explained: Automate Your Workflow (Client-side & Server-side)",
+            "channel_link": "https://www.youtube.com/@thecodelucky",
+            "link": "https://www.youtube.com/watch?v=E936kwrsAIQ",
+            "minutes": "3",
+            "description": "3 min · what Git hooks are, where they live and how to create one, and how client-side hooks differ from server-side ones — pre-commit to stop bad code being committed, commit-msg to enforce a message format, pre-receive to protect the server, and post-receive to trigger a deployment. From 2026",
             "type": "video"
           }
         ]
       },
       {
-        "name": "Docker",
+        "name": "Containers",
         "videos": [
           {
             "channel_name": "Network Direction",
@@ -560,49 +519,25 @@
             "minutes": "66",
             "description": "playlist · 6 videos · 1h 06m · Docker from scratch — what containers are and why they’re used, running a first container, storage with volumes and bind mounts, container networking with the bridge, MACVLAN and IPVLAN drivers compared, writing a Dockerfile to build your own image, and Docker Compose with volumes, networks and environment variables. From 2026",
             "type": "playlist"
-          }
-        ]
-      },
-      {
-        "name": "Linux Networking",
-        "videos": [
-          {
-            "channel_name": "Awesome Linux",
-            "name": "The Linux Network Stack, Top to Bottom",
-            "channel_link": "https://www.youtube.com/@awesomelinux",
-            "link": "https://www.youtube.com/watch?v=SF9Zfyhicx8",
-            "minutes": "4",
-            "description": "4 min · a request's path down through the kernel — the socket layer (a socket is just a file descriptor), TCP or UDP breaking data into segments, IP addressing and routing, the device driver and the network card — each layer doing one job. From 2026",
-            "type": "video"
           },
           {
-            "channel_name": "Awesome Linux",
-            "name": "How a Packet Travels Through iptables",
-            "channel_link": "https://www.youtube.com/@awesomelinux",
-            "link": "https://www.youtube.com/watch?v=N5Y58p3Wzwc",
-            "minutes": "3",
-            "description": "3 min · where a rule actually applies — the raw, mangle, nat and filter tables in their fixed order, a packet entering through PREROUTING, the routing decision sending it to INPUT or FORWARD, locally generated replies leaving through OUTPUT and POSTROUTING, and why the first matching rule wins and the chain's default policy catches the rest. From 2026",
-            "type": "video"
+            "channel_name": "LinuxCloudHacks",
+            "name": "Docker Networking",
+            "channel_link": "https://www.youtube.com/@LinuxCloudHacks",
+            "link": "https://www.youtube.com/playlist?list=PLUF494I4KUvrzIVjpTAPOuLAfrfjW02_U",
+            "minutes": "70",
+            "description": "course · 4 lessons · 1h 10m · how Docker networking works underneath — network namespaces, veth pairs and bridges, how two containers on a bridge reach each other and find each other by name through Docker's DNS, how containers reach the internet through source NAT and connection tracking, publishing a port with destination NAT, and Docker Swarm's overlay network, the containers' way out through the gateway bridge, and the routing mesh that answers on every node. From 2023",
+            "type": "playlist"
           },
           {
-            "channel_name": "Awesome Linux",
-            "name": "epoll: How Linux Handles 10,000 Connections",
-            "channel_link": "https://www.youtube.com/@awesomelinux",
-            "link": "https://www.youtube.com/watch?v=MzLZhAShgs0",
-            "minutes": "4",
-            "description": "4 min · how one thread can watch 10,000 connections — why a thread per connection wastes memory and select and poll copy and scan every descriptor on each call, and how epoll registers sockets once and wakes the process only with the ones that are ready; the reason Redis, Node.js and Go perform the way they do on Linux. From 2026",
-            "type": "video"
-          }
-        ]
-      }
-    ]
-  },
-  "2": {
-    "name": "Web Tech",
-    "sections": [
-      {
-        "name": "Containers",
-        "videos": [
+            "channel_name": "LinuxCloudHacks",
+            "name": "Kubernetes",
+            "channel_link": "https://www.youtube.com/@LinuxCloudHacks",
+            "link": "https://www.youtube.com/playlist?list=PLUF494I4KUvrhxoXoA2GAb1LCYPTAkDRP",
+            "minutes": "242",
+            "description": "course · 11 lessons · 4h 2m · Kubernetes on your own hardware, networking first — getting around a cluster with the k9s terminal UI, how pods talk and the service types (headless, ClusterIP, external IP, NodePort, LoadBalancer) with MetalLB handing out addresses, building a dual-stack IPv4 and IPv6 cluster on Ubuntu 24.04 (preparing the OS, the container runtime, bootstrapping from a config file, the Flannel network plugin, adding worker nodes), a fully routed cluster with Calico and BGP (measured against Flannel, ECMP, MetalLB in BGP mode and the external traffic policy), Calico network policies with labels and selectors, then K3s home labs — Traefik ingress reached through a Cloudflare tunnel, MetalLB with MikroTik and ExternalDNS giving local names (Pi-hole, code-server), private access to workloads through Tailscale, three ways to put a highly available K3s cluster on the internet (a floating IP with keepalived, MetalLB, Cloudflare tunnels), and Cloudflare WARP with hostname routes for zero-trust access to private services. From 2024–2025",
+            "type": "playlist"
+          },
           {
             "channel_name": "BashLab",
             "name": "Introduction to Namespace: UTS Namespace Explained",
@@ -840,6 +775,20 @@
         ]
       },
       {
+        "name": "DB Administration",
+        "videos": [
+          {
+            "channel_name": "Arcade Cat Academy",
+            "name": "Guide to managing databases using PostgreSQL",
+            "channel_link": "https://www.youtube.com/@ArcadeCatAcademy",
+            "link": "https://www.youtube.com/playlist?list=PLowddb-adq50rlXbwtTgsLEtPBeI733-v",
+            "minutes": "70",
+            "description": "course · 4 lessons · 1h 10m · beginner PostgreSQL management told through a fictional cat hotel — choosing how to install Postgres (a standard install with psql and pgAdmin, Docker or Docker Compose, a managed cloud service, or an easier app on a Mac); the postgres system account against the postgres database role, fixing “command not found: psql” and failed logins, peer authentication and account separation; creating group roles and users in psql and pgAdmin, granting rights, changing passwords, least privilege and giving a developer a schema; and database normalisation from the first to the fifth normal form. From 2025",
+            "type": "playlist"
+          }
+        ]
+      },
+      {
         "name": "Web Servers",
         "videos": [
           {
@@ -859,805 +808,6 @@
             "minutes": "530",
             "description": "playlist · 23 videos · 8h 50m · one Caddy feature per episode, every one run in Docker — the basics of a reverse proxy and serving static files, then blocking bots and IP addresses, CORS, your own TLS certificates, forward authentication, load balancing, custom error pages and logs, rate limiting, caching, mock responses, basic and API-key authentication, a file server, Prometheus and Grafana metrics, request headers and correlation IDs, a layer-4 proxy for SSH, Docker containers as upstreams, rewriting responses and country-based content with GeoIP2. Rate limiting, caching, layer 4 and GeoIP2 come from plugins rather than stock Caddy. The last video is all the episodes joined into one 4-hour course; the episodes alone come to about 4h 40m. One video is unavailable, and two episodes are both numbered 21. From 2024–2026",
             "type": "playlist"
-          },
-          {
-            "channel_name": "medium guy",
-            "name": "nginx in Docker, feature by feature",
-            "channel_link": "https://www.youtube.com/@mediumguy6",
-            "link": "https://www.youtube.com/playlist?list=PLBm4OGt1_S7Ys5tmKX3eNvK1uSFwaxWOr",
-            "minutes": "458",
-            "description": "playlist · 21 videos · 7h 38m · one nginx feature per episode, using the free version and all run in Docker — worker processes, proxy_pass and load balancing, IP restrictions and bot blocking, CORS headers for several domains, TLS hardening with a self-signed certificate (labelled part 2; part 1 isn’t in the list), auth_request for checking each request against an auth service, custom error pages, log formats and logging to a remote server, rate limiting, GeoIP, cache control, mock API responses, basic and API-key authentication, a static and media file server, and a PHP and MySQL project behind nginx with Docker Compose. Ends with a comparison against OpenResty, nginx with Lua built in. One video is the episodes joined into a 3h 22m crash course; the episodes alone come to about 4h 17m. From 2023–2024",
-            "type": "playlist"
-          }
-        ]
-      },
-      {
-        "name": "Comprehensive",
-        "videos": [
-          {
-            "channel_name": "Arcade Cat Academy",
-            "name": "Guide to managing databases using PostgreSQL",
-            "channel_link": "https://www.youtube.com/@ArcadeCatAcademy",
-            "link": "https://www.youtube.com/playlist?list=PLowddb-adq50rlXbwtTgsLEtPBeI733-v",
-            "minutes": "70",
-            "description": "course · 4 lessons · 1h 10m · beginner PostgreSQL management told through a fictional cat hotel — choosing how to install Postgres (a standard install with psql and pgAdmin, Docker or Docker Compose, a managed cloud service, or an easier app on a Mac); the postgres system account against the postgres database role, fixing “command not found: psql” and failed logins, peer authentication and account separation; creating group roles and users in psql and pgAdmin, granting rights, changing passwords, least privilege and giving a developer a schema; and database normalisation from the first to the fifth normal form. From 2025",
-            "type": "playlist"
-          },
-          {
-            "channel_name": "RKSR1960",
-            "name": "MariaDB Administration Tutorial",
-            "channel_link": "https://www.youtube.com/@RKSR1960",
-            "link": "https://www.youtube.com/playlist?list=PLnrmLjoInKWgUTezOTaIIrAwCIfO8JbTR",
-            "minutes": "417",
-            "description": "course · 63 lessons · 6h 57m · the first 63 lessons, a few minutes each — MariaDB administration that mostly applies to MySQL too, first at the command line and then in HeidiSQL: installing MariaDB on Windows and CentOS and moving its data directory, a Galera cluster, upgrading and migrating from MySQL, creating, renaming and dropping users, granting and revoking permissions on databases, tables and columns, GRANT OPTION and roles, seeing what a user can do, backups with mysqldump (every database, one database or table, zipped, timestamped, scheduled with crontab) and restoring them, resetting the root password, and the error, general, slow-query and binary logs; then in HeidiSQL, connecting, creating databases and tables, importing and exporting CSV and JSON, managing users and permissions, watching running queries, query history, scripting a database, loading large SQL files, synchronising two databases and changing server settings. From 2017–2018",
-            "type": "playlist"
-          },
-          {
-            "channel_name": "You Suck at Programming",
-            "name": "The Complete Bash Scripting Course",
-            "channel_link": "https://www.youtube.com/@yousuckatprogramming",
-            "link": "https://www.youtube.com/playlist?list=PL-my9REMIFtGgiQAXqKPJ5UrLdSkxcLBT",
-            "minutes": "442",
-            "description": "playlist · 62 videos · 7h 22m · Dave Eddy’s full course, from the terminal up — files, hidden files, grep, less, man pages, vim and permissions, then scripting itself: variables, user input, functions, if with [ ] and [[ ]], for loops, case, indexed and associative arrays, IFS, command and process substitution, arithmetic, and stdin and stdout. Later chapters cover cut, tr, sed, awk and find, set -u and set -x, $PIPESTATUS, sourcing libraries, exit codes against output, parameter expansion, globbing and extglob, brace expansion, printf, regular expressions without grep, mapfile, trap, named pipes, ANSI colours and cursor control, the PS1 prompt and .bashrc, why not to parse ls, and a fork bomb to finish. Most episodes run 3 to 13 minutes, with a recap at the end of each chapter; the code and materials are at course.ysap.sh. From 2026",
-            "type": "playlist"
-          },
-          {
-            "channel_name": "Cameron McKenzie",
-            "name": "git commands tutorials",
-            "channel_link": "https://www.youtube.com/@cameronmcnz",
-            "link": "https://www.youtube.com/playlist?list=PL_RrEj88onS-SAZOGnaUlexOzgRqWrOPR",
-            "minutes": "584",
-            "description": "playlist · 106 videos · 9h 44m · one git task per video, mostly at the command line — init and bare repositories; clone by branch, by tag, shallow with --depth and into a chosen folder; log with oneline, graph, pretty and format, searching commit messages, a file’s history and the files a commit changed; config for user.name and user.email, global settings and where the config files live; status and the working tree; add and undoing it, removing a file, clean -fdx, .gitkeep and .gitignore, global ones included; stash list, untracked files, pop and its conflicts; branches created, checked out, switched, renamed and deleted locally and on the remote, and made from a tag, a commit or another branch; push with an upstream, fetch against pull; merges, fast-forwards, conflicts and aborting a merge; rebase, squash, revert, reflog and undoing commits; plus forks, git flow, and SSH keys and personal access tokens for GitHub, GitLab and Bitbucket. Most videos run 3 to 9 minutes. From 2020–2023",
-            "type": "playlist"
-          }
-        ]
-      }
-    ]
-  },
-  "3": {
-    "name": "Storage",
-    "sections": [
-      {
-        "name": "File Recovery: Snapshots, Backups, Undelete",
-        "videos": [
-          {
-            "channel_name": "Charles Chow",
-            "name": "Snapshots vs Backups vs Replications",
-            "channel_link": "https://www.youtube.com/@thecharleschow",
-            "link": "https://www.youtube.com/watch?v=BcA13YbUv-4",
-            "minutes": "9",
-            "description": "9 min · against the claim that snapshots replace backups — what snapshots, replication and backups each are, what each protects against and where each falls short, and how to combine them. From 2020",
-            "type": "video"
-          },
-          {
-            "channel_name": "PowerCert Animated Videos",
-            "name": "Incremental vs Differential Backup, & Full - Explained",
-            "channel_link": "https://www.youtube.com/@PowerCertAnimatedVideos",
-            "link": "https://www.youtube.com/watch?v=o-83E6levzM",
-            "minutes": "7",
-            "description": "7 min · animated — full, incremental and differential backups, what a restore needs with each, and how the three compare. From 2019",
-            "type": "video"
-          },
-          {
-            "channel_name": "ExplainingComputers",
-            "name": "Data Backup: The 3-2-1 Rule",
-            "channel_link": "https://www.youtube.com/@ExplainingComputers",
-            "link": "https://www.youtube.com/watch?v=rFO6NyLIP7M",
-            "minutes": "6",
-            "description": "6 min · the 3-2-1 rule — three copies of your data, on two different kinds of storage, one of them off-site — and why storage media fail. From 2016",
-            "type": "video"
-          },
-          {
-            "channel_name": "The Linux Foundation",
-            "name": "Backup and Recovery Strategies for Linux Systems - Riya Bansal, Microsoft",
-            "channel_link": "https://www.youtube.com/@LinuxfoundationOrg",
-            "link": "https://www.youtube.com/watch?v=9yT4J8tLGLo",
-            "minutes": "29",
-            "description": "29 min · conference talk — why recovery is the real goal, full, incremental and differential backups, the 3-2-1 strategy, then configuring and running Bacula jobs and restoring from them, Bacula's advanced features, an overview of Amanda, and best practices and common pitfalls. From 2023",
-            "type": "video"
-          },
-          {
-            "channel_name": "Lawrence Systems",
-            "name": "Why The ZFS Copy On Write File System Is Better Than A Journaling One",
-            "channel_link": "https://www.youtube.com/@LAWRENCESYSTEMS",
-            "link": "https://www.youtube.com/watch?v=nlBXXdz0JKA",
-            "minutes": "11",
-            "description": "11 min · how filesystems write data, how a journaling filesystem guards against a crash part-way through a write, how copy-on-write avoids the problem instead — drawn out step by step — and using ZFS on a single drive. From 2022",
-            "type": "video"
-          },
-          {
-            "channel_name": "MichaelsTechTutorials",
-            "name": "Linux Command Line (100) LVM part 10: snapshots",
-            "channel_link": "https://www.youtube.com/@MichaelsTechTutorials",
-            "link": "https://www.youtube.com/watch?v=VZtYMYwuDNc",
-            "minutes": "10",
-            "description": "10 min · taking a snapshot of a logical volume",
-            "type": "video"
-          },
-          {
-            "channel_name": "MichaelsTechTutorials",
-            "name": "Linux Command Line (101) LVM part 11: restoring a snapshot",
-            "channel_link": "https://www.youtube.com/@MichaelsTechTutorials",
-            "link": "https://www.youtube.com/watch?v=XwvuZgJNAFE",
-            "minutes": "12",
-            "description": "12 min · rolling a logical volume back to its snapshot",
-            "type": "video"
-          },
-          {
-            "channel_name": "theurbanpenguin",
-            "name": "Managing LVM Snapshots",
-            "channel_link": "https://www.youtube.com/@theurbanpenguin",
-            "link": "https://www.youtube.com/watch?v=WPO3KiJtG1A",
-            "minutes": "16",
-            "description": "16 min · a point-in-time snapshot of a logical volume — creating one, proving it's copy-on-write by changing the original, how the snapshot keeps the old blocks underneath, then merging it back to revert the data, and cleaning up. From 2017",
-            "type": "video"
-          },
-          {
-            "channel_name": "Learn Linux TV",
-            "name": "btrfs Made Simple: Learn the Basics Today",
-            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
-            "link": "https://www.youtube.com/watch?v=RPO-fS6HQbY",
-            "minutes": "47",
-            "description": "47 min · what btrfs is and its history, its pros and cons and how stable it is, Fedora's btrfs layout, how subvolumes differ from partitions, checking free space correctly, quotas as a size limit, and snapshots — demonstrated, then on a btrfs volume built by hand. From 2022",
-            "type": "video"
-          },
-          {
-            "channel_name": "DJ Ware",
-            "name": "Mastering BTRFS: Install, Setup, Subvolumes, Snapshots, Replication and more",
-            "channel_link": "https://www.youtube.com/@CyberGizmo",
-            "link": "https://www.youtube.com/watch?v=71AnM15TDYw",
-            "minutes": "33",
-            "description": "33 min · setting up btrfs and its mount options, subvolumes, snapshots, replicating a read-only snapshot to another disk with send and receive, the tools that manage it (Timeshift, Snapper, KDE Partition Manager), and tuning. From 2025",
-            "type": "video"
-          },
-          {
-            "channel_name": "SUSE",
-            "name": "System Rollback with Snapper",
-            "channel_link": "https://www.youtube.com/@SUSE",
-            "link": "https://www.youtube.com/watch?v=AeU_orsOCNI",
-            "minutes": "7",
-            "description": "7 min · what btrfs and Snapper are, then a demonstration — applying a patch and rolling the whole system back to the snapshot taken before it. From 2020",
-            "type": "video"
-          },
-          {
-            "channel_name": "FOSDEM",
-            "name": "Transactional Updates with btrfs",
-            "channel_link": "https://www.youtube.com/@fosdemtalks",
-            "link": "https://www.youtube.com/watch?v=EBvS1HghmEQ",
-            "minutes": "26",
-            "description": "26 min · conference talk by Thorsten Kukuk — using btrfs snapshots so a system update lands all at once or not at all: the packages are installed into a new snapshot while the running system stays untouched, and the next boot switches to it or it is thrown away. From 2017",
-            "type": "video"
-          },
-          {
-            "channel_name": "Luigi Tech",
-            "name": "Incremental Backup - BTRFS with btrbk on Linux",
-            "channel_link": "https://www.youtube.com/@luigitech3169",
-            "link": "https://www.youtube.com/watch?v=Sp40invvCE4",
-            "minutes": "7",
-            "description": "7 min · btrbk — installing it, then a demo of it taking btrfs snapshots and copying them incrementally to an external disk or over SSH, run from a cron job with a retention policy. From 2020",
-            "type": "video"
-          },
-          {
-            "channel_name": "Lawrence Systems",
-            "name": "ZFS Snapshots Explained: How To Protect Your Data From Mistakes, Malware, & Ransomware",
-            "channel_link": "https://www.youtube.com/@LAWRENCESYSTEMS",
-            "link": "https://www.youtube.com/watch?v=3J-27jm8cU8",
-            "minutes": "25",
-            "description": "25 min · how ZFS snapshots work and how much space they take, then in TrueNAS — rolling back or cloning a snapshot, making snapshots visible as folders, offering them to Windows as Previous Versions, nested datasets, and scheduled snapshot tasks. From 2024",
-            "type": "video"
-          },
-          {
-            "channel_name": "Klara Inc.",
-            "name": "OpenZFS Data Replication - Replicating Data Quickly and Safely",
-            "channel_link": "https://www.youtube.com/@klarainc.1690",
-            "link": "https://www.youtube.com/watch?v=o_jr13Z9f1k",
-            "minutes": "61",
-            "description": "61 min · webinar with Allan Jude and Jim Salter — replication concepts and terms, rollback, basic zfs send and receive, raw sends that stay encrypted, automating it with syncoid, delegating permissions so it needn't run as root, resuming an interrupted transfer, and restoring from the copy. From 2023",
-            "type": "video"
-          },
-          {
-            "channel_name": "TechHut",
-            "name": "How to Backup and Restore the Linux File System - Timeshift Tutorial",
-            "channel_link": "https://www.youtube.com/@TechHut",
-            "link": "https://www.youtube.com/watch?v=QE0lyWodWdU",
-            "minutes": "12",
-            "description": "12 min · Timeshift's settings and schedule, taking a snapshot, then deliberately breaking the system and restoring it from a live USB. From 2020",
-            "type": "video"
-          },
-          {
-            "channel_name": "Phazer Tech",
-            "name": "Linux Backup Software Guide - Timeshift & Back in Time",
-            "channel_link": "https://www.youtube.com/@PhazerTech",
-            "link": "https://www.youtube.com/watch?v=n8UWcyOy9tM",
-            "minutes": "16",
-            "description": "16 min · a desktop backup strategy with two tools — Timeshift for snapshots of the system files and Back In Time for the home folder and personal files — and setting up each. From 2024",
-            "type": "video"
-          },
-          {
-            "channel_name": "Drew Howden Tech",
-            "name": "Ubuntu's Backup Solution (Déjà Dup)",
-            "channel_link": "https://www.youtube.com/@DrewHowdenTech",
-            "link": "https://www.youtube.com/watch?v=FhPkMEyL3ao",
-            "minutes": "8",
-            "description": "8 min · Déjà Dup, the backup app that comes with Ubuntu — setting it up and restoring files from it. From 2023",
-            "type": "video"
-          },
-          {
-            "channel_name": "Dreams of Autonomy",
-            "name": "We finally have a simple solution for backing up files on Linux",
-            "channel_link": "https://www.youtube.com/@dreamsofautonomy",
-            "link": "https://www.youtube.com/watch?v=W30wzKVwCHo",
-            "minutes": "12",
-            "description": "12 min · Pika Backup, a simple desktop app built on Borg — setting it up, what the repository holds, creating an archive, restoring files, scheduling, backing up to a remote and bringing files onto a new machine, and its advanced options. From 2024",
-            "type": "video"
-          },
-          {
-            "channel_name": "Veronica Explains",
-            "name": "Using rsync for backups, because it's not shiny and new",
-            "channel_link": "https://www.youtube.com/@VeronicaExplains",
-            "link": "https://www.youtube.com/watch?v=QKCIi-NxJEo",
-            "minutes": "9",
-            "description": "9 min · rsync's everyday flags for backups — archive mode, --delete to mirror removals, -z compression — and running a long copy inside tmux. From 2025",
-            "type": "video"
-          },
-          {
-            "channel_name": "Learn Linux TV",
-            "name": "How to Automate Linux Backups Using rsync and systemd",
-            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
-            "link": "https://www.youtube.com/watch?v=F3UzOrEtMYI",
-            "minutes": "46",
-            "description": "46 min · writing an rsync backup script, testing it with a dry run, running it automatically with a systemd service and timer, a check that the backup drive is mounted before it runs, and alerts from healthchecks.io when it fails. From 2026",
-            "type": "video"
-          },
-          {
-            "channel_name": "KeepItTechie",
-            "name": "Simple Backup Solution | Rocky Linux 9 Tutorial",
-            "channel_link": "https://www.youtube.com/@KeepItTechie",
-            "link": "https://www.youtube.com/watch?v=ZowZ5ob8fQ0",
-            "minutes": "22",
-            "description": "22 min · rsnapshot on Rocky Linux 9 — the rsync-based tool that keeps dated snapshots sharing unchanged files as hard links: installing and configuring it, running backups, and scheduling them with cron. From 2023",
-            "type": "video"
-          },
-          {
-            "channel_name": "Sun Knudsen",
-            "name": "How to back up data privately and securely to the cloud using Borg and Vorta",
-            "channel_link": "https://www.youtube.com/@sunknudsen",
-            "link": "https://www.youtube.com/watch?v=asZX2YbTaNE",
-            "minutes": "23",
-            "description": "23 min · Borg encrypts on your machine before anything is uploaded, so the far end never has the key — set up from the command line and through Vorta, its desktop app",
-            "type": "video"
-          },
-          {
-            "channel_name": "Sun Knudsen",
-            "name": "How to self-host a hardened Borg server",
-            "channel_link": "https://www.youtube.com/@sunknudsen",
-            "link": "https://www.youtube.com/watch?v=rzEaxL6F2Eg",
-            "minutes": "12",
-            "description": "12 min · locking down the server that receives the Borg backups — the VPS, in your case",
-            "type": "video"
-          },
-          {
-            "channel_name": "DJ Ware",
-            "name": "Master BorgBackup 1.4.0: Init, Create, Prune, Remote SSH, and More!",
-            "channel_link": "https://www.youtube.com/@CyberGizmo",
-            "link": "https://www.youtube.com/watch?v=lw4_jJsFUy8",
-            "minutes": "25",
-            "description": "25 min · BorgBackup 1.4 — creating an encrypted repository, making and pruning backups, backing up to a remote server over SSH, checking the repository, extracting files back, and exporting an archive as a tar file. From 2025",
-            "type": "video"
-          },
-          {
-            "channel_name": "Rwaltr",
-            "name": "How to use Restic for backups",
-            "channel_link": "https://www.youtube.com/@rwaltr",
-            "link": "https://www.youtube.com/watch?v=5DjNjqLuLSs",
-            "minutes": "25",
-            "description": "25 min · restic — creating a repository and a backup, listing snapshots, tagging them, restoring, managing repository keys, and its other commands. From 2020",
-            "type": "video"
-          },
-          {
-            "channel_name": "Jarek Kowalski",
-            "name": "Kopia Tutorial",
-            "channel_link": "https://www.youtube.com/@JarekKowalskiWA",
-            "link": "https://www.youtube.com/watch?v=sHJjSpasWIo",
-            "minutes": "7",
-            "description": "7 min · KopiaUI, from Kopia's author — setting up a repository, taking snapshots, setting policies, and getting files back from an earlier snapshot. From 2020",
-            "type": "video"
-          },
-          {
-            "channel_name": "Luigi Tech",
-            "name": "Fast Backup Benchmark Comparison: Kopia vs Borg vs Restic vs Rsync",
-            "channel_link": "https://www.youtube.com/@luigitech3169",
-            "link": "https://www.youtube.com/watch?v=abqvgU_SSWU",
-            "minutes": "6",
-            "description": "6 min · rsync, Kopia, Borg and restic timed on the same backup job, the commands used, and whether a Raspberry Pi 4 works as the backup target. From 2022",
-            "type": "video"
-          },
-          {
-            "channel_name": "Eric Murphy",
-            "name": "Trash Management on Linux from the Command Line! (trash-cli)",
-            "channel_link": "https://www.youtube.com/@EricMurphyxyz",
-            "link": "https://www.youtube.com/watch?v=YeO5qKZK4i8",
-            "minutes": "7",
-            "description": "7 min · trash-cli — sending files to the trash from the command line instead of deleting them, restoring them, emptying the trash, and emptying it automatically after a set number of days. From 2022",
-            "type": "video"
-          },
-          {
-            "channel_name": "KeepItTechie",
-            "name": "etckeeper | Manage /etc with Version Control in Linux",
-            "channel_link": "https://www.youtube.com/@KeepItTechie",
-            "link": "https://www.youtube.com/watch?v=P3m_YZugJWw",
-            "minutes": "18",
-            "description": "18 min · etckeeper — keeping /etc in a version-control repository: installing and configuring it, starting the repository, tracking changes, and viewing the log and reverting a change. From 2019",
-            "type": "video"
-          },
-          {
-            "channel_name": "Grow Your Skill",
-            "name": "How to rollback with DNF History - Fedora tips and tricks",
-            "channel_link": "https://www.youtube.com/@growyourskill1",
-            "link": "https://www.youtube.com/watch?v=oQe__LVXS8U",
-            "minutes": "4",
-            "description": "4 min · dnf history — listing past package transactions and undoing them or rolling back to an earlier one. From 2023",
-            "type": "video"
-          },
-          {
-            "channel_name": "LibrePhoenix",
-            "name": "Different Rollback Methods in NixOS",
-            "channel_link": "https://www.youtube.com/@librephoenix",
-            "link": "https://www.youtube.com/watch?v=HQmrQHmAMzg",
-            "minutes": "26",
-            "description": "26 min · the ways to roll NixOS back to an earlier generation, with a short discussion of garbage collection and flakes. From 2024",
-            "type": "video"
-          },
-          {
-            "channel_name": "Zeroes&Ones",
-            "name": "What Happens When You Delete A File On Linux?",
-            "channel_link": "https://www.youtube.com/@zeroesandonesofficial",
-            "link": "https://www.youtube.com/watch?v=qqTqu4DjNDQ",
-            "minutes": "13",
-            "description": "13 min · for beginners — inodes, data blocks and the system calls behind a delete, what actually happens to the file, when it can still be recovered, and destroying it properly with shred. From 2026",
-            "type": "video"
-          },
-          {
-            "channel_name": "Macro Lens",
-            "name": "Linux Never Actually Deletes Your Files",
-            "channel_link": "https://www.youtube.com/@MacroLens-d2s",
-            "link": "https://www.youtube.com/watch?v=KJJ9ge1Q-us",
-            "minutes": "6",
-            "description": "6 min · deleting a file only removes its name — what an inode is, copying a deleted file back out of /proc while a program still has it open, the full disk that won't free up, and why Linux can replace libraries while they're running but Windows asks for a restart. From 2026",
-            "type": "video"
-          },
-          {
-            "channel_name": "Level1Linux",
-            "name": "Data Recovery Tutorial - Getting started with DDRescue and TestDisk",
-            "channel_link": "https://www.youtube.com/@Level1Linux",
-            "link": "https://www.youtube.com/watch?v=ddrPnuvFV6E",
-            "minutes": "17",
-            "description": "17 min · handling a failing or blank drive, what dd does, TestDisk for recovering a lost partition table, then ddrescue to image a failing disk and mounting the image to get files off. From 2015",
-            "type": "video"
-          },
-          {
-            "channel_name": "ElectronicsWizardry",
-            "name": "How to use Ddrescue to get data from a failing drive",
-            "channel_link": "https://www.youtube.com/@ElectronicsWizardry",
-            "link": "https://www.youtube.com/watch?v=jwMoIuLCfLE",
-            "minutes": "10",
-            "description": "10 min · booting Linux from USB, finding the failing drive, imaging it with ddrescue, and getting the files out of the image. From 2017",
-            "type": "video"
-          },
-          {
-            "channel_name": "James Edington Administrator",
-            "name": "Using Ext4magic to rescue my deleted pictures",
-            "channel_link": "https://www.youtube.com/@codegeek98",
-            "link": "https://www.youtube.com/watch?v=HN2T4CXLY6A",
-            "minutes": "9",
-            "description": "9 min · recovering a folder of deleted pictures from an ext4 backup drive with ext4magic, recorded as it was done. From 2017",
-            "type": "video"
-          },
-          {
-            "channel_name": "KeepItTechie",
-            "name": "Recover Deleted Files on Linux | Sleuth Kit Ext4 Demo",
-            "channel_link": "https://www.youtube.com/@KeepItTechie",
-            "link": "https://www.youtube.com/watch?v=R2Bkilbd6O8",
-            "minutes": "29",
-            "description": "29 min · recovering deleted files from an ext4 disk image with The Sleuth Kit — verifying the image, finding the partition with mmls and the filesystem with fsstat, listing deleted files with fls, inspecting an inode with istat and pulling its data out with icat, and bulk recovery with tsk_recover. From 2025",
-            "type": "video"
-          },
-          {
-            "channel_name": "The Shadow Brokers",
-            "name": "Recover Permanently Deleted Files Using Foremost",
-            "channel_link": "https://www.youtube.com/@the-shadow-brokers",
-            "link": "https://www.youtube.com/watch?v=WunF3jpQgr4",
-            "minutes": "6",
-            "description": "6 min · foremost — carving deleted files back out of a drive, even a formatted one, by recognising their contents. From 2020",
-            "type": "video"
-          },
-          {
-            "channel_name": "DiskTuna",
-            "name": "TRIM and file deletion - Why undelete / recovery is (often) impossible from SSD drives",
-            "channel_link": "https://www.youtube.com/@DiskTuna",
-            "link": "https://www.youtube.com/watch?v=NyLQbxnPurc",
-            "minutes": "3",
-            "description": "3 min · why recovery tools still list deleted files on an SSD that then can't be recovered: TRIM tells the drive which blocks were freed and it stops returning their data, while the filesystem's records of the files remain. From 2022",
-            "type": "video"
-          }
-        ]
-      },
-      {
-        "name": "System Cloning: Imaging & Migration",
-        "videos": [
-          {
-            "channel_name": "ElectronicsWizardry",
-            "name": "How to clone drives using DD and GParted",
-            "channel_link": "https://www.youtube.com/@ElectronicsWizardry",
-            "link": "https://www.youtube.com/watch?v=YmFuBiKtes0",
-            "minutes": "14",
-            "description": "14 min · copying a system onto a drive of a different size — the cloning tools available, what drive sizes mean for the copy, shrinking the source partitions in GParted Live, the block copy with dd, repairing the GPT partition table on the new disk, then growing the partitions to fill it. From 2023",
-            "type": "video"
-          },
-          {
-            "channel_name": "Veronica Explains",
-            "name": "Clonezilla: disk cloning, but it's easier than dd",
-            "channel_link": "https://www.youtube.com/@VeronicaExplains",
-            "link": "https://www.youtube.com/watch?v=qFV19WweP7M",
-            "minutes": "16",
-            "description": "16 min · what you need to use Clonezilla, choosing its mode, saving a disk to an image, restoring the image onto a different device, and how it copes with an encrypted disk. From 2025",
-            "type": "video"
-          },
-          {
-            "channel_name": "OnlineComputerTips",
-            "name": "How to Clone Your OS Hard Drive in Linux to Use with a Different (or the same) Computer",
-            "channel_link": "https://www.youtube.com/@OnlineComputerTips",
-            "link": "https://www.youtube.com/watch?v=2VwpmEA9pYQ",
-            "minutes": "7",
-            "description": "7 min · a device-to-device copy of a Linux system drive with Clonezilla Live — choosing source and target correctly, then booting the cloned drive in a different PC. From 2022",
-            "type": "video"
-          },
-          {
-            "channel_name": "Learn Linux TV",
-            "name": "Tutorial/Walkthrough: Full Disk Backup & Restore with Rescuezilla",
-            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
-            "link": "https://www.youtube.com/watch?v=_gQgIMeQ97Y",
-            "minutes": "11",
-            "description": "11 min · Rescuezilla — a full image of a disk saved to a network share, then restored onto the machine. From 2020",
-            "type": "video"
-          },
-          {
-            "channel_name": "Practical IT with Jeremy Leik",
-            "name": "Capturing and Deploying Images Over Network with FOG",
-            "channel_link": "https://www.youtube.com/@Practical-IT",
-            "link": "https://www.youtube.com/watch?v=207As548aNw",
-            "minutes": "13",
-            "description": "13 min · a FOG server for imaging machines over the network — the router's DHCP options for PXE boot, registering a machine, capturing a Linux Mint image and deploying it, and fixing a capture that goes wrong. From 2020",
-            "type": "video"
-          },
-          {
-            "channel_name": "Average Linux User",
-            "name": "Backup and Restore Your Linux System with rsync",
-            "channel_link": "https://www.youtube.com/@AverageLinuxUser",
-            "link": "https://www.youtube.com/watch?v=oS5uH0mzMTg",
-            "minutes": "12",
-            "description": "12 min · copying the whole running system with rsync -aAXv --delete and the folders to leave out (/dev, /proc, /sys, /tmp, /run, /mnt, /media and others), then deliberately destroying the system and restoring it from the copy. From 2017",
-            "type": "video"
-          },
-          {
-            "channel_name": "Schlomo Schapiro",
-            "name": "Relax and Recover (ReaR) - Automated Linux Recovery",
-            "channel_link": "https://www.youtube.com/@schlomoschapiroorg",
-            "link": "https://www.youtube.com/watch?v=QN6vk5DfzAk",
-            "minutes": "41",
-            "description": "41 min · stackconf talk by one of ReaR's creators — backup versus recovery, planning for disaster recovery, ReaR's design and how a bare-metal restore works, boot and backup media, the command line, installing and configuring it, backup methods, protecting a laptop with it, its internals, and the project's 18-year history. From 2024",
-            "type": "video"
-          },
-          {
-            "channel_name": "FOSDEM",
-            "name": "Relax-and-Recover (ReaR) Basics with Demo on Real Hardware",
-            "channel_link": "https://www.youtube.com/@fosdemtalks",
-            "link": "https://www.youtube.com/watch?v=hnuUNpQToPY",
-            "minutes": "30",
-            "description": "30 min · conference talk by Gratien D'haese and Johannes Meixner — what ReaR is and when disaster recovery is worth planning for, where it can keep the backup and the bootable rescue image (USB, NAS, NFS, PXE), how it works alongside other backup software, then a live recovery of a real laptop. From 2020",
-            "type": "video"
-          },
-          {
-            "channel_name": "Red Hat Enterprise Linux",
-            "name": "How to Use ReaR for System Backup and Recovery in RHEL",
-            "channel_link": "https://www.youtube.com/@RedHatEnterpriseLinux",
-            "link": "https://www.youtube.com/watch?v=4XzlR0aNxiw",
-            "minutes": "16",
-            "description": "16 min · ReaR on Red Hat Enterprise Linux — setting it up, creating a bootable ISO and a backup, booting from it to recover the system, and where to keep the backups. From 2025",
-            "type": "video"
-          },
-          {
-            "channel_name": "WunderTech",
-            "name": "Veeam Agent for Linux: Easily Backup & Restore a Linux PC!",
-            "channel_link": "https://www.youtube.com/@WunderTechTutorials",
-            "link": "https://www.youtube.com/watch?v=Llv64rQkCuc",
-            "minutes": "4",
-            "description": "4 min · Veeam Agent for Linux — installing it, backing up a Linux PC to an SMB share, then downloading the recovery media and restoring the machine from the backup. From 2020",
-            "type": "video"
-          },
-          {
-            "channel_name": "Diego Sandoval",
-            "name": "UEFI boot explained (for Linux users)",
-            "channel_link": "https://www.youtube.com/@diego_sandoval",
-            "link": "https://www.youtube.com/watch?v=-V3VhP-MUwE",
-            "minutes": "8",
-            "description": "8 min · how a UEFI machine boots — boot entries kept in the firmware, the EFI system partition and the partition table, managing entries with efibootmgr, and other ways to boot. From 2020",
-            "type": "video"
-          },
-          {
-            "channel_name": "Switched to Linux",
-            "name": "Fixing EFI Booting Issues with Efibootmgr",
-            "channel_link": "https://www.youtube.com/@SwitchedtoLinux",
-            "link": "https://www.youtube.com/watch?v=MN-Q5h2Iv8A",
-            "minutes": "8",
-            "description": "8 min · a working drive the firmware won't boot — getting in temporarily from a USB stick, mounting the EFI partition, finding the bootloader file, reinstalling GRUB and adding the boot entry back with efibootmgr. From 2018",
-            "type": "video"
-          },
-          {
-            "channel_name": "Drew Howden Tech",
-            "name": "How to Reinstall GRUB | Repair Boot on Linux",
-            "channel_link": "https://www.youtube.com/@DrewHowdenTech",
-            "link": "https://www.youtube.com/watch?v=ZhxBJ3yh2OY",
-            "minutes": "12",
-            "description": "12 min · repairing an unbootable system from a live USB — finding the partitions, reinstalling GRUB onto the disk, and just regenerating its configuration when only grub.cfg is missing. From 2024",
-            "type": "video"
-          },
-          {
-            "channel_name": "Ahmed Mansouri Explains",
-            "name": "initramfs and dracut Explained: Add a Module Safely",
-            "channel_link": "https://www.youtube.com/@ahmed-mansouri-explains",
-            "link": "https://www.youtube.com/watch?v=uNiIWk44YYA",
-            "minutes": "15",
-            "description": "15 min · why the kernel needs an initramfs to reach its own root disk, initrd versus initramfs, where the file is and what's inside it, kernel modules versus dracut modules, rebuilding it safely with dracut, adding LVM support before the root moves onto LVM, and undoing it — followed on an AWS EC2 instance with an NVMe root disk. From 2026",
-            "type": "video"
-          },
-          {
-            "channel_name": "Red Hat Enterprise Linux",
-            "name": "Understanding Ethernet Interface Naming in RHEL",
-            "channel_link": "https://www.youtube.com/@RedHatEnterpriseLinux",
-            "link": "https://www.youtube.com/watch?v=VDc6sAzmZ8Y",
-            "minutes": "4",
-            "description": "4 min · why network interfaces are no longer called eth0 — biosdevname and predictable device names, how names work in virtual machines, and the kernel arguments that bring the old names back. From 2024",
-            "type": "video"
-          },
-          {
-            "channel_name": "Inventive HQ",
-            "name": "Clone KVM VMs Without Duplicating Identity",
-            "channel_link": "https://www.youtube.com/@inventivehq",
-            "link": "https://www.youtube.com/watch?v=hpPSe5FT6go",
-            "minutes": "4",
-            "description": "4 min · cloning a KVM virtual machine with virt-clone without copying its identity — the UUID, MAC addresses, hostname, machine ID, SSH host keys, cloud-init state and disk paths — then checking the clone is unique. From 2026",
-            "type": "video"
-          },
-          {
-            "channel_name": "Oliver Gaida",
-            "name": "KVM/qemu clone vm with virt-sysprep and virt-install",
-            "channel_link": "https://www.youtube.com/@olivergaida8335",
-            "link": "https://www.youtube.com/watch?v=EmI_PfbYmaQ",
-            "minutes": "10",
-            "description": "10 min · cloning a KVM/QEMU virtual machine — copying its disk image, cleaning the copy with virt-sysprep, and creating the new machine from it with virt-install. From 2024",
-            "type": "video"
-          },
-          {
-            "channel_name": "Learn Linux TV",
-            "name": "Getting Started with cloud-init",
-            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
-            "link": "https://www.youtube.com/watch?v=exeuvgPxd-E",
-            "minutes": "23",
-            "description": "23 min · cloud-init, which customises a Linux image the first time each copy boots — installing it, resetting it, configuring cloud.cfg to create a user, set the hostname and install packages, data sources, and testing it. From 2021",
-            "type": "video"
-          },
-          {
-            "channel_name": "Learn Linux TV",
-            "name": "Proxmox VE Made Easy – Complete Training Series (Part 10 - Backups & Snapshots)",
-            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
-            "link": "https://www.youtube.com/watch?v=NnKQnqoEm-I",
-            "minutes": "20",
-            "description": "20 min · Proxmox VE backups versus snapshots — taking and restoring a VM snapshot, with or without its RAM, then backups and their snapshot, suspend and stop modes, restoring a backup, and scheduled backup jobs. From 2021",
-            "type": "video"
-          },
-          {
-            "channel_name": "Servers tech",
-            "name": "virt-p2v howto",
-            "channel_link": "https://www.youtube.com/@serverstech1489",
-            "link": "https://www.youtube.com/watch?v=2DrHDtdpmcQ",
-            "minutes": "19",
-            "description": "19 min · virt-p2v — booting a physical machine (Windows 7 in the example) from it and converting it into a KVM virtual machine, then running and testing it in virt-manager. From 2019",
-            "type": "video"
-          },
-          {
-            "channel_name": "DevConf",
-            "name": "Virt-v2v - take out your VMware VMs to Linux",
-            "channel_link": "https://www.youtube.com/@DevConfs",
-            "link": "https://www.youtube.com/watch?v=lE9yxl0h1pg",
-            "minutes": "9",
-            "description": "9 min · lightning talk by Richard Jones, one of virt-v2v's original developers — what virt-v2v does to move VMware virtual machines onto Linux KVM, the tools that automate it, and questions on supported systems, scale and migration methods. From 2024",
-            "type": "video"
-          },
-          {
-            "channel_name": "XOR",
-            "name": "How Live Migration Actually Works (Moving a Running VM)",
-            "channel_link": "https://www.youtube.com/@xoorrr",
-            "link": "https://www.youtube.com/watch?v=O3JEbr4-OqE",
-            "minutes": "7",
-            "description": "7 min · moving a running VM without stopping it, followed on a real QEMU migration — what has to move, copying memory while the VM keeps writing to it, tracking dirty pages, deciding when to stop, what happens when it never catches up (auto-converge, post-copy), and the final pause of about 300 ms. From 2026",
-            "type": "video"
-          },
-          {
-            "channel_name": "SinaOnline",
-            "name": "Proxmox VM Live Migration | Migrate VM to another host without Downtime",
-            "channel_link": "https://www.youtube.com/@sinaonline",
-            "link": "https://www.youtube.com/watch?v=5KW2sksHuig",
-            "minutes": "15",
-            "description": "15 min · live-migrating a Proxmox VM to another host without downtime — preparing the disk and the VM, the error that blocks the first attempt and its fix, then the migration itself. From 2024",
-            "type": "video"
-          },
-          {
-            "channel_name": "DevConf",
-            "name": "Container Live Migration - DevConf.CZ 2021",
-            "channel_link": "https://www.youtube.com/@DevConfs",
-            "link": "https://www.youtube.com/watch?v=DDJxqV98b4U",
-            "minutes": "39",
-            "description": "39 min · conference talk by Adrian Reber — what container migration means, how CRIU checkpoints a running process and restores it elsewhere and the tricks it uses to do so, how it is built into container runtimes, and a live migration demo. From 2021",
-            "type": "video"
-          },
-          {
-            "channel_name": "Amazon Web Services",
-            "name": "AWS Application Migration Service Architecture",
-            "channel_link": "https://www.youtube.com/@amazonwebservices",
-            "link": "https://www.youtube.com/watch?v=ao8geVzmmRo",
-            "minutes": "10",
-            "description": "10 min · AWS Application Migration Service — continuously replicating a server's disks into AWS from any source, the staging volumes and their snapshots, launch settings, and launching the copy as an EC2 instance. From 2021",
-            "type": "video"
-          },
-          {
-            "channel_name": "KodeKloud",
-            "name": "HashiCorp Packer Tutorial: Building Custom Images for AWS, Azure, and Docker",
-            "channel_link": "https://www.youtube.com/@KodeKloud",
-            "link": "https://www.youtube.com/watch?v=OmQRpi3CSjU",
-            "minutes": "29",
-            "description": "29 min · Packer — what it is, mutable versus immutable infrastructure, building custom machine images and the workflow around them, then a demo. From 2023",
-            "type": "video"
-          }
-        ]
-      },
-      {
-        "name": "Disk Encryption",
-        "videos": [
-          {
-            "channel_name": "MichaelsTechTutorials",
-            "name": "Linux Command Line SMARTmontools",
-            "channel_link": "https://www.youtube.com/@MichaelsTechTutorials",
-            "link": "https://www.youtube.com/watch?v=KuE7IE2GsI4",
-            "minutes": "14",
-            "description": "14 min · smartctl and the drive health figures that warn before a disk fails",
-            "type": "video"
-          },
-          {
-            "channel_name": "Awesome Linux",
-            "name": "LVM vs RAID",
-            "channel_link": "https://www.youtube.com/@awesomelinux",
-            "link": "https://www.youtube.com/watch?v=y7LiJqz52AE",
-            "minutes": "3",
-            "description": "3 min · why they aren't alternatives — RAID (0, 1, 5) keeps data alive when a disk fails while LVM pools disks into volume groups you can resize and snapshot — and the usual stack: disks, an mdadm array, LVM on top, then the filesystem. From 2026",
-            "type": "video"
-          },
-          {
-            "channel_name": "MichaelsTechTutorials",
-            "name": "Linux Command Line (91) LVM part 1",
-            "channel_link": "https://www.youtube.com/@MichaelsTechTutorials",
-            "link": "https://www.youtube.com/watch?v=LlXqSGZs4uM",
-            "minutes": "11",
-            "description": "11 min · the start of the series — what LVM is and how its layers fit together",
-            "type": "video"
-          },
-          {
-            "channel_name": "MichaelsTechTutorials",
-            "name": "Linux Command Line (92) LVM part 2: add a file system and remove LVM",
-            "channel_link": "https://www.youtube.com/@MichaelsTechTutorials",
-            "link": "https://www.youtube.com/watch?v=vjg2TqKNi-w",
-            "minutes": "7",
-            "description": "7 min · putting a filesystem on a logical volume, then taking LVM apart again",
-            "type": "video"
-          },
-          {
-            "channel_name": "MichaelsTechTutorials",
-            "name": "Linux Command Line (93) LVM part 3: a closer look",
-            "channel_link": "https://www.youtube.com/@MichaelsTechTutorials",
-            "link": "https://www.youtube.com/watch?v=Fa94S1s2SkM",
-            "minutes": "12",
-            "description": "12 min · a closer look at what LVM has built",
-            "type": "video"
-          },
-          {
-            "channel_name": "MichaelsTechTutorials",
-            "name": "Linux Command Line (94) LVM part 4: expand LVM",
-            "channel_link": "https://www.youtube.com/@MichaelsTechTutorials",
-            "link": "https://www.youtube.com/watch?v=7H0d8aCq2OA",
-            "minutes": "13",
-            "description": "13 min · growing a logical volume and the filesystem on it",
-            "type": "video"
-          },
-          {
-            "channel_name": "MichaelsTechTutorials",
-            "name": "Linux Command Line (95) LVM part 5: RAID 1 mirror",
-            "channel_link": "https://www.youtube.com/@MichaelsTechTutorials",
-            "link": "https://www.youtube.com/watch?v=bEpyw3buLVU",
-            "minutes": "13",
-            "description": "13 min · a RAID 1 mirror built with LVM",
-            "type": "video"
-          },
-          {
-            "channel_name": "MichaelsTechTutorials",
-            "name": "Linux Command Line (96) LVM part 6: RAID 0",
-            "channel_link": "https://www.youtube.com/@MichaelsTechTutorials",
-            "link": "https://www.youtube.com/watch?v=3IQ3Yx8RJHw",
-            "minutes": "6",
-            "description": "6 min · RAID 0 striping with LVM",
-            "type": "video"
-          },
-          {
-            "channel_name": "MichaelsTechTutorials",
-            "name": "Linux Command Line (97) LVM part 7: linear or RAID",
-            "channel_link": "https://www.youtube.com/@MichaelsTechTutorials",
-            "link": "https://www.youtube.com/watch?v=mYgU0FLNbUM",
-            "minutes": "8",
-            "description": "8 min · choosing between a plain linear volume and an LVM RAID",
-            "type": "video"
-          },
-          {
-            "channel_name": "MichaelsTechTutorials",
-            "name": "Linux Command Line (98) LVM part 8: RAID 5",
-            "channel_link": "https://www.youtube.com/@MichaelsTechTutorials",
-            "link": "https://www.youtube.com/watch?v=7PTW1pst67I",
-            "minutes": "13",
-            "description": "13 min · RAID 5 with LVM",
-            "type": "video"
-          },
-          {
-            "channel_name": "MichaelsTechTutorials",
-            "name": "Linux Command Line (99) LVM part 9: LVM on Ubuntu",
-            "channel_link": "https://www.youtube.com/@MichaelsTechTutorials",
-            "link": "https://www.youtube.com/watch?v=uz-MPJHYgwE",
-            "minutes": "10",
-            "description": "10 min · LVM on Ubuntu",
-            "type": "video"
-          },
-          {
-            "channel_name": "MichaelsTechTutorials",
-            "name": "Linux Command Line (112) LUKS part 1",
-            "channel_link": "https://www.youtube.com/@MichaelsTechTutorials",
-            "link": "https://www.youtube.com/watch?v=HjQICdVQDEo",
-            "minutes": "8",
-            "description": "8 min · the first part of his LUKS series",
-            "type": "video"
-          },
-          {
-            "channel_name": "MichaelsTechTutorials",
-            "name": "Linux Command Line (113) LUKS part 2: LUKS from the command line",
-            "channel_link": "https://www.youtube.com/@MichaelsTechTutorials",
-            "link": "https://www.youtube.com/watch?v=YQ438fAQang",
-            "minutes": "10",
-            "description": "10 min · creating and opening an encrypted volume with cryptsetup",
-            "type": "video"
-          },
-          {
-            "channel_name": "MichaelsTechTutorials",
-            "name": "Linux Command Line (114) LUKS part 3: add, remove and change passwords",
-            "channel_link": "https://www.youtube.com/@MichaelsTechTutorials",
-            "link": "https://www.youtube.com/watch?v=0fSs0zWGX9I",
-            "minutes": "8",
-            "description": "8 min · LUKS key slots — more than one password can open the same drive, and any one can be revoked",
-            "type": "video"
-          },
-          {
-            "channel_name": "MichaelsTechTutorials",
-            "name": "Linux Command Line (115) LUKS part 4: secure from single-user boot",
-            "channel_link": "https://www.youtube.com/@MichaelsTechTutorials",
-            "link": "https://www.youtube.com/watch?v=Cds5XdKXIpo",
-            "minutes": "10",
-            "description": "10 min · closing the way round the password through single-user boot",
-            "type": "video"
           }
         ]
       }
