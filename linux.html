@@ -522,8 +522,8 @@ function render(light, heavy) {
     /* numbering: playlists get p1.., singles get v1.. across all of Light */
     let np = 0, nv = 0;
 
-    /* collect every Light channel for the bar: its item count (a playlist counts as one), its playlists and its
-       Light runtime */
+    /* collect Light's channels: item count (a playlist counts as one), playlists and Light runtime. The bar shows
+       those with at least one playlist or 10 videos */
     const chanCount = new Map();
     const chanPls = new Map();
     const chanSecs = new Map();
@@ -537,6 +537,7 @@ function render(light, heavy) {
             }
         }
     }
+    const inBar = name => chanPls.has(name) || (chanCount.get(name) || 0) >= 10;
     /* each bar channel's first Light row gets an id, in order of appearance, for the bar to jump to */
     const chanFirst = new Map();
 
@@ -585,7 +586,7 @@ function render(light, heavy) {
                 const isPl = v.type === "playlist";
                 const tag = isPl ? "p" + (++np) : "v" + (++nv);
                 const id = slug(chId, v.name);
-                const first = v.channel_name && !chanFirst.has(v.channel_name);
+                const first = v.channel_name && inBar(v.channel_name) && !chanFirst.has(v.channel_name);
                 if (first) chanFirst.set(v.channel_name, "chan-" + (chanFirst.size + 1));
                 const byHtml = v.channel_name
                     ? (v.channel_link
