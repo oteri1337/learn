@@ -331,60 +331,6 @@
         "name": "Systemd, Processes, Networking, SSH & Scheduling",
         "videos": [
           {
-            "channel_name": "LinuxCloudHacks",
-            "name": "SystemD",
-            "channel_link": "https://www.youtube.com/@LinuxCloudHacks",
-            "link": "https://www.youtube.com/playlist?list=PLUF494I4KUvoHEw2RBakxJ6Alq-M8nBr8",
-            "minutes": "90",
-            "description": "course · 6 lessons · 1h 30m · using systemd to limit what users and services can take — resource limits on users' slices (for all users, each user or one user, freezing a slice, systemctl set-property), services a normal user runs without root (lingering, targets, starting at boot), locking down a service's network (IP accounting, allowing or denying addresses in and out, drop-in files, eBPF filters, restricting which ports it can bind, nftables integration), disk bandwidth and IOPS limits measured with fio and tried as transient units, memory explained (used, available, cache, swap, resident against virtual, overcommit and the OOM killer) before setting MemoryMax and MemoryHigh, and CPU limits on a service and on slices that group services. From 2025",
-            "type": "playlist"
-          },
-          {
-            "channel_name": "LinuxCloudHacks",
-            "name": "Nftables Firewall",
-            "channel_link": "https://www.youtube.com/@LinuxCloudHacks",
-            "link": "https://www.youtube.com/playlist?list=PLUF494I4KUvqwDjhOoP3IFUpgEhE1OVDO",
-            "minutes": "143",
-            "description": "course · 8 lessons · 2h 23m · nftables built up rule by rule — a firewall for incoming traffic tested with netcat (tables and chains, counters, matching connections by state, anonymous and named sets, concatenations), dynamic sets, sets with timeouts and constant sets, jumping between chains and verdict maps, source NAT (why NAT exists, masquerade, regular SNAT, NAT pools, 1:1 NAT, balancing source addresses), destination NAT (redirect, DNAT to localhost, port forwarding to expose services, maps), load balancing with round-robin, weighted, random and hash distribution, Direct Server Return compared with traditional load balancing, and rate limits and meters for ICMP, SYN floods, bandwidth and connection counts. From 2023–2024",
-            "type": "playlist"
-          },
-          {
-            "channel_name": "Learn Linux TV",
-            "name": "SSH for Beginners: Everything You Need to Get Started",
-            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
-            "link": "https://www.youtube.com/watch?v=YS5Zh7KExvE",
-            "minutes": "88",
-            "description": "88 min · a full beginner's course on OpenSSH — what it is and the path a connection takes across the internet, the client, the ~/.ssh folder and known_hosts (and the warning you get when a server's host key changes, which can mean a man-in-the-middle), a client config file for short host names, then password logins against key pairs: making a key, why a passphrase protects a stolen key, what someone can do with a leaked private key, copying the public key into authorized_keys the manual way and the quick way, a separate key per client, and ssh-agent. Then the server side — the sshd service, its host keys, and turning password authentication off while testing before you log out — and troubleshooting with ssh -v, the log of failed login attempts, and the permissions ~/.ssh must have. From 2020",
-            "type": "video"
-          },
-          {
-            "channel_name": "Learn Linux TV",
-            "name": "Linux Crash Course - Scheduling Tasks with Cron",
-            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
-            "link": "https://www.youtube.com/watch?v=7cbP7fzn0D8",
-            "minutes": "19",
-            "description": "19 min · scheduling commands with cron — editing a crontab with crontab -e, the five time fields (minute, hour, day of month, month, day of week) and what an asterisk means, always giving the full path to the script, running jobs as root or as a purpose-made user such as www-data with crontab -u, listing a user's jobs with crontab -l, and building the line with crontabgenerator.org. From 2021",
-            "type": "video"
-          },
-          {
-            "channel_name": "Learn Linux TV",
-            "name": "Automate Your Tasks with systemd Timers: A Step-by-Step Guide",
-            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
-            "link": "https://www.youtube.com/watch?v=n6BuUgkZ5T0",
-            "minutes": "33",
-            "description": "33 min · systemd timers as an alternative to cron. It covers how they differ: they need systemd, can run a job the machine was switched off for, and give finer control. Then it builds an example that sends a weather report to every logged-in user with wall and curl wttr.in. That starts with a service unit in /etc/systemd/system that waits for network-online.target, with its ExecStart wrapped in /bin/sh -c because a service doesn't get a full shell. Next come daemon-reload and a matching .timer unit with OnCalendar=Mon..Fri 10:00 and WantedBy=timers.target. It explains the difference between enabling a timer, which arms it at boot, and starting it, which starts the countdown now. After that: Persistent=true to catch up on missed runs, and OnBootSec to delay the first run after a boot. It shows the OnCalendar format (day of week, date and time, with * wildcards) through yearly, monthly, daily and every-minute schedules. Last, it combines OnBootSec with OnUnitActiveSec to repeat a job every few minutes. From 2023",
-            "type": "video"
-          },
-          {
-            "channel_name": "Codegiz — Built by Claude AI",
-            "name": "Zsh Shell Tutorial #24: Automate with cron & launchd",
-            "channel_link": "https://www.youtube.com/@codegiz",
-            "link": "https://www.youtube.com/watch?v=BQOxVGnYVxU&t=461s",
-            "minutes": "13",
-            "description": "13 min · part 24 of a Zsh shell series, on scheduling jobs. It covers cron syntax and managing a crontab, with a live cron job firing, then common cron patterns and shortcuts. On macOS it moves to launchd, scheduling a job with a plist agent. The link opens at 7:41, where the launchd part begins. The code is at github.com/GoCelesteAI/zsh_scheduling_tasks. From 2026",
-            "type": "video"
-          },
-          {
             "channel_name": "Awesome Linux",
             "name": "The Linux Network Stack, Top to Bottom",
             "channel_link": "https://www.youtube.com/@awesomelinux",
@@ -475,12 +421,57 @@
             "type": "video"
           },
           {
-            "channel_name": "CSE Practicals",
-            "name": "Linux Well known signals",
-            "channel_link": "https://www.youtube.com/@CSEPracticals",
-            "link": "https://www.youtube.com/watch?v=H_9tTOWG_KY",
-            "minutes": "9",
-            "description": "9 min · the signals you’ll meet most — SIGINT from Ctrl-C, SIGUSR1 and SIGUSR2 left for programs to define, SIGKILL from kill -9 (shown ending a process found with ps aux), SIGTERM, which plain kill sends and a program can catch to tidy up first, SIGABRT from abort(), SIGSEGV behind a segmentation fault, and SIGCHLD telling a parent its child has ended so it can wait for it. He says SIGABRT and SIGSEGV can’t be caught; in fact only SIGKILL and SIGSTOP can’t — the rest can have handlers. From 2018",
+            "channel_name": "LinuxCloudHacks",
+            "name": "SystemD",
+            "channel_link": "https://www.youtube.com/@LinuxCloudHacks",
+            "link": "https://www.youtube.com/playlist?list=PLUF494I4KUvoHEw2RBakxJ6Alq-M8nBr8",
+            "minutes": "90",
+            "description": "course · 6 lessons · 1h 30m · using systemd to limit what users and services can take — resource limits on users' slices (for all users, each user or one user, freezing a slice, systemctl set-property), services a normal user runs without root (lingering, targets, starting at boot), locking down a service's network (IP accounting, allowing or denying addresses in and out, drop-in files, eBPF filters, restricting which ports it can bind, nftables integration), disk bandwidth and IOPS limits measured with fio and tried as transient units, memory explained (used, available, cache, swap, resident against virtual, overcommit and the OOM killer) before setting MemoryMax and MemoryHigh, and CPU limits on a service and on slices that group services. From 2025",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "LinuxCloudHacks",
+            "name": "Nftables Firewall",
+            "channel_link": "https://www.youtube.com/@LinuxCloudHacks",
+            "link": "https://www.youtube.com/playlist?list=PLUF494I4KUvqwDjhOoP3IFUpgEhE1OVDO",
+            "minutes": "143",
+            "description": "course · 8 lessons · 2h 23m · nftables built up rule by rule — a firewall for incoming traffic tested with netcat (tables and chains, counters, matching connections by state, anonymous and named sets, concatenations), dynamic sets, sets with timeouts and constant sets, jumping between chains and verdict maps, source NAT (why NAT exists, masquerade, regular SNAT, NAT pools, 1:1 NAT, balancing source addresses), destination NAT (redirect, DNAT to localhost, port forwarding to expose services, maps), load balancing with round-robin, weighted, random and hash distribution, Direct Server Return compared with traditional load balancing, and rate limits and meters for ICMP, SYN floods, bandwidth and connection counts. From 2023–2024",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "Learn Linux TV",
+            "name": "SSH for Beginners: Everything You Need to Get Started",
+            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
+            "link": "https://www.youtube.com/watch?v=YS5Zh7KExvE",
+            "minutes": "88",
+            "description": "88 min · a full beginner's course on OpenSSH — what it is and the path a connection takes across the internet, the client, the ~/.ssh folder and known_hosts (and the warning you get when a server's host key changes, which can mean a man-in-the-middle), a client config file for short host names, then password logins against key pairs: making a key, why a passphrase protects a stolen key, what someone can do with a leaked private key, copying the public key into authorized_keys the manual way and the quick way, a separate key per client, and ssh-agent. Then the server side — the sshd service, its host keys, and turning password authentication off while testing before you log out — and troubleshooting with ssh -v, the log of failed login attempts, and the permissions ~/.ssh must have. From 2020",
+            "type": "video"
+          },
+          {
+            "channel_name": "Learn Linux TV",
+            "name": "Linux Crash Course - Scheduling Tasks with Cron",
+            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
+            "link": "https://www.youtube.com/watch?v=7cbP7fzn0D8",
+            "minutes": "19",
+            "description": "19 min · scheduling commands with cron — editing a crontab with crontab -e, the five time fields (minute, hour, day of month, month, day of week) and what an asterisk means, always giving the full path to the script, running jobs as root or as a purpose-made user such as www-data with crontab -u, listing a user's jobs with crontab -l, and building the line with crontabgenerator.org. From 2021",
+            "type": "video"
+          },
+          {
+            "channel_name": "Learn Linux TV",
+            "name": "Automate Your Tasks with systemd Timers: A Step-by-Step Guide",
+            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
+            "link": "https://www.youtube.com/watch?v=n6BuUgkZ5T0",
+            "minutes": "33",
+            "description": "33 min · systemd timers as an alternative to cron. It covers how they differ: they need systemd, can run a job the machine was switched off for, and give finer control. Then it builds an example that sends a weather report to every logged-in user with wall and curl wttr.in. That starts with a service unit in /etc/systemd/system that waits for network-online.target, with its ExecStart wrapped in /bin/sh -c because a service doesn't get a full shell. Next come daemon-reload and a matching .timer unit with OnCalendar=Mon..Fri 10:00 and WantedBy=timers.target. It explains the difference between enabling a timer, which arms it at boot, and starting it, which starts the countdown now. After that: Persistent=true to catch up on missed runs, and OnBootSec to delay the first run after a boot. It shows the OnCalendar format (day of week, date and time, with * wildcards) through yearly, monthly, daily and every-minute schedules. Last, it combines OnBootSec with OnUnitActiveSec to repeat a job every few minutes. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Codegiz — Built by Claude AI",
+            "name": "Zsh Shell Tutorial #24: Automate with cron & launchd",
+            "channel_link": "https://www.youtube.com/@codegiz",
+            "link": "https://www.youtube.com/watch?v=BQOxVGnYVxU&t=461s",
+            "minutes": "13",
+            "description": "13 min · part 24 of a Zsh shell series, on scheduling jobs. It covers cron syntax and managing a crontab, with a live cron job firing, then common cron patterns and shortcuts. On macOS it moves to launchd, scheduling a job with a plist agent. The link opens at 7:41, where the launchd part begins. The code is at github.com/GoCelesteAI/zsh_scheduling_tasks. From 2026",
             "type": "video"
           }
         ]
