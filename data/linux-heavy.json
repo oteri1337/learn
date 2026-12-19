@@ -873,12 +873,7 @@
             "type": "video"
           }
         ]
-      }
-    ]
-  },
-  "2": {
-    "name": "Web Tech",
-    "sections": [
+      },
       {
         "name": "Comprehensive",
         "videos": [
@@ -1009,12 +1004,7 @@
             "type": "video"
           }
         ]
-      }
-    ]
-  },
-  "3": {
-    "name": "Storage",
-    "sections": [
+      },
       {
         "name": "File Recovery: Snapshots, Backups, Undelete",
         "videos": [
