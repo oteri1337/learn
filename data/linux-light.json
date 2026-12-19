@@ -310,67 +310,8 @@
         ]
       },
       {
-        "name": "Networking",
+        "name": "Processes",
         "videos": [
-          {
-            "channel_name": "Sunny Classroom",
-            "name": "OSI model and related",
-            "channel_link": "https://www.youtube.com/@sunnyclassroom24",
-            "link": "https://www.youtube.com/playlist?list=PLSNNzog5eydtQcezP4OrrLL5preHLLkGA",
-            "minutes": "48",
-            "description": "course · 7 lessons · 48 min · the OSI model’s seven layers, encapsulation and the protocol data unit at each layer, TCP against UDP, how TCP opens and closes a session, collision and broadcast domains with hubs, switches and routers, ARP, and the TCP/IP model and its suite of protocols. From 2018–2019",
-            "type": "playlist"
-          },
-          {
-            "channel_name": "Sunny Classroom",
-            "name": "IPv4 Basics",
-            "channel_link": "https://www.youtube.com/@sunnyclassroom24",
-            "link": "https://www.youtube.com/playlist?list=PLSNNzog5eydt_plAtt3k_LYuIXrAS4aDZ",
-            "minutes": "134",
-            "description": "course · 15 lessons · 2h 14m · IP addressing from the ground up — the five classes of IPv4 addresses, converting between binary, decimal and hexadecimal, what a subnet mask does, how a computer decides whether to talk to a host directly or through a router, counting usable host IDs, subnetting (a class B network and subnetting a subnet included), VLSM worked through as a CompTIA Network+ simulation question, special and private addresses, NAT in its SNAT, DNAT, PAT and port-forwarding forms, and how DHCP hands out addresses. From 2018–2020",
-            "type": "playlist"
-          },
-          {
-            "channel_name": "Sunny Classroom",
-            "name": "Networking Security Devices",
-            "channel_link": "https://www.youtube.com/@sunnyclassroom24",
-            "link": "https://www.youtube.com/playlist?list=PLSNNzog5eyds5VyHxsbeh6LRMVkjnvm15",
-            "minutes": "25",
-            "description": "playlist · 5 videos · 25 min · the devices that guard a network — IDS against IPS, honeynets and the DMZ, proxy servers, firewalls, and access control lists on a router. From 2018",
-            "type": "playlist"
-          }
-        ]
-      },
-      {
-        "name": "Linux Networking & Processes",
-        "videos": [
-          {
-            "channel_name": "Awesome Linux",
-            "name": "The Linux Network Stack, Top to Bottom",
-            "channel_link": "https://www.youtube.com/@awesomelinux",
-            "link": "https://www.youtube.com/watch?v=SF9Zfyhicx8",
-            "minutes": "4",
-            "description": "4 min · a request's path down through the kernel — the socket layer (a socket is just a file descriptor), TCP or UDP breaking data into segments, IP addressing and routing, the device driver and the network card — each layer doing one job. From 2026",
-            "type": "video"
-          },
-          {
-            "channel_name": "Awesome Linux",
-            "name": "How a Packet Travels Through iptables",
-            "channel_link": "https://www.youtube.com/@awesomelinux",
-            "link": "https://www.youtube.com/watch?v=N5Y58p3Wzwc",
-            "minutes": "3",
-            "description": "3 min · where a rule actually applies — the raw, mangle, nat and filter tables in their fixed order, a packet entering through PREROUTING, the routing decision sending it to INPUT or FORWARD, locally generated replies leaving through OUTPUT and POSTROUTING, and why the first matching rule wins and the chain's default policy catches the rest. From 2026",
-            "type": "video"
-          },
-          {
-            "channel_name": "Awesome Linux",
-            "name": "epoll: How Linux Handles 10,000 Connections",
-            "channel_link": "https://www.youtube.com/@awesomelinux",
-            "link": "https://www.youtube.com/watch?v=MzLZhAShgs0",
-            "minutes": "4",
-            "description": "4 min · how one thread can watch 10,000 connections — why a thread per connection wastes memory and select and poll copy and scan every descriptor on each call, and how epoll registers sockets once and wakes the process only with the ones that are ready; the reason Redis, Node.js and Go perform the way they do on Linux. From 2026",
-            "type": "video"
-          },
           {
             "channel_name": "Awesome Linux",
             "name": "systemd vs OpenRC vs SysVinit",
@@ -436,24 +377,6 @@
           },
           {
             "channel_name": "Learn Linux TV",
-            "name": "SSH for Beginners: Everything You Need to Get Started",
-            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
-            "link": "https://www.youtube.com/watch?v=YS5Zh7KExvE",
-            "minutes": "88",
-            "description": "88 min · a full beginner's course on OpenSSH — what it is and the path a connection takes across the internet, the client, the ~/.ssh folder and known_hosts (and the warning you get when a server's host key changes, which can mean a man-in-the-middle), a client config file for short host names, then password logins against key pairs: making a key, why a passphrase protects a stolen key, what someone can do with a leaked private key, copying the public key into authorized_keys the manual way and the quick way, a separate key per client, and ssh-agent. Then the server side — the sshd service, its host keys, and turning password authentication off while testing before you log out — and troubleshooting with ssh -v, the log of failed login attempts, and the permissions ~/.ssh must have. From 2020",
-            "type": "video"
-          },
-          {
-            "channel_name": "Learn Linux TV",
-            "name": "Linux Crash Course - Scheduling Tasks with Cron",
-            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
-            "link": "https://www.youtube.com/watch?v=7cbP7fzn0D8",
-            "minutes": "19",
-            "description": "19 min · scheduling commands with cron — editing a crontab with crontab -e, the five time fields (minute, hour, day of month, month, day of week) and what an asterisk means, always giving the full path to the script, running jobs as root or as a purpose-made user such as www-data with crontab -u, listing a user's jobs with crontab -l, and building the line with crontabgenerator.org. From 2021",
-            "type": "video"
-          },
-          {
-            "channel_name": "Learn Linux TV",
             "name": "Automate Your Tasks with systemd Timers: A Step-by-Step Guide",
             "channel_link": "https://www.youtube.com/@LearnLinuxTV",
             "link": "https://www.youtube.com/watch?v=n6BuUgkZ5T0",
@@ -469,6 +392,88 @@
             "minutes": "90",
             "description": "course · 6 lessons · 1h 30m · using systemd to limit what users and services can take — resource limits on users' slices (for all users, each user or one user, freezing a slice, systemctl set-property), services a normal user runs without root (lingering, targets, starting at boot), locking down a service's network (IP accounting, allowing or denying addresses in and out, drop-in files, eBPF filters, restricting which ports it can bind, nftables integration), disk bandwidth and IOPS limits measured with fio and tried as transient units, memory explained (used, available, cache, swap, resident against virtual, overcommit and the OOM killer) before setting MemoryMax and MemoryHigh, and CPU limits on a service and on slices that group services. From 2025",
             "type": "playlist"
+          }
+        ]
+      },
+      {
+        "name": "Networking",
+        "videos": [
+          {
+            "channel_name": "Sunny Classroom",
+            "name": "OSI model and related",
+            "channel_link": "https://www.youtube.com/@sunnyclassroom24",
+            "link": "https://www.youtube.com/playlist?list=PLSNNzog5eydtQcezP4OrrLL5preHLLkGA",
+            "minutes": "48",
+            "description": "course · 7 lessons · 48 min · the OSI model’s seven layers, encapsulation and the protocol data unit at each layer, TCP against UDP, how TCP opens and closes a session, collision and broadcast domains with hubs, switches and routers, ARP, and the TCP/IP model and its suite of protocols. From 2018–2019",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "Sunny Classroom",
+            "name": "IPv4 Basics",
+            "channel_link": "https://www.youtube.com/@sunnyclassroom24",
+            "link": "https://www.youtube.com/playlist?list=PLSNNzog5eydt_plAtt3k_LYuIXrAS4aDZ",
+            "minutes": "134",
+            "description": "course · 15 lessons · 2h 14m · IP addressing from the ground up — the five classes of IPv4 addresses, converting between binary, decimal and hexadecimal, what a subnet mask does, how a computer decides whether to talk to a host directly or through a router, counting usable host IDs, subnetting (a class B network and subnetting a subnet included), VLSM worked through as a CompTIA Network+ simulation question, special and private addresses, NAT in its SNAT, DNAT, PAT and port-forwarding forms, and how DHCP hands out addresses. From 2018–2020",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "Sunny Classroom",
+            "name": "Networking Security Devices",
+            "channel_link": "https://www.youtube.com/@sunnyclassroom24",
+            "link": "https://www.youtube.com/playlist?list=PLSNNzog5eyds5VyHxsbeh6LRMVkjnvm15",
+            "minutes": "25",
+            "description": "playlist · 5 videos · 25 min · the devices that guard a network — IDS against IPS, honeynets and the DMZ, proxy servers, firewalls, and access control lists on a router. From 2018",
+            "type": "playlist"
+          }
+        ]
+      },
+      {
+        "name": "Linux Networking & Processes",
+        "videos": [
+          {
+            "channel_name": "Awesome Linux",
+            "name": "The Linux Network Stack, Top to Bottom",
+            "channel_link": "https://www.youtube.com/@awesomelinux",
+            "link": "https://www.youtube.com/watch?v=SF9Zfyhicx8",
+            "minutes": "4",
+            "description": "4 min · a request's path down through the kernel — the socket layer (a socket is just a file descriptor), TCP or UDP breaking data into segments, IP addressing and routing, the device driver and the network card — each layer doing one job. From 2026",
+            "type": "video"
+          },
+          {
+            "channel_name": "Awesome Linux",
+            "name": "How a Packet Travels Through iptables",
+            "channel_link": "https://www.youtube.com/@awesomelinux",
+            "link": "https://www.youtube.com/watch?v=N5Y58p3Wzwc",
+            "minutes": "3",
+            "description": "3 min · where a rule actually applies — the raw, mangle, nat and filter tables in their fixed order, a packet entering through PREROUTING, the routing decision sending it to INPUT or FORWARD, locally generated replies leaving through OUTPUT and POSTROUTING, and why the first matching rule wins and the chain's default policy catches the rest. From 2026",
+            "type": "video"
+          },
+          {
+            "channel_name": "Awesome Linux",
+            "name": "epoll: How Linux Handles 10,000 Connections",
+            "channel_link": "https://www.youtube.com/@awesomelinux",
+            "link": "https://www.youtube.com/watch?v=MzLZhAShgs0",
+            "minutes": "4",
+            "description": "4 min · how one thread can watch 10,000 connections — why a thread per connection wastes memory and select and poll copy and scan every descriptor on each call, and how epoll registers sockets once and wakes the process only with the ones that are ready; the reason Redis, Node.js and Go perform the way they do on Linux. From 2026",
+            "type": "video"
+          },
+          {
+            "channel_name": "Learn Linux TV",
+            "name": "SSH for Beginners: Everything You Need to Get Started",
+            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
+            "link": "https://www.youtube.com/watch?v=YS5Zh7KExvE",
+            "minutes": "88",
+            "description": "88 min · a full beginner's course on OpenSSH — what it is and the path a connection takes across the internet, the client, the ~/.ssh folder and known_hosts (and the warning you get when a server's host key changes, which can mean a man-in-the-middle), a client config file for short host names, then password logins against key pairs: making a key, why a passphrase protects a stolen key, what someone can do with a leaked private key, copying the public key into authorized_keys the manual way and the quick way, a separate key per client, and ssh-agent. Then the server side — the sshd service, its host keys, and turning password authentication off while testing before you log out — and troubleshooting with ssh -v, the log of failed login attempts, and the permissions ~/.ssh must have. From 2020",
+            "type": "video"
+          },
+          {
+            "channel_name": "Learn Linux TV",
+            "name": "Linux Crash Course - Scheduling Tasks with Cron",
+            "channel_link": "https://www.youtube.com/@LearnLinuxTV",
+            "link": "https://www.youtube.com/watch?v=7cbP7fzn0D8",
+            "minutes": "19",
+            "description": "19 min · scheduling commands with cron — editing a crontab with crontab -e, the five time fields (minute, hour, day of month, month, day of week) and what an asterisk means, always giving the full path to the script, running jobs as root or as a purpose-made user such as www-data with crontab -u, listing a user's jobs with crontab -l, and building the line with crontabgenerator.org. From 2021",
+            "type": "video"
           },
           {
             "channel_name": "LinuxCloudHacks",
@@ -490,7 +495,6 @@
           }
         ]
       },
-
       {
         "name": "Containers",
         "videos": [
