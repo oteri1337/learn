@@ -337,6 +337,29 @@
         ]
       },
       {
+        "name": "Git Basics",
+        "videos": [
+          {
+            "channel_name": "Engineer Man",
+            "name": "Git Good",
+            "channel_link": "https://www.youtube.com/@EngineerMan",
+            "link": "https://www.youtube.com/playlist?list=PLlcnQQJK8SUjuzpRx0U-VEUzhmJD7vGbO",
+            "minutes": "46",
+            "description": "playlist · 4 videos · 46 min · Git from the beginning — what it is, why you need it and how to install it, then the everyday commands (clone, remote, status, staging with add, commit, reset, push, how fetch differs from pull, branch, checkout, merge, log and diff). It goes on to working alone: going back to any earlier commit, tagging releases, trying ideas on a branch you can throw away, and keeping a central copy to deploy from. The last part is on using Git in a team. From 2021",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "CodeLucky",
+            "name": "Git Hooks Explained: Automate Your Workflow (Client-side & Server-side)",
+            "channel_link": "https://www.youtube.com/@thecodelucky",
+            "link": "https://www.youtube.com/watch?v=E936kwrsAIQ",
+            "minutes": "3",
+            "description": "3 min · what Git hooks are, where they live and how to create one, and how client-side hooks differ from server-side ones — pre-commit to stop bad code being committed, commit-msg to enforce a message format, pre-receive to protect the server, and post-receive to trigger a deployment. From 2026",
+            "type": "video"
+          }
+        ]
+      },
+      {
         "name": "Processes",
         "videos": [
           {
@@ -419,29 +442,6 @@
             "minutes": "90",
             "description": "course · 6 lessons · 1h 30m · using systemd to limit what users and services can take — resource limits on users' slices (for all users, each user or one user, freezing a slice, systemctl set-property), services a normal user runs without root (lingering, targets, starting at boot), locking down a service's network (IP accounting, allowing or denying addresses in and out, drop-in files, eBPF filters, restricting which ports it can bind, nftables integration), disk bandwidth and IOPS limits measured with fio and tried as transient units, memory explained (used, available, cache, swap, resident against virtual, overcommit and the OOM killer) before setting MemoryMax and MemoryHigh, and CPU limits on a service and on slices that group services. From 2025",
             "type": "playlist"
-          }
-        ]
-      },
-      {
-        "name": "Git Basics",
-        "videos": [
-          {
-            "channel_name": "Engineer Man",
-            "name": "Git Good",
-            "channel_link": "https://www.youtube.com/@EngineerMan",
-            "link": "https://www.youtube.com/playlist?list=PLlcnQQJK8SUjuzpRx0U-VEUzhmJD7vGbO",
-            "minutes": "46",
-            "description": "playlist · 4 videos · 46 min · Git from the beginning — what it is, why you need it and how to install it, then the everyday commands (clone, remote, status, staging with add, commit, reset, push, how fetch differs from pull, branch, checkout, merge, log and diff). It goes on to working alone: going back to any earlier commit, tagging releases, trying ideas on a branch you can throw away, and keeping a central copy to deploy from. The last part is on using Git in a team. From 2021",
-            "type": "playlist"
-          },
-          {
-            "channel_name": "CodeLucky",
-            "name": "Git Hooks Explained: Automate Your Workflow (Client-side & Server-side)",
-            "channel_link": "https://www.youtube.com/@thecodelucky",
-            "link": "https://www.youtube.com/watch?v=E936kwrsAIQ",
-            "minutes": "3",
-            "description": "3 min · what Git hooks are, where they live and how to create one, and how client-side hooks differ from server-side ones — pre-commit to stop bad code being committed, commit-msg to enforce a message format, pre-receive to protect the server, and post-receive to trigger a deployment. From 2026",
-            "type": "video"
           }
         ]
       },
