@@ -357,6 +357,10 @@
         ]
       },
       {
+        "name": "Bash Scripting",
+        "videos": []
+      },
+      {
         "name": "Operations",
         "videos": [
           {
@@ -884,15 +888,6 @@
             "link": "https://www.youtube.com/playlist?list=PLnrmLjoInKWgUTezOTaIIrAwCIfO8JbTR",
             "minutes": "417",
             "description": "course · 63 lessons · 6h 57m · the first 63 lessons, a few minutes each — MariaDB administration that mostly applies to MySQL too, first at the command line and then in HeidiSQL: installing MariaDB on Windows and CentOS and moving its data directory, a Galera cluster, upgrading and migrating from MySQL, creating, renaming and dropping users, granting and revoking permissions on databases, tables and columns, GRANT OPTION and roles, seeing what a user can do, backups with mysqldump (every database, one database or table, zipped, timestamped, scheduled with crontab) and restoring them, resetting the root password, and the error, general, slow-query and binary logs; then in HeidiSQL, connecting, creating databases and tables, importing and exporting CSV and JSON, managing users and permissions, watching running queries, query history, scripting a database, loading large SQL files, synchronising two databases and changing server settings. From 2017–2018",
-            "type": "playlist"
-          },
-          {
-            "channel_name": "You Suck at Programming",
-            "name": "The Complete Bash Scripting Course",
-            "channel_link": "https://www.youtube.com/@yousuckatprogramming",
-            "link": "https://www.youtube.com/playlist?list=PL-my9REMIFtGgiQAXqKPJ5UrLdSkxcLBT",
-            "minutes": "442",
-            "description": "playlist · 62 videos · 7h 22m · Dave Eddy’s full course, from the terminal up — files, hidden files, grep, less, man pages, vim and permissions, then scripting itself: variables, user input, functions, if with [ ] and [[ ]], for loops, case, indexed and associative arrays, IFS, command and process substitution, arithmetic, and stdin and stdout. Later chapters cover cut, tr, sed, awk and find, set -u and set -x, $PIPESTATUS, sourcing libraries, exit codes against output, parameter expansion, globbing and extglob, brace expansion, printf, regular expressions without grep, mapfile, trap, named pipes, ANSI colours and cursor control, the PS1 prompt and .bashrc, why not to parse ls, and a fork bomb to finish. Most episodes run 3 to 13 minutes, with a recap at the end of each chapter; the code and materials are at course.ysap.sh. From 2026",
             "type": "playlist"
           },
           {
