@@ -3,7 +3,7 @@
     "name": "Linux",
     "sections": [
       {
-        "name": "Access Control & The Linux Kernel",
+        "name": "Intro",
         "videos": [
           {
             "channel_name": "KodeKloud",
@@ -296,6 +296,20 @@
         ]
       },
       {
+        "name": "Databases",
+        "videos": [
+          {
+            "channel_name": "Arcade Cat Academy",
+            "name": "Guide to managing databases using PostgreSQL",
+            "channel_link": "https://www.youtube.com/@ArcadeCatAcademy",
+            "link": "https://www.youtube.com/playlist?list=PLowddb-adq50rlXbwtTgsLEtPBeI733-v",
+            "minutes": "70",
+            "description": "course · 4 lessons · 1h 10m · beginner PostgreSQL management told through a fictional cat hotel — choosing how to install Postgres (a standard install with psql and pgAdmin, Docker or Docker Compose, a managed cloud service, or an easier app on a Mac); the postgres system account against the postgres database role, fixing “command not found: psql” and failed logins, peer authentication and account separation; creating group roles and users in psql and pgAdmin, granting rights, changing passwords, least privilege and giving a developer a schema; and database normalisation from the first to the fifth normal form. From 2025",
+            "type": "playlist"
+          }
+        ]
+      },
+      {
         "name": "Networking",
         "videos": [
           {
@@ -328,7 +342,7 @@
         ]
       },
       {
-        "name": "Systemd, Processes, Networking, SSH & Scheduling",
+        "name": "Linux Networking & Processes",
         "videos": [
           {
             "channel_name": "Awesome Linux",
@@ -476,20 +490,7 @@
           }
         ]
       },
-      {
-        "name": "Databases",
-        "videos": [
-          {
-            "channel_name": "Arcade Cat Academy",
-            "name": "Guide to managing databases using PostgreSQL",
-            "channel_link": "https://www.youtube.com/@ArcadeCatAcademy",
-            "link": "https://www.youtube.com/playlist?list=PLowddb-adq50rlXbwtTgsLEtPBeI733-v",
-            "minutes": "70",
-            "description": "course · 4 lessons · 1h 10m · beginner PostgreSQL management told through a fictional cat hotel — choosing how to install Postgres (a standard install with psql and pgAdmin, Docker or Docker Compose, a managed cloud service, or an easier app on a Mac); the postgres system account against the postgres database role, fixing “command not found: psql” and failed logins, peer authentication and account separation; creating group roles and users in psql and pgAdmin, granting rights, changing passwords, least privilege and giving a developer a schema; and database normalisation from the first to the fifth normal form. From 2025",
-            "type": "playlist"
-          }
-        ]
-      },
+
       {
         "name": "Containers",
         "videos": [
