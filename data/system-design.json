@@ -1,0 +1,1864 @@
+{
+  "1": {
+    "name": "Foundations",
+    "sections": [
+      {
+        "name": "Core Ideas: What System Design Is & How to Think About It",
+        "videos": [
+          {
+            "channel_name": "Jordan has no life",
+            "name": "What is Systems Design?",
+            "channel_link": "https://www.youtube.com/@jordanhasnolife5163",
+            "link": "https://www.youtube.com/watch?v=bwt09KXDH94",
+            "minutes": "9",
+            "description": "9 min · what a systems design interview asks of you and how this series builds up to it, from single-node databases to distributed systems. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "freeCodeCamp.org",
+            "name": "System Design for Beginners Course",
+            "channel_link": "https://www.youtube.com/@freecodecamp",
+            "link": "https://www.youtube.com/watch?v=m8Icp_Cid5o",
+            "minutes": "85",
+            "description": "1h 25m · a full introduction for developers: gathering requirements, API design, database design, network protocols, fault tolerance, design trade-offs and a little low-level design. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "8 Most Important System Design Concepts You Should Know",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=BTjxUS_PylA",
+            "minutes": "6",
+            "description": "6 min · a quick tour of the ideas that come up in almost every design, as an animated overview to come back to. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "7 System Design Concepts Explained in 10 Minutes",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=Qd9tJ3H_hPE",
+            "minutes": "11",
+            "description": "11 min · seven more core concepts in short animated explanations. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "System Design Trade-Offs, Part 1",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=1nENigGr-a0",
+            "minutes": "5",
+            "description": "5 min · the trade-offs behind most design choices, such as consistency against availability and latency against throughput. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "System Design Trade-Offs, Part 2",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=2g1G8Jr88xU",
+            "minutes": "6",
+            "description": "6 min · more of the trade-offs every design makes, continuing part 1. From 2025",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Scaling, Latency & Back-of-the-Envelope Estimation",
+        "videos": [
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Scalability Simply Explained in 10 Minutes",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=EWS_CIxttVw",
+            "minutes": "9",
+            "description": "9 min · what it means for a system to scale and the main ways to get there: scaling up and out, stateless services, load balancing, caching, sharding and asynchronous work. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Vertical Vs Horizontal Scaling: Key Differences You Should Know",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=dvRFHG2-uYs",
+            "minutes": "5",
+            "description": "5 min · adding a bigger machine against adding more machines, and what each costs in limits, complexity and failure handling. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Latency Numbers Programmer Should Know",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=FqR5vESuKe0",
+            "minutes": "6",
+            "description": "6 min · the rough cost of the things systems do — memory, SSD and disk reads, a round trip in a data centre and across the world — and why the orders of magnitude matter when designing. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Back-Of-The-Envelope Estimation / Capacity Planning",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=UC5xf8FbdJc",
+            "minutes": "9",
+            "description": "9 min · estimating traffic, storage and bandwidth on paper before designing, with the numbers and shortcuts that make it quick. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "Gaurav Sen",
+            "name": "Capacity Planning and Estimation: How much data does YouTube store daily?",
+            "channel_link": "https://www.youtube.com/@gkcs",
+            "link": "https://www.youtube.com/watch?v=0myM0k1mjZw",
+            "minutes": "13",
+            "description": "13 min · working through a back-of-the-envelope estimate step by step, stating each assumption, to size the storage a system like YouTube needs. From 2020",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Building Blocks: A First Pass",
+        "videos": [
+          {
+            "channel_name": "Gaurav Sen",
+            "name": "System Design Playlist, videos 1–14: the building blocks",
+            "channel_link": "https://www.youtube.com/@gkcs",
+            "link": "https://www.youtube.com/watch?v=SqcXvc3ZmRU&list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX&index=1",
+            "minutes": "161",
+            "description": "playlist · 14 videos · 2h 41m · videos 1–14 of the playlist, watched in order: a first pass over the building blocks — a system design primer, horizontal against vertical scaling, load balancing, consistent hashing, message queues, microservices, sharding, caching, avoiding single points of failure, CDNs, publish-subscribe, event-driven systems, NoSQL databases and API design. From 2019",
+            "type": "playlist"
+          }
+        ]
+      }
+    ]
+  },
+  "2": {
+    "name": "Networking, APIs & Traffic",
+    "sections": [
+      {
+        "name": "Internet Basics: DNS, TCP, HTTP & TLS",
+        "videos": [
+          {
+            "channel_name": "ByteByteGo",
+            "name": "How the Internet Works in 9 Minutes",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=sMHzfigUxz4",
+            "minutes": "9",
+            "description": "9 min · how a request crosses the internet, from addresses, routing and DNS to TCP, TLS and HTTP. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "What happens when you type a URL into your browser?",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=AlkDbnbv7dk",
+            "minutes": "5",
+            "description": "5 min · the journey of one page load: the URL, DNS lookup, the TCP connection and TLS handshake, the HTTP request and response, and rendering. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Everything You Need to Know About DNS",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=27r4Bzuj5NQ",
+            "minutes": "6",
+            "description": "6 min · how DNS turns a name into an address: resolvers, root, TLD and authoritative servers, caching and TTLs. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "What is OSI Model | Real World Examples",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=0y6FtKsg6J4",
+            "minutes": "5",
+            "description": "5 min · the seven layers of the OSI model and how data is wrapped and unwrapped as it travels between machines. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "Jordan has no life",
+            "name": "TCP vs. UDP in 12 minutes",
+            "channel_link": "https://www.youtube.com/@jordanhasnolife5163",
+            "link": "https://www.youtube.com/watch?v=hPSsPCNxta4",
+            "minutes": "12",
+            "description": "12 min · what TCP guarantees — connections, ordering, retransmission, flow and congestion control — what that costs, and when UDP is the better choice. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "HTTP 1 Vs HTTP 2 Vs HTTP 3!",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=UMwQjFzTQXw",
+            "minutes": "8",
+            "description": "8 min · how HTTP changed: keep-alive and pipelining in HTTP/1.1, multiplexed streams in HTTP/2, and QUIC over UDP in HTTP/3 to end head-of-line blocking. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "SSL, TLS, HTTPS Explained",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=j9QmMEWmcfo",
+            "minutes": "6",
+            "description": "6 min · how HTTPS keeps traffic private: the TLS handshake, certificates, and asymmetric keys used to agree a symmetric session key. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "Networking Essentials for System Design Interviews",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=SHkbPm1Wrno",
+            "minutes": "68",
+            "description": "1h 08m · the networking a design needs: the OSI model, IP, TCP and UDP, HTTP, server-sent events, WebSockets, gRPC, GraphQL, WebRTC, load balancing, regions, retries with backoff and jitter, and circuit breakers. From 2025",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "API Design: REST, gRPC, GraphQL & Real-Time",
+        "videos": [
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Top 6 Most Popular API Architecture Styles",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=4vLxWqE94l4",
+            "minutes": "4",
+            "description": "4 min · SOAP, REST, GraphQL, gRPC, WebSockets and webhooks, and what each is suited to. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "What Is REST API? Examples And How To Use It",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=-mN3VyJuCjM",
+            "minutes": "5",
+            "description": "5 min · resources, HTTP verbs, status codes and statelessness, with examples of a well-shaped REST API. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "What is RPC? gRPC Introduction.",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=gnchfOojMk4",
+            "minutes": "6",
+            "description": "6 min · remote procedure calls and gRPC: protocol buffers, HTTP/2 underneath, and why it suits traffic between services. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "What Is GraphQL? REST vs. GraphQL",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=yWzKJPw_VzM",
+            "minutes": "5",
+            "description": "5 min · how GraphQL lets the client ask for exactly the data it needs, and where it beats and loses to REST. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "API Design in System Design Interviews",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=DQ57zYedMdQ",
+            "minutes": "29",
+            "description": "29 min · REST, GraphQL and RPC, when to use each in a design, and how to lay out endpoints, resources and requests. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "API Pagination: Making Billions of Products Scrolling Possible",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=14K_a2kKTxU",
+            "minutes": "3",
+            "description": "3 min · offset, cursor and keyset pagination and why large lists need the latter. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Top 3 Things You Should Know About Webhooks!",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=x_jjhcDrISk",
+            "minutes": "4",
+            "description": "4 min · webhooks against polling, and making them dependable with retries, signatures and idempotency. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "Jordan has no life",
+            "name": "Long Polling, Websockets, Server Sent Events - Who Wins?",
+            "channel_link": "https://www.youtube.com/@jordanhasnolife5163",
+            "link": "https://www.youtube.com/watch?v=fIwOd4PToAY",
+            "minutes": "11",
+            "description": "11 min · three ways to push data to clients, how each holds its connection, and which to pick. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Alex Hyett",
+            "name": "Idempotency - What it is and How to Implement it",
+            "channel_link": "https://www.youtube.com/@alexhyettdev",
+            "link": "https://www.youtube.com/watch?v=XAccGbtl3Z8",
+            "minutes": "8",
+            "description": "8 min · what idempotency is, why an API that must do something exactly once (such as taking a payment) needs it, and how to build it with idempotency keys. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Rate Limiter System Design: Token Bucket, Leaky Bucket, Scaling",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=YXkOdWBwqaA",
+            "minutes": "8",
+            "description": "8 min · designing a rate limiter: the token bucket, leaky bucket and window algorithms, where the limiter sits, and keeping counts across many servers. From 2025",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Load Balancers, Proxies, Gateways & CDNs",
+        "videos": [
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Proxy vs Reverse Proxy (Real-world Examples)",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=4NB0NDtOwIQ",
+            "minutes": "5",
+            "description": "5 min · a forward proxy acting for clients against a reverse proxy acting for servers, with examples of each. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "What is a LOAD BALANCER really about?",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=LQuuoHTyYz8",
+            "minutes": "7",
+            "description": "7 min · what a load balancer does: spreading traffic, health checks, layer 4 against layer 7, and avoiding a single point of failure. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Top 6 Load Balancing Algorithms Every Developer Should Know",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=dBmxNsS3BGE",
+            "minutes": "5",
+            "description": "5 min · round robin, sticky round robin, weighted round robin, IP hash, least connections and least response time. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hussein Nasser",
+            "name": "Load balancing in Layer 4 vs Layer 7 with HAPROXY Examples",
+            "channel_link": "https://www.youtube.com/@hnasr",
+            "link": "https://www.youtube.com/watch?v=aKMLgFVxZYk",
+            "minutes": "38",
+            "description": "38 min · the two kinds of load balancer — one that only sees addresses and ports, one that reads the HTTP request — with the pros and cons of each, shown with HAProxy. From 2019",
+            "type": "video"
+          },
+          {
+            "channel_name": "Jordan has no life",
+            "name": "Load Balancing - The Right Way To Do It",
+            "channel_link": "https://www.youtube.com/@jordanhasnolife5163",
+            "link": "https://www.youtube.com/watch?v=PERKHUJYotM",
+            "minutes": "10",
+            "description": "10 min · load balancing routing policies, consistent hashing, active-active and active-passive balancers, and layer 4 against layer 7. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "API Gateways in System Design Interviews",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=7-6F3b14baA",
+            "minutes": "6",
+            "description": "6 min · what an API gateway does in a microservice system — routing, authentication, rate limiting — where it came from, and when to put one in a design. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Reverse Proxy vs API Gateway vs Load Balancer",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=RqfaTIWc3LQ",
+            "minutes": "3",
+            "description": "3 min · three things that sit in front of servers, what each one is for, and how they overlap. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "What Is A CDN? How Does It Work?",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=RI9np1LWzqw",
+            "minutes": "4",
+            "description": "4 min · how a content delivery network caches content at the edge, close to users, and what else it does for security and availability. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "Jordan has no life",
+            "name": "Content Delivery Networks - You Need Them",
+            "channel_link": "https://www.youtube.com/@jordanhasnolife5163",
+            "link": "https://www.youtube.com/watch?v=h5YK640kwXY",
+            "minutes": "8",
+            "description": "8 min · CDNs in a design: push against pull, what to cache at the edge, and the effect on latency and origin load. From 2023",
+            "type": "video"
+          }
+        ]
+      }
+    ]
+  },
+  "3": {
+    "name": "Databases",
+    "sections": [
+      {
+        "name": "Database Choice & Data Modelling",
+        "videos": [
+          {
+            "channel_name": "ByteByteGo",
+            "name": "How To Choose The Right Database?",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=kkeFE6iRfMM",
+            "minutes": "7",
+            "description": "7 min · matching the data and access patterns to a kind of database: relational, key-value, document, wide-column, graph, time series and more. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "Jordan has no life",
+            "name": "SQL vs NoSQL - Who Wins?",
+            "channel_link": "https://www.youtube.com/@jordanhasnolife5163",
+            "link": "https://www.youtube.com/watch?v=YgTLqO54UOA",
+            "minutes": "8",
+            "description": "8 min · relational databases against document and other NoSQL stores — data models, relationships, schemas and scaling — and when each wins. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Jordan has no life",
+            "name": "MySQL vs PostgreSQL - Who Wins?",
+            "channel_link": "https://www.youtube.com/@jordanhasnolife5163",
+            "link": "https://www.youtube.com/watch?v=x6-RN-_i5Xs",
+            "minutes": "9",
+            "description": "9 min · how the two most common relational databases differ inside and when one suits a design better. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "Data Modeling in System Design Interviews",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=TUcPS6dsWx4",
+            "minutes": "31",
+            "description": "31 min · choosing a database and building the model: entities and relationships, indexes, and normalising against denormalising. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Ben Dicken",
+            "name": "DDIA Chapters 1 and 2: Reliability, Scalability & Data Models",
+            "channel_link": "https://www.youtube.com/@benjdicken",
+            "link": "https://www.youtube.com/watch?v=G7iU2s7LUzA",
+            "minutes": "58",
+            "description": "58 min · a database engineer reads through the book's opening chapters: reliability, scalability and maintainability, then data models and query languages. From 2025",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Indexes, Storage Engines & Encoding",
+        "videos": [
+          {
+            "channel_name": "Jordan has no life",
+            "name": "Systems Design 2.0, videos 2–6: database indexes",
+            "channel_link": "https://www.youtube.com/@jordanhasnolife5163",
+            "link": "https://www.youtube.com/watch?v=LzNdvuj3a5M&list=PLjTveVh7FakLdTmm42TMxbN8PvVn5g4KJ&index=2",
+            "minutes": "56",
+            "description": "playlist · 5 videos · 56 min · videos 2–6 of the playlist, watched in order: what an index does, then hash indexes, B-trees, LSM trees with SSTables, and a comparison to finish. From 2023",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "The Secret Sauce Behind NoSQL: LSM Tree",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=I6jB0nM9SKU",
+            "minutes": "8",
+            "description": "8 min · how a log-structured merge tree turns writes into fast appends: memtables, SSTables, compaction and Bloom filters. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "DB Indexing in System Design Interviews",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=BHCSL_ZifI0",
+            "minutes": "14",
+            "description": "14 min · why databases need indexes and the kinds worth knowing: B-trees, hash indexes, geospatial indexes and inverted indexes. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Gaurav Sen",
+            "name": "How databases scale writes: The power of the log",
+            "channel_link": "https://www.youtube.com/@gkcs",
+            "link": "https://www.youtube.com/watch?v=_5vrfuwhvlQ",
+            "minutes": "17",
+            "description": "17 min · why write-heavy databases use log-structured merge trees instead of B+ trees, and how the log makes writes cheap. From 2020",
+            "type": "video"
+          },
+          {
+            "channel_name": "Jordan has no life",
+            "name": "Systems Design 2.0, videos 14–15: column storage and serialization",
+            "channel_link": "https://www.youtube.com/@jordanhasnolife5163",
+            "link": "https://www.youtube.com/watch?v=Zt7rqtJ3uWA&list=PLjTveVh7FakLdTmm42TMxbN8PvVn5g4KJ&index=14",
+            "minutes": "25",
+            "description": "playlist · 2 videos · 25 min · videos 14–15 of the playlist, watched in order: column-oriented storage (with Parquet) for analytics, and serialization frameworks such as Protocol Buffers, Thrift and Avro. From 2023",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "Ben Dicken",
+            "name": "DDIA Chapter 3: Storage and Retrieval",
+            "channel_link": "https://www.youtube.com/@benjdicken",
+            "link": "https://www.youtube.com/watch?v=LHWgQn8F7tU",
+            "minutes": "67",
+            "description": "1h 07m · storage and retrieval: hash indexes, B-trees, LSM trees and the rest of the book's chapter 3. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Ben Dicken",
+            "name": "DDIA Chapter 4: JSON, Protobuf and More",
+            "channel_link": "https://www.youtube.com/@benjdicken",
+            "link": "https://www.youtube.com/watch?v=1au8pYTrF3M",
+            "minutes": "50",
+            "description": "50 min · data formats such as JSON and Protocol Buffers, and how they handle forward and backward compatibility as code changes. From 2025",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Transactions & Isolation Levels",
+        "videos": [
+          {
+            "channel_name": "ByteByteGo",
+            "name": "ACID Properties in Databases With Examples",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=GAe5oB742dw",
+            "minutes": "5",
+            "description": "5 min · atomicity, consistency, isolation and durability, each shown with an example. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "Jordan has no life",
+            "name": "Systems Design 2.0, videos 7–13: transactions and isolation",
+            "channel_link": "https://www.youtube.com/@jordanhasnolife5163",
+            "link": "https://www.youtube.com/watch?v=oGmxzUBCYtY&list=PLjTveVh7FakLdTmm42TMxbN8PvVn5g4KJ&index=7",
+            "minutes": "56",
+            "description": "playlist · 7 videos · 56 min · videos 7–13 of the playlist, watched in order: ACID, read committed and snapshot isolation, write skew and phantoms, and the three ways to reach serializability: serial execution, two-phase locking and serializable snapshot isolation. From 2023",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "Strange Loop Conference",
+            "name": "Transactions: myths, surprises and opportunities",
+            "channel_link": "https://www.youtube.com/@StrangeLoopConf",
+            "link": "https://www.youtube.com/watch?v=5ZjhNTM8XU8",
+            "minutes": "41",
+            "description": "41 min · Martin Kleppmann's Strange Loop talk on what transactions really guarantee — the surprising gaps in isolation levels, and how transactions are coming back in new forms. From 2015",
+            "type": "video"
+          },
+          {
+            "channel_name": "Ben Dicken",
+            "name": "DDIA Chapter 7: Transactions, ACID and Isolation Levels",
+            "channel_link": "https://www.youtube.com/@benjdicken",
+            "link": "https://www.youtube.com/watch?v=AiYvR8yBMaU",
+            "minutes": "60",
+            "description": "1h 00m · ACID and the isolation levels a database offers, from read committed to serializable, with the anomalies each one allows. From 2025",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Replication",
+        "videos": [
+          {
+            "channel_name": "Jordan has no life",
+            "name": "Systems Design 2.0, videos 16–24: replication",
+            "channel_link": "https://www.youtube.com/@jordanhasnolife5163",
+            "link": "https://www.youtube.com/watch?v=FIPCDRRBGz4&list=PLjTveVh7FakLdTmm42TMxbN8PvVn5g4KJ&index=16",
+            "minutes": "106",
+            "description": "playlist · 9 videos · 1h 46m · videos 16–24 of the playlist, watched in order: why replicate, stale reads, single-leader and multi-leader replication, resolving write conflicts and CRDTs, leaderless replication and quorums, then a summary. From 2023",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "Ben Dicken",
+            "name": "DDIA Chapter 5: Replication",
+            "channel_link": "https://www.youtube.com/@benjdicken",
+            "link": "https://www.youtube.com/watch?v=lYCFreB8w_w",
+            "minutes": "62",
+            "description": "1h 02m · replication: leaders and followers, replication lag, multi-leader and leaderless setups. From 2025",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Partitioning, Sharding & Consistent Hashing",
+        "videos": [
+          {
+            "channel_name": "Hello Interview",
+            "name": "Sharding in System Design Interviews",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=L521gizea4s",
+            "minutes": "31",
+            "description": "31 min · splitting data across machines: choosing a shard key, range, hash and directory sharding, hot spots, and queries that cross shards. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Jordan has no life",
+            "name": "Introduction to Partitioning",
+            "channel_link": "https://www.youtube.com/@jordanhasnolife5163",
+            "link": "https://www.youtube.com/watch?v=Bt8ZMC_Yuys",
+            "minutes": "11",
+            "description": "11 min · why data is split across nodes, partitioning by key range against by hash, and the trouble with secondary indexes and hot spots. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Consistent Hashing | Algorithms You Should Know #1",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=UF9Iqmg94tk",
+            "minutes": "8",
+            "description": "8 min · why plain modulo hashing reshuffles almost everything when servers change, and how a hash ring with virtual nodes moves only a small share of keys. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "Consistent Hashing: Easy Explanation for System Design Interviews",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=vccwdhfqIrI",
+            "minutes": "7",
+            "description": "7 min · the problem consistent hashing solves, how it works, and when to bring it up in a design. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Jordan has no life",
+            "name": "Consistent Hashing - Rebalancing Partitions",
+            "channel_link": "https://www.youtube.com/@jordanhasnolife5163",
+            "link": "https://www.youtube.com/watch?v=z-xxLoJAfmY",
+            "minutes": "12",
+            "description": "12 min · rebalancing partitions as nodes join and leave, and how consistent hashing keeps the data that moves to a minimum. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "7 Must-know Strategies to Scale Your Database",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=_1IKwnbscQU",
+            "minutes": "9",
+            "description": "9 min · indexing, materialised views, denormalisation, vertical scaling, caching, replication and sharding. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "Ben Dicken",
+            "name": "DDIA Chapter 6: Database Sharding",
+            "channel_link": "https://www.youtube.com/@benjdicken",
+            "link": "https://www.youtube.com/watch?v=iR07_nnzvQg",
+            "minutes": "54",
+            "description": "54 min · partitioning and sharding a database across many nodes, the knowledge behind systems that reach petabyte scale. From 2025",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "NoSQL & NewSQL Deep Dives",
+        "videos": [
+          {
+            "channel_name": "Jordan has no life",
+            "name": "MongoDB vs. Apache Cassandra - Who Wins?",
+            "channel_link": "https://www.youtube.com/@jordanhasnolife5163",
+            "link": "https://www.youtube.com/watch?v=6bxin9cZL_w",
+            "minutes": "11",
+            "description": "11 min · a document store with a single leader per shard against a leaderless wide-column store built for writes, and which to pick when. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "Cassandra Deep Dive",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=TD3-INhm60Q",
+            "minutes": "30",
+            "description": "30 min · Apache Cassandra from the top down: its data model, partition and clustering keys, how it spreads and replicates data, tunable consistency, and when to use it in a design. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "DynamoDB Deep Dive",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=2X2SO3Y-af8",
+            "minutes": "23",
+            "description": "23 min · DynamoDB from the top down: partition and sort keys, secondary indexes, consistency and transactions, scaling, and where it fits in a design. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Amazon Web Services",
+            "name": "Amazon DynamoDB Deep Dive: Advanced Design Patterns for DynamoDB",
+            "channel_link": "https://www.youtube.com/@amazonwebservices",
+            "link": "https://www.youtube.com/watch?v=HaEPXoXVf2k",
+            "minutes": "60",
+            "description": "1h 00m · Rick Houlihan's re:Invent session on the data models Amazon uses with DynamoDB: modelling access patterns first, single-table design, and composite and overloaded keys. From 2018",
+            "type": "video"
+          },
+          {
+            "channel_name": "Jordan has no life",
+            "name": "Is Google Spanner the BEST Database?",
+            "channel_link": "https://www.youtube.com/@jordanhasnolife5163",
+            "link": "https://www.youtube.com/watch?v=YIaYoxqpE7E",
+            "minutes": "13",
+            "description": "13 min · how Spanner gives globally consistent transactions, using TrueTime's bounded clock uncertainty and commit waits. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Ben Dicken",
+            "name": "DDIA Final Stream: The Future of Database Systems",
+            "channel_link": "https://www.youtube.com/@benjdicken",
+            "link": "https://www.youtube.com/watch?v=0pKu3lAJVpk",
+            "minutes": "55",
+            "description": "55 min · the book's closing chapter on where data systems are heading, ending the chapter-by-chapter series. From 2025",
+            "type": "video"
+          }
+        ]
+      }
+    ]
+  },
+  "4": {
+    "name": "Caching, Messaging & Data Processing",
+    "sections": [
+      {
+        "name": "Caching & Redis",
+        "videos": [
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Cache Systems Every Developer Should Know",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=dGAgxozNWFE",
+            "minutes": "6",
+            "description": "6 min · the layers of caching between a user and the data — browser, CDN, load balancer, application and database caches — and what each holds. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "Caching in System Design Interviews",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=1NngTUYPdpI",
+            "minutes": "30",
+            "description": "30 min · where to put a cache, cache-aside, write-through and write-behind, eviction, invalidation, and problems such as stampedes and hot keys. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Jordan has no life",
+            "name": "Systems Design 2.0, videos 51–54: distributed caching",
+            "channel_link": "https://www.youtube.com/@jordanhasnolife5163",
+            "link": "https://www.youtube.com/watch?v=crPoHnhkjFE&list=PLjTveVh7FakLdTmm42TMxbN8PvVn5g4KJ&index=51",
+            "minutes": "39",
+            "description": "playlist · 4 videos · 39 min · videos 51–54 of the playlist, watched in order: distributed caching, how writes reach a cache (write-through, write-around, write-back), eviction policies, and Redis against Memcached. From 2023",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Caching Pitfalls Every Developer Should Know",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=wh98s0XhMmQ",
+            "minutes": "7",
+            "description": "7 min · cache stampedes, penetration, avalanches and stale data, and how to guard against each. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "Redis Deep Dive",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=fmT5nlEkl3U",
+            "minutes": "31",
+            "description": "31 min · Redis and its alikes (Valkey, MemoryDB and others) from the top down: its data structures, using it as a cache, a rate limiter, a lock, a leaderboard and a stream, and how it scales. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "System Design: Why is single-threaded Redis so fast?",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=5TRFpFBccQM",
+            "minutes": "4",
+            "description": "4 min · why Redis is fast on one thread: data kept in memory, I/O multiplexing and simple, efficient data structures. From 2022",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Message Queues, Kafka & Event Streams",
+        "videos": [
+          {
+            "channel_name": "Hello Interview",
+            "name": "Message Queues in System Design Interviews",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=1ISRd0bS714",
+            "minutes": "27",
+            "description": "27 min · when to put a queue between services, delivery guarantees, retries and dead letters, ordering, and back pressure. From 2026",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "Kafka vs RabbitMQ",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=1HOVtQ-_fcE",
+            "minutes": "11",
+            "description": "11 min · how each works under the hood — RabbitMQ a broker that routes messages and deletes them once delivered, Kafka a log that keeps them to be replayed — and which problem each solves. From 2026",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "Kafka System Design Deep Dive",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=DU8o-OTeoCc",
+            "minutes": "44",
+            "description": "44 min · Kafka from the top down: topics, partitions, offsets and consumer groups, replication and durability, scaling, and where to use it in a design. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "System Design: Why is Kafka fast?",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=UNUz1-msbOM",
+            "minutes": "5",
+            "description": "5 min · sequential disk I/O and zero-copy reads, the two ideas behind Kafka's throughput. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "Ben Dicken",
+            "name": "DDIA Chapter 11: Data Streaming, Logs and Kafka",
+            "channel_link": "https://www.youtube.com/@benjdicken",
+            "link": "https://www.youtube.com/watch?v=bWB2rmV3l_k",
+            "minutes": "47",
+            "description": "47 min · the log at the core of databases like Postgres and MySQL and of streaming systems like Kafka, from the book's chapter on stream processing. From 2025",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Data Processing: Batch & Streams",
+        "videos": [
+          {
+            "channel_name": "Jordan has no life",
+            "name": "Systems Design 2.0, videos 37–45: batch and stream processing",
+            "channel_link": "https://www.youtube.com/@jordanhasnolife5163",
+            "link": "https://www.youtube.com/watch?v=ix88Zj0asjs&list=PLjTveVh7FakLdTmm42TMxbN8PvVn5g4KJ&index=37",
+            "minutes": "105",
+            "description": "playlist · 9 videos · 1h 45m · videos 37–45 of the playlist, watched in order: Hadoop and HDFS, MapReduce, joins in batch jobs, why Spark replaced MapReduce, stream processing, Kafka against RabbitMQ, joins over streams, and Apache Flink. From 2023",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "Ben Dicken",
+            "name": "DDIA Chapter 10: MapReduce + Bf-trees",
+            "channel_link": "https://www.youtube.com/@benjdicken",
+            "link": "https://www.youtube.com/watch?v=-UoMAsfCNTI",
+            "minutes": "54",
+            "description": "54 min · batch processing from the book's chapter 10, focused on MapReduce at scale, with a detour into the Bf-tree paper. From 2025",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Specialised Stores: Search, Geospatial, Time Series & Objects",
+        "videos": [
+          {
+            "channel_name": "Jordan has no life",
+            "name": "Systems Design 2.0, videos 46–50: search, time series, graph and geospatial indexes",
+            "channel_link": "https://www.youtube.com/@jordanhasnolife5163",
+            "link": "https://www.youtube.com/watch?v=ty9DQhM32mM&list=PLjTveVh7FakLdTmm42TMxbN8PvVn5g4KJ&index=46",
+            "minutes": "44",
+            "description": "playlist · 5 videos · 44 min · videos 46–50 of the playlist, watched in order: search indexes and Elasticsearch, time series databases, graph databases such as Neo4j, and geospatial indexes. From 2023",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "Elasticsearch Deep Dive",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=PuZvF2EyfBM",
+            "minutes": "44",
+            "description": "44 min · how to use Elasticsearch, how it works inside (inverted indexes, shards and replicas, near-real-time search), and its pitfalls. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "Proximity Search & Geospatial Indexes Explained",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=dQXdSxn7d1g",
+            "minutes": "17",
+            "description": "17 min · why one-dimensional sort order loses two-dimensional closeness, and the indexes built to fix it, from quadtrees and k-d trees onward. From 2026",
+            "type": "video"
+          },
+          {
+            "channel_name": "Gaurav Sen",
+            "name": "Designing a location database: QuadTrees and Hilbert Curves",
+            "channel_link": "https://www.youtube.com/@gkcs",
+            "link": "https://www.youtube.com/watch?v=OcUKFIjhKu0",
+            "minutes": "22",
+            "description": "22 min · the data structures behind location queries in apps like Google Maps and Uber: quadtrees and the Hilbert curve. From 2020",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "How do Time Series Databases Work?",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=Qd76ZmfRs_Q",
+            "minutes": "37",
+            "description": "37 min · the tricks that make time series databases fast, from how they lay out and compress data to how they answer queries over time ranges. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "Data Structures for Big Data - Bloom Filters, Count-Min Sketch, HyperLogLog",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=IgyU0iFIoqM",
+            "minutes": "26",
+            "description": "26 min · probabilistic structures that trade a little accuracy for a lot of memory: Bloom filters for membership, count-min sketch for frequencies and HyperLogLog for counting distinct items. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "Vector Databases Explained for System Design Interviews",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=Fq73E8DQprc",
+            "minutes": "25",
+            "description": "25 min · how vector databases make similarity search fast, from embeddings and nearest-neighbour search to HNSW, filters, hybrid search and the trade-offs. From 2026",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "Object Storage in System Design Interviews",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=RvaMHMxHjp4",
+            "minutes": "13",
+            "description": "13 min · why object storage such as S3 exists, how it works at a high level, and how designs use it for large files, with uploads straight from the client. From 2025",
+            "type": "video"
+          }
+        ]
+      }
+    ]
+  },
+  "5": {
+    "name": "Distributed Systems",
+    "sections": [
+      {
+        "name": "Distributed Basics: Networks, Faults, Time & Ordering",
+        "videos": [
+          {
+            "channel_name": "Martin Kleppmann",
+            "name": "Distributed Systems lectures 1.1–2.4: networks, RPC and faults",
+            "channel_link": "https://www.youtube.com/@kleppmann",
+            "link": "https://www.youtube.com/watch?v=UEAMfLPZZhE&list=PLeKd45zvjcDFUEv_ohr_HdUFe97RItdiB&index=1",
+            "minutes": "99",
+            "description": "playlist · 7 videos · 1h 39m · videos 1–7 of the playlist, watched in order: Martin Kleppmann's Cambridge lectures: what a distributed system is, computer networking, remote procedure calls, the two generals and Byzantine generals problems, system models, and fault tolerance. From 2020",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "Martin Kleppmann",
+            "name": "Distributed Systems lectures 3.1–4.3: time, clocks and ordering",
+            "channel_link": "https://www.youtube.com/@kleppmann",
+            "link": "https://www.youtube.com/watch?v=FQ_2N3AQu0M&list=PLeKd45zvjcDFUEv_ohr_HdUFe97RItdiB&index=8",
+            "minutes": "107",
+            "description": "playlist · 6 videos · 1h 47m · videos 8–13 of the playlist, watched in order: physical time and clock synchronisation, causality and happens-before, logical (Lamport and vector) clocks, broadcast ordering and broadcast algorithms. From 2020",
+            "type": "playlist"
+          }
+        ]
+      },
+      {
+        "name": "Consensus, Consistency & Replicated State",
+        "videos": [
+          {
+            "channel_name": "Hello Interview",
+            "name": "CAP Theorem in System Design Interviews",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=VdrEq0cODu4",
+            "minutes": "14",
+            "description": "14 min · what the CAP theorem says, how to decide between consistency and availability for each part of a design, and how to say so in an interview. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "CAP Theorem Simplified",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=BHqjEjzAicA",
+            "minutes": "6",
+            "description": "6 min · consistency, availability and partition tolerance, why a partition forces a choice, and what the theorem does and does not mean. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Gaurav Sen",
+            "name": "Data Consistency and Tradeoffs in Distributed Systems",
+            "channel_link": "https://www.youtube.com/@gkcs",
+            "link": "https://www.youtube.com/watch?v=m4q7VkgDWrM",
+            "minutes": "26",
+            "description": "26 min · a detailed look at consistency in distributed systems and what each level costs. From 2021",
+            "type": "video"
+          },
+          {
+            "channel_name": "Martin Kleppmann",
+            "name": "Distributed Systems lectures 5.1–8.2: replication, consensus and consistency",
+            "channel_link": "https://www.youtube.com/@kleppmann",
+            "link": "https://www.youtube.com/watch?v=mBUCF1WGI_I&list=PLeKd45zvjcDFUEv_ohr_HdUFe97RItdiB&index=14",
+            "minutes": "209",
+            "description": "playlist · 10 videos · 3h 29m · videos 14–23 of the playlist, watched in order: replication and quorums, state machine replication, consensus and Raft, two-phase commit, linearizability, eventual consistency, collaboration software (CRDTs and operational transformation) and Google's Spanner. From 2020",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "Gaurav Sen",
+            "name": "Distributed Consensus and Data Replication strategies on the server",
+            "channel_link": "https://www.youtube.com/@gkcs",
+            "link": "https://www.youtube.com/watch?v=GeGxgmPTe4c",
+            "minutes": "16",
+            "description": "16 min · leader and follower replication for reliability and backups, and the trade-off between consistency and availability it brings. From 2019",
+            "type": "video"
+          },
+          {
+            "channel_name": "Jordan has no life",
+            "name": "Systems Design 2.0, videos 28–31: linearizability, Raft and ZooKeeper",
+            "channel_link": "https://www.youtube.com/@jordanhasnolife5163",
+            "link": "https://www.youtube.com/watch?v=C_XLEeWUq3M&list=PLjTveVh7FakLdTmm42TMxbN8PvVn5g4KJ&index=28",
+            "minutes": "40",
+            "description": "playlist · 4 videos · 40 min · videos 28–31 of the playlist, watched in order: linearizable databases, Raft leader election and writes, and ZooKeeper as a coordination service. From 2023",
+            "type": "playlist"
+          }
+        ]
+      },
+      {
+        "name": "Distributed Transactions & Locks",
+        "videos": [
+          {
+            "channel_name": "Jordan has no life",
+            "name": "Two Phase Commit - Distributed Transactions",
+            "channel_link": "https://www.youtube.com/@jordanhasnolife5163",
+            "link": "https://www.youtube.com/watch?v=7DoT2sTGulc",
+            "minutes": "8",
+            "description": "8 min · how two-phase commit makes a transaction atomic across nodes, and why a coordinator failure can leave it stuck. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "Distributed Transactions Explained",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=DOFflggE_0Q",
+            "minutes": "15",
+            "description": "15 min · how two-phase commit works (prepare, vote, commit) and why it struggles in production — blocked participants, held locks, coordinator crashes — then the alternatives used instead, such as sagas. From 2026",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteMonk",
+            "name": "How Distributed Lock works | ft Redis",
+            "channel_link": "https://www.youtube.com/@ByteMonk",
+            "link": "https://www.youtube.com/watch?v=qY4MfWv01pI",
+            "minutes": "10",
+            "description": "10 min · distributed locking for keeping data consistent across machines: centralised, token-based and quorum-based locks, with Redis as the example. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "Ben Dicken",
+            "name": "DDIA Chapter 8: Failure Is Unavoidable",
+            "channel_link": "https://www.youtube.com/@benjdicken",
+            "link": "https://www.youtube.com/watch?v=hQKzmYUh774",
+            "minutes": "48",
+            "description": "48 min · the trouble with distributed systems: failing servers, unreliable networks and clocks, and designing for failure as the normal case. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Ben Dicken",
+            "name": "DDIA Chapter 9: Distributed Transactions and Consensus",
+            "channel_link": "https://www.youtube.com/@benjdicken",
+            "link": "https://www.youtube.com/watch?v=mUrFJ5kyScc",
+            "minutes": "56",
+            "description": "56 min · the book's chapter on consistency and consensus: distributed transactions, linearizability, ordering and consensus. From 2025",
+            "type": "video"
+          }
+        ]
+      }
+    ]
+  },
+  "6": {
+    "name": "MIT 6.824: Distributed Systems",
+    "sections": [
+      {
+        "name": "MapReduce, RPC, GFS & Primary-Backup",
+        "videos": [
+          {
+            "channel_name": "MIT 6.824: Distributed Systems",
+            "name": "MIT 6.824 Lecture 1: Introduction",
+            "channel_link": "https://www.youtube.com/@6.824",
+            "link": "https://www.youtube.com/watch?v=cQP8WApzIQQ",
+            "minutes": "80",
+            "description": "1h 20m · why build distributed systems, the course's themes of performance, fault tolerance and consistency, and MapReduce as the first case study (MIT 6.824, Spring 2020, taught by Robert Morris). From 2020",
+            "type": "video"
+          },
+          {
+            "channel_name": "MIT 6.824: Distributed Systems",
+            "name": "MIT 6.824 Lecture 2: RPC and Threads",
+            "channel_link": "https://www.youtube.com/@6.824",
+            "link": "https://www.youtube.com/watch?v=gA4YXUJX7t8",
+            "minutes": "80",
+            "description": "1h 20m · threads and concurrency in Go, and remote procedure calls, with a concurrent web crawler as the example (MIT 6.824, Spring 2020, taught by Robert Morris). From 2020",
+            "type": "video"
+          },
+          {
+            "channel_name": "MIT 6.824: Distributed Systems",
+            "name": "MIT 6.824 Lecture 3: GFS",
+            "channel_link": "https://www.youtube.com/@6.824",
+            "link": "https://www.youtube.com/watch?v=EpIgvowZr00",
+            "minutes": "82",
+            "description": "1h 22m · the Google File System: why storage is hard to make fast and consistent, its master and chunkservers, and its relaxed consistency (MIT 6.824, Spring 2020, taught by Robert Morris). From 2020",
+            "type": "video"
+          },
+          {
+            "channel_name": "MIT 6.824: Distributed Systems",
+            "name": "MIT 6.824 Lecture 4: Primary-Backup Replication",
+            "channel_link": "https://www.youtube.com/@6.824",
+            "link": "https://www.youtube.com/watch?v=M_teob23ZzY",
+            "minutes": "79",
+            "description": "1h 19m · primary-backup replication through VMware FT, which keeps a backup virtual machine in step with the primary (MIT 6.824, Spring 2020, taught by Robert Morris). From 2020",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Raft, ZooKeeper & Chain Replication",
+        "videos": [
+          {
+            "channel_name": "MIT 6.824: Distributed Systems",
+            "name": "MIT 6.824 Lecture 5: Go, Threads, and Raft",
+            "channel_link": "https://www.youtube.com/@6.824",
+            "link": "https://www.youtube.com/watch?v=UzzcUS2OHqo",
+            "minutes": "82",
+            "description": "1h 22m · concurrency patterns in Go and debugging them, as preparation for building Raft in the labs (MIT 6.824, Spring 2020, taught by Robert Morris). From 2020",
+            "type": "video"
+          },
+          {
+            "channel_name": "MIT 6.824: Distributed Systems",
+            "name": "MIT 6.824 Lecture 6: Fault Tolerance: Raft (1)",
+            "channel_link": "https://www.youtube.com/@6.824",
+            "link": "https://www.youtube.com/watch?v=64Zp3tzNbpE",
+            "minutes": "80",
+            "description": "1h 20m · Raft part 1: split brain, majority voting, leader election and the replicated log (MIT 6.824, Spring 2020, taught by Robert Morris). From 2020",
+            "type": "video"
+          },
+          {
+            "channel_name": "MIT 6.824: Distributed Systems",
+            "name": "MIT 6.824 Lecture 7: Fault Tolerance: Raft (2)",
+            "channel_link": "https://www.youtube.com/@6.824",
+            "link": "https://www.youtube.com/watch?v=4r8Mz3MMivY",
+            "minutes": "78",
+            "description": "1h 18m · Raft part 2: repairing logs after failures, persistence, log compaction with snapshots, and linearizability (MIT 6.824, Spring 2020, taught by Robert Morris). From 2020",
+            "type": "video"
+          },
+          {
+            "channel_name": "MIT 6.824: Distributed Systems",
+            "name": "MIT 6.824 Lecture 8: Zookeeper",
+            "channel_link": "https://www.youtube.com/@6.824",
+            "link": "https://www.youtube.com/watch?v=pbmyrNjzdDk",
+            "minutes": "81",
+            "description": "1h 21m · ZooKeeper, a coordination service built on replication, and its guarantees for reads and writes (MIT 6.824, Spring 2020, taught by Robert Morris). From 2020",
+            "type": "video"
+          },
+          {
+            "channel_name": "MIT 6.824: Distributed Systems",
+            "name": "MIT 6.824 Lecture 9: More Replication, CRAQ",
+            "channel_link": "https://www.youtube.com/@6.824",
+            "link": "https://www.youtube.com/watch?v=IXHzbCuADt0",
+            "minutes": "79",
+            "description": "1h 19m · chain replication and CRAQ, which lets every replica serve reads while staying strongly consistent (MIT 6.824, Spring 2020, taught by Robert Morris). From 2020",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Real Systems: Aurora, Frangipani, Spanner, Spark & Memcache",
+        "videos": [
+          {
+            "channel_name": "MIT 6.824: Distributed Systems",
+            "name": "MIT 6.824 Lecture 10: Cloud Replicated DB, Aurora",
+            "channel_link": "https://www.youtube.com/@6.824",
+            "link": "https://www.youtube.com/watch?v=jJSh54J1s5o",
+            "minutes": "80",
+            "description": "1h 20m · Amazon Aurora, a cloud database that replicates only its log to storage nodes, using quorums (MIT 6.824, Spring 2020, taught by Robert Morris). From 2020",
+            "type": "video"
+          },
+          {
+            "channel_name": "MIT 6.824: Distributed Systems",
+            "name": "MIT 6.824 Lecture 11: Cache Consistency: Frangipani",
+            "channel_link": "https://www.youtube.com/@6.824",
+            "link": "https://www.youtube.com/watch?v=-pKNCjUhPjQ",
+            "minutes": "80",
+            "description": "1h 20m · Frangipani, a distributed file system, and keeping clients' caches consistent with locks (MIT 6.824, Spring 2020, taught by Robert Morris). From 2020",
+            "type": "video"
+          },
+          {
+            "channel_name": "MIT 6.824: Distributed Systems",
+            "name": "MIT 6.824 Lecture 12: Distributed Transactions",
+            "channel_link": "https://www.youtube.com/@6.824",
+            "link": "https://www.youtube.com/watch?v=aDp99WDIM_4",
+            "minutes": "77",
+            "description": "1h 17m · transactions across machines: concurrency control with two-phase locking and atomic commit with two-phase commit (MIT 6.824, Spring 2020, taught by Robert Morris). From 2020",
+            "type": "video"
+          },
+          {
+            "channel_name": "MIT 6.824: Distributed Systems",
+            "name": "MIT 6.824 Lecture 13: Spanner",
+            "channel_link": "https://www.youtube.com/@6.824",
+            "link": "https://www.youtube.com/watch?v=4eW5SWBi7vs",
+            "minutes": "79",
+            "description": "1h 19m · Google's Spanner: transactions across data centres, and TrueTime for consistent read-only transactions (MIT 6.824, Spring 2020, taught by Robert Morris). From 2020",
+            "type": "video"
+          },
+          {
+            "channel_name": "MIT 6.824: Distributed Systems",
+            "name": "MIT 6.824 Lecture 14: Optimistic Concurrency Control",
+            "channel_link": "https://www.youtube.com/@6.824",
+            "link": "https://www.youtube.com/watch?v=Cw6Nj2evjSs",
+            "minutes": "83",
+            "description": "1h 23m · FaRM, a fast in-memory transactional system that uses optimistic concurrency control (MIT 6.824, Spring 2020, taught by Robert Morris). From 2020",
+            "type": "video"
+          },
+          {
+            "channel_name": "MIT 6.824: Distributed Systems",
+            "name": "MIT 6.824 Lecture 15: Big Data: Spark",
+            "channel_link": "https://www.youtube.com/@6.824",
+            "link": "https://www.youtube.com/watch?v=mzIoSW-cInA",
+            "minutes": "68",
+            "description": "1h 08m · Spark and resilient distributed datasets, improving on MapReduce for iterative jobs (MIT 6.824, Spring 2020, taught by Robert Morris). From 2020",
+            "type": "video"
+          },
+          {
+            "channel_name": "MIT 6.824: Distributed Systems",
+            "name": "MIT 6.824 Lecture 16: Cache Consistency: Memcached at Facebook",
+            "channel_link": "https://www.youtube.com/@6.824",
+            "link": "https://www.youtube.com/watch?v=Myp8z0ybdzM",
+            "minutes": "78",
+            "description": "1h 18m · how Facebook scaled memcached in front of its databases while keeping caches consistent enough (MIT 6.824, Spring 2020, taught by Robert Morris). From 2020",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Beyond Trust: COPS, Certificate Transparency, Bitcoin & Blockstack",
+        "videos": [
+          {
+            "channel_name": "MIT 6.824: Distributed Systems",
+            "name": "MIT 6.824 Lecture 17: COPS, Causal Consistency",
+            "channel_link": "https://www.youtube.com/@6.824",
+            "link": "https://www.youtube.com/watch?v=fR_NB714EAI",
+            "minutes": "83",
+            "description": "1h 23m · COPS and causal consistency for geo-replicated storage (MIT 6.824, Spring 2020, taught by Robert Morris). From 2020",
+            "type": "video"
+          },
+          {
+            "channel_name": "MIT 6.824: Distributed Systems",
+            "name": "MIT 6.824 Lecture 18: Fork Consistency, Certificate Transparency",
+            "channel_link": "https://www.youtube.com/@6.824",
+            "link": "https://www.youtube.com/watch?v=UKdLJ7-0iFM",
+            "minutes": "74",
+            "description": "1h 14m · systems that must work even when some servers can't be trusted: fork consistency and Certificate Transparency's public logs (MIT 6.824, Spring 2020, taught by Robert Morris). From 2020",
+            "type": "video"
+          },
+          {
+            "channel_name": "MIT 6.824: Distributed Systems",
+            "name": "MIT 6.824 Lecture 19: Bitcoin",
+            "channel_link": "https://www.youtube.com/@6.824",
+            "link": "https://www.youtube.com/watch?v=K_euhRou98Y",
+            "minutes": "57",
+            "description": "57 min · Bitcoin as a distributed system: agreeing on a ledger without trusted parties, through proof of work (MIT 6.824, Spring 2020, taught by Robert Morris). From 2020",
+            "type": "video"
+          },
+          {
+            "channel_name": "MIT 6.824: Distributed Systems",
+            "name": "MIT 6.824 Lecture 20: Blockstack",
+            "channel_link": "https://www.youtube.com/@6.824",
+            "link": "https://www.youtube.com/watch?v=XvXK_vZ0BNw",
+            "minutes": "79",
+            "description": "1h 19m · Blockstack, a design for decentralised apps that uses a blockchain for naming (MIT 6.824, Spring 2020, taught by Robert Morris). From 2020",
+            "type": "video"
+          }
+        ]
+      }
+    ]
+  },
+  "7": {
+    "name": "Architecture, Reliability & Security",
+    "sections": [
+      {
+        "name": "Architecture Patterns: Monoliths, Microservices, Sagas & CQRS",
+        "videos": [
+          {
+            "channel_name": "ByteByteGo",
+            "name": "What Are Microservices Really All About? (And When Not To Use It)",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=lTAcCNbJ7KE",
+            "minutes": "5",
+            "description": "5 min · what microservices are, the pieces around them (gateway, service discovery, per-service data), and when a monolith is the better choice. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "Jordan has no life",
+            "name": "Monolith Vs. Microservices + Docker + Kubernetes",
+            "channel_link": "https://www.youtube.com/@jordanhasnolife5163",
+            "link": "https://www.youtube.com/watch?v=kDHb99gTByU",
+            "minutes": "10",
+            "description": "10 min · breaking a monolith into services, what that buys and costs, and how containers and Kubernetes run them. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Top 5 Most Used Architecture Patterns",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=f6zXyq4VPP8",
+            "minutes": "6",
+            "description": "6 min · layered, event-driven, microkernel, microservices and other common ways to shape an application. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Top 7 Most-Used Distributed System Patterns",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=nH4qjmP2KEE",
+            "minutes": "6",
+            "description": "6 min · patterns such as ambassador, circuit breaker, CQRS, event sourcing, leader election, publisher-subscriber and sharding. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteMonk",
+            "name": "Saga Pattern | Distributed Transactions | Microservices",
+            "channel_link": "https://www.youtube.com/@ByteMonk",
+            "link": "https://www.youtube.com/watch?v=d2z78guUR4g",
+            "minutes": "17",
+            "description": "17 min · keeping data consistent when a transaction spans services: sagas as a chain of local transactions with compensating steps, by choreography or orchestration. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteMonk",
+            "name": "Mastering CQRS in Just 5 Minutes",
+            "channel_link": "https://www.youtube.com/@ByteMonk",
+            "link": "https://www.youtube.com/watch?v=SvjdJoNPcHs",
+            "minutes": "6",
+            "description": "6 min · command query responsibility segregation: separating writes from reads, with examples, and how it lets each side be shaped and scaled on its own. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteMonk",
+            "name": "Master Event Sourcing in Just 10 Minutes",
+            "channel_link": "https://www.youtube.com/@ByteMonk",
+            "link": "https://www.youtube.com/watch?v=ID-_ic1fLkY",
+            "minutes": "11",
+            "description": "11 min · storing every state change as an event instead of only the current state, rebuilding state by replaying events, and pairing it with CQRS. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteMonk",
+            "name": "Circuit Breaker Pattern in Microservices",
+            "channel_link": "https://www.youtube.com/@ByteMonk",
+            "link": "https://www.youtube.com/watch?v=dJI2saoM5_k",
+            "minutes": "10",
+            "description": "10 min · how a circuit breaker stops one failing service from causing a cascade: the closed, open and half-open states and falling back gracefully. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "Temporal In System Design Interviews",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=xKgx4XykUp0",
+            "minutes": "17",
+            "description": "17 min · durable workflows: how Temporal recovers a half-finished job by replay, retries activities safely, and waits for days with signals and durable timers. From 2026",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Reliability, Observability & Deployment",
+        "videos": [
+          {
+            "channel_name": "ByteByteGo",
+            "name": "8 Most Important Tips for Designing Fault-Tolerant System",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=3Lis4w4_bBc",
+            "minutes": "5",
+            "description": "5 min · replication, redundancy, load balancing, failover, graceful degradation, monitoring and the other habits that keep a system up when parts of it fail. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "GOTO Conferences",
+            "name": "Site Reliability Engineering (SRE) at Google",
+            "channel_link": "https://www.youtube.com/@GOTO-",
+            "link": "https://www.youtube.com/watch?v=d2wn_E1jxn4",
+            "minutes": "51",
+            "description": "51 min · a Google SRE on how the company runs its infrastructure: SLOs and error budgets, limiting toil, on-call and learning from incidents (GOTO 2018). From 2018",
+            "type": "video"
+          },
+          {
+            "channel_name": "Tech Tutorials with Piyush",
+            "name": "Logs, Metrics and Traces - 3 pillars of Observability",
+            "channel_link": "https://www.youtube.com/@TechTutorialswithPiyush",
+            "link": "https://www.youtube.com/watch?v=GsW0-uiCwqQ",
+            "minutes": "16",
+            "description": "16 min · an introduction to observability's three signals — logs, metrics and traces — what each shows and how they work together. From 2026",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "CI/CD In 5 Minutes | Is It Worth The Hassle",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=42UP1fxi2SY",
+            "minutes": "6",
+            "description": "6 min · continuous integration and continuous delivery: building, testing and deploying every change automatically. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Top 5 Most-Used Deployment Strategies",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=AWVTKBUnoIg",
+            "minutes": "10",
+            "description": "10 min · big bang, rolling, blue-green, canary and feature-toggle releases, and the risk each carries. From 2023",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Security: Auth, Tokens & Secrets",
+        "videos": [
+          {
+            "channel_name": "ByteByteGo",
+            "name": "OAuth 2 Explained In Simple Terms",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=ZV5yTm4pT8g",
+            "minutes": "5",
+            "description": "5 min · how OAuth 2 lets an app act for a user without their password: the roles, the authorization code flow and tokens. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Session Vs JWT: The Differences You May Not Know!",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=fyTxwIa-1U0",
+            "minutes": "7",
+            "description": "7 min · keeping users signed in with server-side sessions against self-contained JSON Web Tokens, and what each means for revoking access and scaling. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Top 12 Tips For API Security",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=6WZ6S-qmtqY",
+            "minutes": "10",
+            "description": "10 min · HTTPS, OAuth 2, API keys, authorisation, rate limiting, input validation, versioning, allow-lists and other habits for safer APIs. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "System Design: How to store passwords in the database?",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=zt8Cocdy15c",
+            "minutes": "4",
+            "description": "4 min · why passwords are never stored as they are, and how salted, slow hashes keep them safe even if the database leaks. From 2022",
+            "type": "video"
+          }
+        ]
+      }
+    ]
+  },
+  "8": {
+    "name": "Design Problems",
+    "sections": [
+      {
+        "name": "Short Designs",
+        "videos": [
+          {
+            "channel_name": "ByteByteGo",
+            "name": "How Does a URL Shortener Work?",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=HHUi8F_qAXM",
+            "minutes": "7",
+            "description": "7 min · designing a URL shortener: generating short codes, storing the mapping, redirects, and scaling reads with caching. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "How Key value Stores Work (Redis, DynamoDB, Memcached)?",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=Dwt8R0KPu7k",
+            "minutes": "6",
+            "description": "6 min · designing a distributed key-value store: partitioning, replication, consistency, and handling failures. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "FAANG System Design Interview: Design A Chat System",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=okrR1KXNLtA",
+            "minutes": "9",
+            "description": "9 min · designing a chat system like WhatsApp, Messenger, Discord or Slack: persistent connections, one-to-one and group messages, storage, and online presence. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "System Design: Design YouTube",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=jWRW2xGMqSw",
+            "minutes": "7",
+            "description": "7 min · designing a video platform: the upload pipeline, transcoding, storage and delivering video through CDNs. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Design a Web Crawler: FAANG Interview Question",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=6u25GckPhLU",
+            "minutes": "6",
+            "description": "6 min · designing a web crawler: the URL frontier, politeness, fetching and parsing, removing duplicates, and scaling out. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "FAANG System Design Interview: Design A Location Based Service",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=M4lR_Va97cQ",
+            "minutes": "25",
+            "description": "25 min · designing a proximity service like Yelp or Google Places: geospatial indexing with geohashes and quadtrees, and scaling reads. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "How Does Live Streaming Platform Work?",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=7AMRfNKwuYo",
+            "minutes": "5",
+            "description": "5 min · how live video gets from a streamer to viewers on YouTube Live, Twitch or TikTok Live: ingest, transcoding, segmenting and CDN delivery. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "Gaurav Sen",
+            "name": "System Design Playlist, videos 15–18: Tinder, Instagram, WhatsApp and Netflix",
+            "channel_link": "https://www.youtube.com/@gkcs",
+            "link": "https://www.youtube.com/watch?v=tndzLznxq40&list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX&index=15",
+            "minutes": "97",
+            "description": "playlist · 4 videos · 1h 37m · videos 15–18 of the playlist, watched in order: four designs worked through: Tinder as microservices, Instagram's news feed, WhatsApp's chat system, and how Netflix processes new video at scale. From 2018–2019",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "Gaurav Sen",
+            "name": "System Design Interview: TikTok architecture",
+            "channel_link": "https://www.youtube.com/@gkcs",
+            "link": "https://www.youtube.com/watch?v=07BVxmVFDGY",
+            "minutes": "46",
+            "description": "46 min · a mock design interview with sudoCODE on building TikTok, covering video upload and processing, storage and the feed. From 2021",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Classic Products: Bitly, Dropbox, WhatsApp, Twitter, News Feed, YouTube & Tinder",
+        "videos": [
+          {
+            "channel_name": "Hello Interview",
+            "name": "Beginner System Design Interview: Design Bitly",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=iUU4O1sWtJA",
+            "minutes": "60",
+            "description": "1h 00m · the usual first design question, worked step by step from an interviewer's point of view: requirements, API, data model, a simple design, then scaling and unique short codes. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "Design Dropbox or Google Drive",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=_UZ1ngy-kOI",
+            "minutes": "58",
+            "description": "58 min · file storage and sync: uploading large files in chunks straight to object storage, sharing, and keeping devices in sync — worked from requirements to a high-level design, then deep dives, from an interviewer's point of view. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "Design WhatsApp",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=cr6p0n0N-VA",
+            "minutes": "58",
+            "description": "58 min · one-to-one and group chat: persistent connections, delivering to offline users, storing messages and scaling the chat servers — worked from requirements to a high-level design, then deep dives, from an interviewer's point of view. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "System Design Interview Walkthrough: Design Twitter",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=Nfa-uUHuFHg",
+            "minutes": "23",
+            "description": "23 min · a shorter walkthrough of Twitter: load balancing, the services and how they talk, storing tweets and building timelines. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "Design FB News Feed",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=Qj4-GruzyDU",
+            "minutes": "26",
+            "description": "26 min · building users' feeds: fan-out on write against fan-out on read, handling accounts with huge followings, and caching — worked from requirements to a high-level design, then deep dives, from an interviewer's point of view. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "System Design Interview: Design YouTube",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=IUrQ5_g3XKs",
+            "minutes": "43",
+            "description": "43 min · video upload and processing, storage, adaptive-bitrate streaming and serving video at scale — worked from requirements to a high-level design, then deep dives, from an interviewer's point of view. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "System Design Interview: Design Tinder",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=18Fg5Akhkqw",
+            "minutes": "73",
+            "description": "1h 13m · nearby profile recommendations with geospatial search, swipes at high volume, and detecting matches consistently — worked from requirements to a high-level design, then deep dives, from an interviewer's point of view. From 2024",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Real-Time & Contention: Uber, Ticketmaster, Live Comments, Rate Limiter & LeetCode",
+        "videos": [
+          {
+            "channel_name": "Hello Interview",
+            "name": "Design Uber",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=lsKU38RKQSo",
+            "minutes": "63",
+            "description": "1h 03m · matching riders with nearby drivers: frequent location updates, geospatial indexes, and making sure a driver gets one ride at a time — worked from requirements to a high-level design, then deep dives, from an interviewer's point of view. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "System Design Interview: Design Ticketmaster",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=fhdPyoO6aXI",
+            "minutes": "59",
+            "description": "59 min · searching events and booking seats without selling one twice: reserving with locks and time limits, and coping with huge on-sale spikes — worked from requirements to a high-level design, then deep dives, from an interviewer's point of view. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "System Design Interview: Design Live Comments",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=LjLx0fCd1k8",
+            "minutes": "56",
+            "description": "56 min · comments on live videos reaching millions of viewers in real time, with server-sent events and pub/sub to fan them out — worked from requirements to a high-level design, then deep dives, from an interviewer's point of view. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "Design a Distributed Rate Limiter",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=MIJFyUPG4Z4",
+            "minutes": "56",
+            "description": "56 min · a rate limiter shared by many servers: choosing the algorithm, keeping counters in Redis, and staying fast and available — worked from requirements to a high-level design, then deep dives, from an interviewer's point of view. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "System Design Interview: Design LeetCode (Online Judge)",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=1xHADtekTNg",
+            "minutes": "64",
+            "description": "1h 04m · running untrusted code safely in containers, queueing submissions, and a live competition leaderboard — worked from requirements to a high-level design, then deep dives, from an interviewer's point of view. From 2024",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Data-Heavy Systems: Ad Clicks, Web Crawler, Top-K & Post Search",
+        "videos": [
+          {
+            "channel_name": "Hello Interview",
+            "name": "Design an Ad Click Aggregator",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=Zcv_899yqhI",
+            "minutes": "62",
+            "description": "1h 02m · counting ad clicks at high volume for near-real-time reports: stream processing, batch reconciliation and exactly-once counts — worked from requirements to a high-level design, then deep dives, from an interviewer's point of view. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "Design a Web Crawler",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=krsuaUp__pM",
+            "minutes": "65",
+            "description": "1h 05m · crawling billions of pages: the URL frontier, politeness and robots.txt, avoiding duplicates, and fault tolerance with queues — worked from requirements to a high-level design, then deep dives, from an interviewer's point of view. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "Top-K System Design Interview Breakdown",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=y-tA2NW4LNY",
+            "minutes": "92",
+            "description": "1h 32m · a service for the top K YouTube videos by views over different time windows: counting at scale, approximate counting, and precomputing results — worked from requirements to a high-level design, then deep dives, from an interviewer's point of view. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "Design FB Post Search",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=l38XL9914fs",
+            "minutes": "68",
+            "description": "1h 08m · searching posts (or tweets) by keyword: building an inverted index, keeping it fresh as posts arrive, and ranking by recency or likes — worked from requirements to a high-level design, then deep dives, from an interviewer's point of view. From 2025",
+            "type": "video"
+          }
+        ]
+      }
+    ]
+  },
+  "9": {
+    "name": "Real-World Architectures",
+    "sections": [
+      {
+        "name": "Engineering Talks: Netflix, Instagram, Facebook & Discord",
+        "videos": [
+          {
+            "channel_name": "InfoQ",
+            "name": "Mastering Chaos - A Netflix Guide to Microservices",
+            "channel_link": "https://www.youtube.com/@infoq",
+            "link": "https://www.youtube.com/watch?v=CZ3wIuvmHeM",
+            "minutes": "53",
+            "description": "53 min · Josh Evans on how Netflix runs hundreds of microservices: the failures it has met and the patterns it uses for resilience, scale, change and organisation (QCon 2016). From 2017",
+            "type": "video"
+          },
+          {
+            "channel_name": "InfoQ",
+            "name": "Scaling Instagram Infrastructure",
+            "channel_link": "https://www.youtube.com/@infoq",
+            "link": "https://www.youtube.com/watch?v=hnpzNAPiC0E",
+            "minutes": "51",
+            "description": "51 min · Lisa Guo on how Instagram grew: scaling out across data centres, scaling up by using each server better, and scaling the engineering team (QCon London 2017). From 2017",
+            "type": "video"
+          },
+          {
+            "channel_name": "USENIX",
+            "name": "NSDI '13 - Scaling Memcache at Facebook",
+            "channel_link": "https://www.youtube.com/@UsenixOrg",
+            "link": "https://www.youtube.com/watch?v=m4_7W4XzRgk",
+            "minutes": "23",
+            "description": "23 min · the paper talk on how Facebook built a memcached layer serving billions of requests a second, and kept it consistent across clusters and regions. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hussein Nasser",
+            "name": "How Discord Stores Trillions of Messages | Deep Dive",
+            "channel_link": "https://www.youtube.com/@hnasr",
+            "link": "https://www.youtube.com/watch?v=xynXjChKkJc",
+            "minutes": "69",
+            "description": "1h 09m · Hussein Nasser goes through Discord's engineering write-up on moving from Cassandra to ScyllaDB, with data services in Rust to protect the database. From 2023",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Case Studies in Brief",
+        "videos": [
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Uncovering Stack Overflow's Shocking Architecture",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=fKc050dvNIE",
+            "minutes": "4",
+            "description": "4 min · how Stack Overflow serves a very large site with a monolith on a small number of servers. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Demystifying the Unusual Evolution of the Netflix API Architecture",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=Uu32ggF-DWg",
+            "minutes": "4",
+            "description": "4 min · how Netflix's API went from a monolith to a gateway to a federated GraphQL layer. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Amazon Prime Video Ditches AWS Serverless, Saves 90%",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=JTp0TY_2hXM",
+            "minutes": "4",
+            "description": "4 min · why one Prime Video monitoring service moved from serverless functions back to a single process, and what that says about choosing an architecture. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "How Disney Hotstar Captures One Billion Emojis!",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=UN1kW5AHid4",
+            "minutes": "5",
+            "description": "5 min · how Hotstar takes in and counts emoji reactions from millions of live viewers, with Kafka and stream processing. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "Trillions of Web Pages: Where Does Google Store Them?",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=nBvDtj-p6VM",
+            "minutes": "9",
+            "description": "9 min · how Google stores the web it crawls, from the Google File System and Colossus to Bigtable. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "How Search Really Works",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=TByRaraQqW4",
+            "minutes": "9",
+            "description": "9 min · the parts of a web search engine: crawling, indexing, ranking and serving results. From 2024",
+            "type": "video"
+          }
+        ]
+      }
+    ]
+  },
+  "10": {
+    "name": "The Interview",
+    "sections": [
+      {
+        "name": "Interview Frameworks, Patterns & Mistakes",
+        "videos": [
+          {
+            "channel_name": "Hello Interview",
+            "name": "How to Answer Any System Design Interview (The Delivery Framework)",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=FkLAEAcQXcc",
+            "minutes": "14",
+            "description": "14 min · a step-by-step order for the interview: requirements, core entities, API, high-level design, then deep dives, and how to spend the time. From 2026",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "System Design Interview: A Step-By-Step Guide",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=i7twT3x5yv8",
+            "minutes": "10",
+            "description": "10 min · a four-step way through the interview: understand the problem, propose a high-level design, go deep, and wrap up. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "8 Patterns to Pass Your System Design Interview",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=Rd_2oviGqnA",
+            "minutes": "12",
+            "description": "12 min · eight patterns that come up again and again in design questions, so you can spot them early and spend your time on what makes each question hard. From 2026",
+            "type": "video"
+          },
+          {
+            "channel_name": "Hello Interview",
+            "name": "How to Prepare for System Design Interviews",
+            "channel_link": "https://www.youtube.com/@hello_interview",
+            "link": "https://www.youtube.com/watch?v=Ru54dxzCyD0",
+            "minutes": "18",
+            "description": "18 min · a plan for preparing from scratch: refresh the fundamentals (storage, fault tolerance and redundancy), learn the common technologies, then practise questions. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "ByteByteGo",
+            "name": "System Design Interview – BIGGEST Mistakes to Avoid",
+            "channel_link": "https://www.youtube.com/@ByteByteGo",
+            "link": "https://www.youtube.com/watch?v=OvufRkoD-D0",
+            "minutes": "7",
+            "description": "7 min · the common mistakes candidates make in design interviews and what to do instead. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Aced (formerly Exponent)",
+            "name": "System Design Mock Interview: Design Instagram",
+            "channel_link": "https://www.youtube.com/@aced_io",
+            "link": "https://www.youtube.com/watch?v=VJpfO6KdyWE",
+            "minutes": "31",
+            "description": "31 min · a full mock interview designing Instagram, with photo uploads, the feed and scaling. From 2020",
+            "type": "video"
+          }
+        ]
+      }
+    ]
+  }
+}

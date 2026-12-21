@@ -1,0 +1,490 @@
+{
+  "1": {
+    "name": "Swift",
+    "sections": [
+      {
+        "name": "Swift Essentials",
+        "videos": [
+          {
+            "channel_name": "Paul Hudson",
+            "name": "Learn the Essentials of Swift in one hour",
+            "channel_link": "https://www.youtube.com/@twostraws",
+            "link": "https://www.youtube.com/watch?v=n5X_V81OYnQ",
+            "minutes": "58",
+            "description": "58 min · the essential language features of Swift in under an hour: variables and types, collections, conditions and loops, functions, structs and classes, protocols, optionals and closures. From 2021",
+            "type": "video"
+          },
+          {
+            "channel_name": "Sean Allen",
+            "name": "Swift Programming Tutorial | FULL COURSE | Absolute Beginner",
+            "channel_link": "https://www.youtube.com/@seanallen",
+            "link": "https://www.youtube.com/watch?v=CwA1VWP0Ldw",
+            "minutes": "633",
+            "description": "10h 33m · Swift from zero, for people who have never programmed: variables, types, control flow, functions, optionals, collections, structs, classes, enums and protocols. From 2022",
+            "type": "video"
+          }
+        ]
+      }
+    ]
+  },
+  "2": {
+    "name": "SwiftUI",
+    "sections": [
+      {
+        "name": "First Steps with Apple",
+        "videos": [
+          {
+            "channel_name": "Apple Developer",
+            "name": "Code-along: Start building with Swift and SwiftUI",
+            "channel_link": "https://www.youtube.com/@AppleDeveloper",
+            "link": "https://www.youtube.com/watch?v=XapwQYZwmic",
+            "minutes": "96",
+            "description": "1h 36m · Apple's online code-along: building a view of an iOS demo app in Xcode, adding text fields and photos to capture input, and saving it. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Apple Developer",
+            "name": "SwiftUI foundations: Build great apps with SwiftUI",
+            "channel_link": "https://www.youtube.com/@AppleDeveloper",
+            "link": "https://www.youtube.com/watch?v=Z3vloOtZLkQ",
+            "minutes": "198",
+            "description": "3h 18m · an all-day Apple session streamed from the Apple Developer Center in Cupertino on building apps with SwiftUI, for beginners and for people who already use it. From 2026",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "SwiftUI Fundamentals",
+        "videos": [
+          {
+            "channel_name": "Sean Allen",
+            "name": "SwiftUI Fundamentals | FULL COURSE | Beginner Friendly",
+            "channel_link": "https://www.youtube.com/@seanallen",
+            "link": "https://www.youtube.com/watch?v=b1oC7sLIgpI",
+            "minutes": "709",
+            "description": "11h 49m · SwiftUI from the absolute basics by building several apps, starting with the interface of a weather app: views and modifiers, stacks, lists and grids, navigation, state and bindings, networking and architecture. From 2023",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Data Flow, MVVM & Navigation",
+        "videos": [
+          {
+            "channel_name": "Apple Developer",
+            "name": "WWDC23: Discover Observation in SwiftUI",
+            "channel_link": "https://www.youtube.com/@AppleDeveloper",
+            "link": "https://www.youtube.com/watch?v=W6FF70H_GwI",
+            "minutes": "13",
+            "description": "13 min · simplifying SwiftUI data models with the Observable macro: how Observation tracks what a view reads, and how it improves performance (WWDC23 session). From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "Apple Developer",
+            "name": "Flow data through SwiftUI",
+            "channel_link": "https://www.youtube.com/@AppleDeveloper",
+            "link": "https://www.youtube.com/watch?v=Qxv4Tf4-AdU",
+            "minutes": "29",
+            "description": "29 min · Apple on managing data flow in SwiftUI: modelling data with property wrappers, using @Observable, and adding persistence. From 2026",
+            "type": "video"
+          },
+          {
+            "channel_name": "Sean Allen",
+            "name": "SwiftUI Data Flow in iOS 17 - Observation & @Observable",
+            "channel_link": "https://www.youtube.com/@seanallen",
+            "link": "https://www.youtube.com/watch?v=EK7SthdWV2w",
+            "minutes": "8",
+            "description": "8 min · the Observation framework and the @Observable macro from iOS 17, and how they replace ObservableObject and @Published. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Sean Allen",
+            "name": "SwiftUI - Intro to MVVM | Example Refactor",
+            "channel_link": "https://www.youtube.com/@seanallen",
+            "link": "https://www.youtube.com/watch?v=FwGMU_Grnf8",
+            "minutes": "12",
+            "description": "12 min · an introduction to Model-View-ViewModel in SwiftUI, refactoring a screen's logic into a view model. From 2021",
+            "type": "video"
+          },
+          {
+            "channel_name": "Sean Allen",
+            "name": "NavigationStack - SwiftUI Programmatic Navigation",
+            "channel_link": "https://www.youtube.com/@seanallen",
+            "link": "https://www.youtube.com/watch?v=oxp8Qqwr4AY",
+            "minutes": "20",
+            "description": "20 min · the fundamentals of NavigationStack and navigating programmatically in SwiftUI using values and a navigation path. From 2022",
+            "type": "video"
+          }
+        ]
+      }
+    ]
+  },
+  "3": {
+    "name": "Stanford CS193p (2025)",
+    "sections": [
+      {
+        "name": "Getting Started: Xcode, SwiftUI & the Model",
+        "videos": [
+          {
+            "channel_name": "Stanford Online",
+            "name": "CS193p L1: Intro to Xcode and SwiftUI",
+            "channel_link": "https://www.youtube.com/@stanfordonline",
+            "link": "https://www.youtube.com/watch?v=kCjDulwChRQ",
+            "minutes": "70",
+            "description": "1h 10m · the course overview and prerequisites, then a first look at Xcode and building views in SwiftUI (Stanford CS193p, 2025, taught by Paul Hegarty). From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Stanford Online",
+            "name": "CS193p L2: Code Breaker App",
+            "channel_link": "https://www.youtube.com/@stanfordonline",
+            "link": "https://www.youtube.com/watch?v=63UHypFKRRM",
+            "minutes": "67",
+            "description": "1h 07m · more SwiftUI by starting the course's CodeBreaker game: view modifiers and building up the interface (Stanford CS193p, 2025, taught by Paul Hegarty). From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Stanford Online",
+            "name": "CS193p L3: Model and UI & Swift Type System",
+            "channel_link": "https://www.youtube.com/@stanfordonline",
+            "link": "https://www.youtube.com/watch?v=B42CuI0RO7Y",
+            "minutes": "69",
+            "description": "1h 09m · the fundamentals of Swift's type system and separating the model from the UI (Stanford CS193p, 2025, taught by Paul Hegarty). From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Stanford Online",
+            "name": "CS193p L4: CodeBreaker's Model",
+            "channel_link": "https://www.youtube.com/@stanfordonline",
+            "link": "https://www.youtube.com/watch?v=IvOF3Bmk-94",
+            "minutes": "71",
+            "description": "1h 11m · putting the model and UI separation into practice in CodeBreaker (Stanford CS193p, 2025, taught by Paul Hegarty). From 2025",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Layout, Data & Animation",
+        "videos": [
+          {
+            "channel_name": "Stanford Online",
+            "name": "CS193p L5: Layout & Data Flow",
+            "channel_link": "https://www.youtube.com/@stanfordonline",
+            "link": "https://www.youtube.com/watch?v=u6cgk1W6EXE",
+            "minutes": "67",
+            "description": "1h 07m · how SwiftUI lays views out, functional programming, and how data flows through an app (Stanford CS193p, 2025, taught by Paul Hegarty). From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Stanford Online",
+            "name": "CS193p L6: Demonstrating Data Flow",
+            "channel_link": "https://www.youtube.com/@stanfordonline",
+            "link": "https://www.youtube.com/watch?v=tvVj6MSBhBA",
+            "minutes": "75",
+            "description": "1h 15m · an all-demo lecture on more advanced data flow patterns in SwiftUI (Stanford CS193p, 2025, taught by Paul Hegarty). From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Stanford Online",
+            "name": "CS193p L7: Animation",
+            "channel_link": "https://www.youtube.com/@stanfordonline",
+            "link": "https://www.youtube.com/watch?v=RYemrq0e7KM",
+            "minutes": "67",
+            "description": "1h 07m · how animation works in SwiftUI: implicit and explicit animation, transitions, and animating changes in state (Stanford CS193p, 2025, taught by Paul Hegarty). From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Stanford Online",
+            "name": "CS193p L8: Animation Demonstration",
+            "channel_link": "https://www.youtube.com/@stanfordonline",
+            "link": "https://www.youtube.com/watch?v=OZK7_p1G8Pw",
+            "minutes": "71",
+            "description": "1h 11m · animation in practice: explicit animation with withAnimation() and building custom animations in CodeBreaker (Stanford CS193p, 2025, taught by Paul Hegarty). From 2025",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Protocols, Components, iPad & Mac",
+        "videos": [
+          {
+            "channel_name": "Stanford Online",
+            "name": "CS193p L9: Protocols",
+            "channel_link": "https://www.youtube.com/@stanfordonline",
+            "link": "https://www.youtube.com/watch?v=o3D3rqh-IVA",
+            "minutes": "74",
+            "description": "1h 14m · protocols in Swift, generics, and how SwiftUI itself is built on them (Stanford CS193p, 2025, taught by Paul Hegarty). From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Stanford Online",
+            "name": "CS193p L10: Building Complex UIs",
+            "channel_link": "https://www.youtube.com/@stanfordonline",
+            "link": "https://www.youtube.com/watch?v=NnJ91M9PRYo",
+            "minutes": "71",
+            "description": "1h 11m · growing CodeBreaker to show many games, and improving the app's architecture as it gets bigger (Stanford CS193p, 2025, taught by Paul Hegarty). From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Stanford Online",
+            "name": "CS193p L11: iPad and Mac",
+            "channel_link": "https://www.youtube.com/@stanfordonline",
+            "link": "https://www.youtube.com/watch?v=PXcl5cjVNT0",
+            "minutes": "61",
+            "description": "1h 01m · making CodeBreaker work on iPhone, iPad and Mac with split views and navigation (Stanford CS193p, 2025, taught by Paul Hegarty). From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Stanford Online",
+            "name": "CS193p L12: Even More Complex UIs",
+            "channel_link": "https://www.youtube.com/@stanfordonline",
+            "link": "https://www.youtube.com/watch?v=gNok5P7HLCw",
+            "minutes": "75",
+            "description": "1h 15m · modal interfaces such as sheets, and building reusable view components (Stanford CS193p, 2025, taught by Paul Hegarty). From 2025",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "SwiftData, Multithreading, Shapes & Gestures",
+        "videos": [
+          {
+            "channel_name": "Stanford Online",
+            "name": "CS193p L13: SwiftData",
+            "channel_link": "https://www.youtube.com/@stanfordonline",
+            "link": "https://www.youtube.com/watch?v=k9wjAdgUY0A",
+            "minutes": "71",
+            "description": "1h 11m · storing an app's data with SwiftData: models, the model context and queries (Stanford CS193p, 2025, taught by Paul Hegarty). From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Stanford Online",
+            "name": "CS193p L14: SwiftData Demonstration",
+            "channel_link": "https://www.youtube.com/@stanfordonline",
+            "link": "https://www.youtube.com/watch?v=1PDZl0LPryw",
+            "minutes": "69",
+            "description": "1h 09m · adding SwiftData persistence to the course app in a full demo (Stanford CS193p, 2025, taught by Paul Hegarty). From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Stanford Online",
+            "name": "CS193p L15: Multithreading",
+            "channel_link": "https://www.youtube.com/@stanfordonline",
+            "link": "https://www.youtube.com/watch?v=F0nefFT2Uik",
+            "minutes": "71",
+            "description": "1h 11m · multithreading fundamentals: the main actor, work in the background, and async/await (Stanford CS193p, 2025, taught by Paul Hegarty). From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Stanford Online",
+            "name": "CS193p L16: Shapes, Gestures, Persistence",
+            "channel_link": "https://www.youtube.com/@stanfordonline",
+            "link": "https://www.youtube.com/watch?v=skECWIKpBVY",
+            "minutes": "93",
+            "description": "1h 33m · the final lecture: custom shapes, GeometryReader, gestures and other ways to persist data (Stanford CS193p, 2025, taught by Paul Hegarty). From 2025",
+            "type": "video"
+          }
+        ]
+      }
+    ]
+  },
+  "4": {
+    "name": "Networking, Concurrency & Data",
+    "sections": [
+      {
+        "name": "Networking",
+        "videos": [
+          {
+            "channel_name": "Sean Allen",
+            "name": "Swift API Calls for Beginners (Networking) - Async Await & JSON",
+            "channel_link": "https://www.youtube.com/@seanallen",
+            "link": "https://www.youtube.com/watch?v=ERr0GXqILgc",
+            "minutes": "26",
+            "description": "26 min · how network calls work, then fetching from an API with async/await, decoding the JSON with Codable, and handling errors. From 2023",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Swift Concurrency",
+        "videos": [
+          {
+            "channel_name": "Apple Developer",
+            "name": "WWDC25: Embracing Swift concurrency",
+            "channel_link": "https://www.youtube.com/@AppleDeveloper",
+            "link": "https://www.youtube.com/watch?v=u2rYp8AMuSg",
+            "minutes": "28",
+            "description": "28 min · how to adopt Swift concurrency step by step: starting on the main actor, adding async code, introducing concurrency only where it helps, and keeping data safe across actors (WWDC25 session). From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Apple Developer",
+            "name": "WWDC25: Explore concurrency in SwiftUI",
+            "channel_link": "https://www.youtube.com/@AppleDeveloper",
+            "link": "https://www.youtube.com/watch?v=Ttxz8bVvX3s",
+            "minutes": "25",
+            "description": "25 min · how SwiftUI uses Swift concurrency: the main actor by default, moving work to other actors, and reading concurrency annotations (WWDC25 session). From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Apple Developer",
+            "name": "WWDC25: Code-along: Elevate an app with Swift concurrency",
+            "channel_link": "https://www.youtube.com/@AppleDeveloper",
+            "link": "https://www.youtube.com/watch?v=UoFK7uY9MnY",
+            "minutes": "33",
+            "description": "33 min · updating a sample app that starts on the main actor, bringing in asynchronous code and concurrency only as it's needed (WWDC25 session). From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Antoine van der Lee",
+            "name": "Swift 6.2: Finally - Concurrency Made Approachable",
+            "channel_link": "https://www.youtube.com/@AvanderLee",
+            "link": "https://www.youtube.com/watch?v=y_Qc8cT-O_g",
+            "minutes": "29",
+            "description": "29 min · how Swift 6.2's “approachable concurrency” changes the way to adopt Swift concurrency in a real app, after the warnings strict concurrency raised in Swift 6. From 2025",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Persistence with SwiftData",
+        "videos": [
+          {
+            "channel_name": "Apple Developer",
+            "name": "WWDC23: Meet SwiftData",
+            "channel_link": "https://www.youtube.com/@AppleDeveloper",
+            "link": "https://www.youtube.com/watch?v=Y7FLskzCTGE",
+            "minutes": "9",
+            "description": "9 min · SwiftData, the persistence framework built for Swift: modelling data in Swift code, working with models, and using them in SwiftUI (WWDC23 session). From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "Apple Developer",
+            "name": "WWDC23: Build an app with SwiftData",
+            "channel_link": "https://www.youtube.com/@AppleDeveloper",
+            "link": "https://www.youtube.com/watch?v=q2ZcfYApexQ",
+            "minutes": "19",
+            "description": "19 min · a code-along bringing SwiftData to a multiplatform SwiftUI app, converting model classes into SwiftData models (WWDC23 session). From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "Paul Hudson",
+            "name": "SwiftData Starter Project",
+            "channel_link": "https://www.youtube.com/@twostraws",
+            "link": "https://www.youtube.com/playlist?list=PLuoeXyslFTuZ9Nag8qTVz5wQ7zRprxMxN",
+            "minutes": "54",
+            "description": "playlist · 8 videos · 54 min · Paul Hudson builds a small SwiftData app: defining a model, querying it in SwiftUI, creating, editing and deleting objects, sorting and filtering queries, and relationships. From 2023",
+            "type": "playlist"
+          }
+        ]
+      }
+    ]
+  },
+  "5": {
+    "name": "Testing, Performance & Shipping",
+    "sections": [
+      {
+        "name": "Testing",
+        "videos": [
+          {
+            "channel_name": "Apple Developer",
+            "name": "WWDC24: Meet Swift Testing",
+            "channel_link": "https://www.youtube.com/@AppleDeveloper",
+            "link": "https://www.youtube.com/watch?v=WFnkNcvLnCI",
+            "minutes": "24",
+            "description": "24 min · Swift Testing, the new package for testing Swift code: its building blocks (@Test, #expect, traits), common workflows, and moving over from XCTest (WWDC24 session). From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "Apple Developer",
+            "name": "WWDC24: Go further with Swift Testing",
+            "channel_link": "https://www.youtube.com/@AppleDeveloper",
+            "link": "https://www.youtube.com/watch?v=bOvWGHi-BxI",
+            "minutes": "27",
+            "description": "27 min · taking Swift Testing further: organising suites, parameterised tests to cover more cases, and other built-in features (WWDC24 session). From 2024",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Performance with Instruments",
+        "videos": [
+          {
+            "channel_name": "Apple Developer",
+            "name": "WWDC25: Optimize SwiftUI performance with Instruments",
+            "channel_link": "https://www.youtube.com/@AppleDeveloper",
+            "link": "https://www.youtube.com/watch?v=3b1ecu-Jobk",
+            "minutes": "36",
+            "description": "36 min · the new SwiftUI instrument: how SwiftUI updates views, how data changes cause updates, and finding long or unnecessary updates (WWDC25 session). From 2025",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "TestFlight & the App Store",
+        "videos": [
+          {
+            "channel_name": "Noah Does Coding",
+            "name": "TestFlight & Xcode: Upload, Distribute, and Beta Test Your iOS App",
+            "channel_link": "https://www.youtube.com/@NoahDoesCoding",
+            "link": "https://www.youtube.com/watch?v=x0d8Jx3HvdI",
+            "minutes": "8",
+            "description": "8 min · setting up TestFlight with App Store Connect and Xcode: uploading a build and inviting testers. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Noah Does Coding",
+            "name": "App Store Submission Guide (2025): Publish Your iOS App to the Store",
+            "channel_link": "https://www.youtube.com/@NoahDoesCoding",
+            "link": "https://www.youtube.com/watch?v=Qgq6jsRtfbA",
+            "minutes": "20",
+            "description": "20 min · every step of submitting an app to the App Store with Xcode and App Store Connect, from the listing and screenshots to review. From 2025",
+            "type": "video"
+          }
+        ]
+      }
+    ]
+  },
+  "6": {
+    "name": "UIKit & Full Projects",
+    "sections": [
+      {
+        "name": "UIKit",
+        "videos": [
+          {
+            "channel_name": "freeCodeCamp.org",
+            "name": "iOS Development Course - Use Swift 5 and UIKit to Build a Netflix Clone",
+            "channel_link": "https://www.youtube.com/@freecodecamp",
+            "link": "https://www.youtube.com/watch?v=KCgYDCKqato",
+            "minutes": "312",
+            "description": "5h 12m · iOS with UIKit and Xcode by building a Netflix clone: programmatic layout, table and collection views, calling an API, and the MVVM pattern. From 2022",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Full Projects: Build & Ship Complete Apps",
+        "videos": [
+          {
+            "channel_name": "Paul Hudson",
+            "name": "Create your first app with SwiftUI and SwiftData",
+            "channel_link": "https://www.youtube.com/@twostraws",
+            "link": "https://www.youtube.com/watch?v=n4SCMC25BxY",
+            "minutes": "140",
+            "description": "2h 20m · a live stream building a complete SwiftUI and SwiftData project from scratch. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Noah Does Coding",
+            "name": "SwiftUI Full Course 2026 — Build & Ship a Real iOS App (iOS 26)",
+            "channel_link": "https://www.youtube.com/@NoahDoesCoding",
+            "link": "https://www.youtube.com/watch?v=iitYctFf6BE",
+            "minutes": "228",
+            "description": "3h 48m · building and shipping a real iOS 26 app chapter by chapter: MVVM with the @Observable macro and where state belongs, SwiftData end to end, and getting it onto the App Store. From 2026",
+            "type": "video"
+          }
+        ]
+      }
+    ]
+  }
+}

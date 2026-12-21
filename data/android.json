@@ -1,0 +1,590 @@
+{
+  "1": {
+    "name": "Kotlin",
+    "sections": [
+      {
+        "name": "Kotlin Basics",
+        "videos": [
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "Full 2025 Kotlin Crash Course For Beginners",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=dzUc9vrsldM",
+            "minutes": "192",
+            "description": "3h 12m · everything needed to start writing real software in Kotlin: variables and types, control flow, functions, null safety, collections, classes and objects, written in IntelliJ. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "All Classes In Kotlin Explained",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=xAslJ-f9PWs",
+            "minutes": "35",
+            "description": "35 min · every kind of class in Kotlin: normal, data, object and data object, enum, sealed, abstract, open, inner and nested, value classes, and when to use each. From 2025",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Coroutines",
+        "videos": [
+          {
+            "channel_name": "Dave Leeds",
+            "name": "Kotlin Coroutines, videos 1–8: coroutines, scopes and race conditions",
+            "channel_link": "https://www.youtube.com/@typealias",
+            "link": "https://www.youtube.com/watch?v=e7tKQDJsTGs&list=PLWrj8esSzGuUPygsje2i5cQ8WslI7FbdZ&index=1",
+            "minutes": "85",
+            "description": "playlist · 8 videos · 1h 25m · videos 1–8 of the playlist, watched in order: concurrency with coroutines, what makes a coroutine, coroutines on a single thread, debugging tools, gotchas, preventing race conditions, and why coroutines need a scope and how to get the right one. From 2024–2026",
+            "type": "playlist"
+          }
+        ]
+      },
+      {
+        "name": "Flows",
+        "videos": [
+          {
+            "channel_name": "Dave Leeds",
+            "name": "Kotlin Coroutines, videos 9–12: the Flow API",
+            "channel_link": "https://www.youtube.com/@typealias",
+            "link": "https://www.youtube.com/watch?v=6dOXCV_8nEI&list=PLWrj8esSzGuUPygsje2i5cQ8WslI7FbdZ&index=9",
+            "minutes": "33",
+            "description": "playlist · 4 videos · 33 min · videos 9–12 of the playlist, watched in order: the Flow API, flow operators that collections can't do, context preservation and flows that use many coroutines, and putting flows together. From 2025–2026",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "Flow Basics - The Ultimate Guide to Kotlin Flows (Part 1)",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=ZX8VsqNO_Ss",
+            "minutes": "17",
+            "description": "17 min · what a flow is, building and collecting one, and using flows in an Android app. From 2021",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "Hot Flows vs. Cold Flows In Kotlin - When to Use What?",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=M8YtV47kaqA",
+            "minutes": "15",
+            "description": "15 min · the difference between cold flows that start for each collector and hot flows that run on their own, and when to use each. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "StateFlow vs. Flow vs. SharedFlow vs. LiveData... When to Use What?!",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=6Jc6-INantQ",
+            "minutes": "18",
+            "description": "18 min · the observable types on Android compared, and which to use for state, for one-off events and for streams. From 2021",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "5 Anti-Patterns With Coroutines & Flows You MUST Avoid!",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=JyBq76N4Zc4",
+            "minutes": "25",
+            "description": "25 min · five common mistakes with coroutines and flows, why they cause bugs, and what to write instead. From 2025",
+            "type": "video"
+          }
+        ]
+      }
+    ]
+  },
+  "2": {
+    "name": "Jetpack Compose",
+    "sections": [
+      {
+        "name": "Compose Basics",
+        "videos": [
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "The Jetpack Compose Beginner Crash Course",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=6_wK_Ud8--0",
+            "minutes": "48",
+            "description": "48 min · Jetpack Compose from the very start: composables, layouts with rows, columns and boxes, modifiers, state, lists and building basic UI. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Android Developers",
+            "name": "Jetpack Compose basics | Workshop",
+            "channel_link": "https://www.youtube.com/@AndroidDevelopers",
+            "link": "https://www.youtube.com/watch?v=qvDo0SKR8-k",
+            "minutes": "40",
+            "description": "40 min · an Android Developers workshop building a first app with Compose: composables, layouts, state, lists, theming and animation. From 2021",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Layouts & Modifiers",
+        "videos": [
+          {
+            "channel_name": "Android Developers",
+            "name": "Compose Layouts and Modifiers, videos 1–5",
+            "channel_link": "https://www.youtube.com/@AndroidDevelopers",
+            "link": "https://www.youtube.com/watch?v=LjeHsvPIdpY&list=PLWz5rJ2EKKc94tpHND8pW8Qt8ZfT1a4cq&index=1",
+            "minutes": "46",
+            "description": "playlist · 5 videos · 46 min · videos 1–5 of the playlist, watched in order: Android Developers' series on Compose layouts: the fundamentals of layouts and modifiers, the three phases that turn data into UI, constraints and why modifier order matters, and advanced layout concepts. From 2023",
+            "type": "playlist"
+          }
+        ]
+      },
+      {
+        "name": "State & Side Effects",
+        "videos": [
+          {
+            "channel_name": "Android Developers",
+            "name": "State in Jetpack Compose",
+            "channel_link": "https://www.youtube.com/@AndroidDevelopers",
+            "link": "https://www.youtube.com/watch?v=PMMY23F0CFg",
+            "minutes": "44",
+            "description": "44 min · the core ideas of state in Compose, by building a wellness app: how state drives what is shown, remember and recomposition, state hoisting, and state in ViewModels. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "Full Guide to Jetpack Compose Effect Handlers",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=gxWcfz3V2QE",
+            "minutes": "25",
+            "description": "25 min · running side effects safely from composables: LaunchedEffect, rememberCoroutineScope, DisposableEffect, SideEffect, produceState, derivedStateOf and snapshotFlow. From 2022",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Navigation, Theming & Screen Sizes",
+        "videos": [
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "Type-Safe Navigation with the OFFICIAL Compose Navigation Library",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=AIC_OFQ1r3k",
+            "minutes": "10",
+            "description": "10 min · navigating between screens with serializable routes instead of strings, and passing arguments safely. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "Full Guide to Nested Navigation Graphs in Jetpack Compose",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=FIEnIBq7Ups",
+            "minutes": "12",
+            "description": "12 min · grouping screens into nested navigation graphs, such as an auth flow, and sharing a ViewModel within a graph. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "Navigation3 Basics (NavDisplay, Arguments, ViewModels)",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=G_e9XL5tI6U",
+            "minutes": "41",
+            "description": "41 min · the new Navigation 3 library: a two-screen list and detail setup with NavDisplay, passing arguments, and ViewModels scoped to screens. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "Clean Theming in Compose (You're Doing It Wrong!)",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=S61mXlMQkLY",
+            "minutes": "11",
+            "description": "11 min · extending the Material theme beyond colours, shapes and type with your own values, such as spacing, through composition locals. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "How to Support All Screen Sizes in Jetpack Compose",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=HmXgVBys7BU",
+            "minutes": "12",
+            "description": "12 min · building layouts that adapt to phones, tablets and other screen sizes. From 2022",
+            "type": "video"
+          }
+        ]
+      }
+    ]
+  },
+  "3": {
+    "name": "Android Fundamentals",
+    "sections": [
+      {
+        "name": "Activities, Context & Resources",
+        "videos": [
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "Activities & the Activity Lifecycle - Android Basics 2023",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=SJw3Nu_h8kk",
+            "minutes": "13",
+            "description": "13 min · what an activity is and how its lifecycle works, from onCreate to onDestroy. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "What is the Context? - Android Basics 2023",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=YdnM2ZvrIFM",
+            "minutes": "11",
+            "description": "11 min · what the Context is in Android, the different kinds and how long each lives. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "Resources & Qualifiers - Android Basics 2023",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=vj1ZdUfPlJM",
+            "minutes": "16",
+            "description": "16 min · accessing resources such as images, strings and colours, and qualifiers that pick different ones for language, screen or dark mode. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "Tasks, Back Stack & Launch Modes - Android Basics 2023",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=Z0AzoFOiH9c",
+            "minutes": "7",
+            "description": "7 min · what the back stack is, how tasks work, and the launch modes that change them. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "ViewModels & Configuration Changes - Android Basics 2023",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=9sqvBydNJSg",
+            "minutes": "19",
+            "description": "19 min · what a ViewModel is, why it survives configuration changes such as rotation, and why that gives it a special place on Android. From 2023",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Intents, Broadcasts & Content Providers",
+        "videos": [
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "Intents & Intent Filters - Android Basics 2023",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=2hIY1xuImuQ",
+            "minutes": "26",
+            "description": "26 min · explicit and implicit intents for starting activities and other apps, and intent filters for receiving them. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "Broadcasts & Broadcast Receivers - Android Basics 2023",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=HDVyFsFUuVg",
+            "minutes": "12",
+            "description": "12 min · what broadcasts are and how to receive and send them. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "Content Providers - Android Basics 2023",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=IVHZpTyVOxU",
+            "minutes": "23",
+            "description": "23 min · what content providers are and how to use one to query data from other apps, such as the images on the device. From 2023",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Permissions, Notifications & Background Work",
+        "videos": [
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "The ULTIMATE Permission Handling Guide (Showing rationale + Permanently Declined)",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=D3JCtaK8LSU",
+            "minutes": "34",
+            "description": "34 min · a permission-handling system in Compose that asks for runtime permissions, explains why when needed, and handles permissions that were permanently declined. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "Local Notifications in Android - The Full Guide",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=LP623htmWcI",
+            "minutes": "27",
+            "description": "27 min · showing notifications while the app isn't open: notification channels, building and showing a notification, and handling taps and actions. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "Foreground Services - Android Basics 2023",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=YZL-_XJSClc",
+            "minutes": "22",
+            "description": "22 min · services and foreground services, what they are for and how to start one with its required notification. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "WorkManager - Android Basics 2023",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=A2JetouoNSc",
+            "minutes": "34",
+            "description": "34 min · running long tasks reliably with WorkManager, through a real-life example. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "All 4 Types of Background Work On Android Explained",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=gI7cvPVWZ7w",
+            "minutes": "16",
+            "description": "16 min · the APIs for background work — WorkManager, AlarmManager, services and coroutines — what each is good at and which to pick. From 2026",
+            "type": "video"
+          }
+        ]
+      }
+    ]
+  },
+  "4": {
+    "name": "App Architecture",
+    "sections": [
+      {
+        "name": "App Layers, MVVM & MVI",
+        "videos": [
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "The Ultimate Beginner's Roadmap to Android App Architecture",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=-QExSMcBvOg",
+            "minutes": "15",
+            "description": "15 min · the architecture Philipp Lackner recommends to beginners, and the order in which to learn its parts. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "Android Developers",
+            "name": "Architecture - MAD Skills, videos 1–7",
+            "channel_link": "https://www.youtube.com/@AndroidDevelopers",
+            "link": "https://www.youtube.com/watch?v=TPWmfJq16rA&list=PLWz5rJ2EKKc8GZWCbUm3tBXKeqIi3rcVX&index=1",
+            "minutes": "46",
+            "description": "playlist · 7 videos · 46 min · videos 1–7 of the playlist, watched in order: Android Developers' guide to recommended app architecture: the data layer, the UI layer, handling UI events, the optional domain layer, organising modules, and entities. From 2022",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "MVVM vs. MVI - Understand the Difference Once and for All",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=b2z1jvD4VMQ",
+            "minutes": "19",
+            "description": "19 min · the difference between the MVVM and MVI patterns for presentation logic, and when MVI's single state and actions help. From 2024",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "Should You Use Compose State or StateFlow in Your ViewModels?",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=T8vApYJlW8o",
+            "minutes": "14",
+            "description": "14 min · holding UI state in a ViewModel with Compose state against StateFlow, and the trade-offs of each. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "The Ultimate Package Structure Guide for Android Developers",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=ek682t-z2gQ",
+            "minutes": "12",
+            "description": "12 min · organising an app's packages by feature and by layer as it grows. From 2024",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Dependency Injection",
+        "videos": [
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "Dependency Injection in a Nutshell",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=yunF2PgJlHU",
+            "minutes": "3",
+            "description": "3 min · what dependency injection is, in three minutes. From 2020",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "The Ultimate Dagger-Hilt Guide (Dependency Injection)",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=bbMsuI2p1DQ",
+            "minutes": "35",
+            "description": "35 min · applying dependency injection in an Android app with Dagger-Hilt: modules, scopes, injecting into ViewModels. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "The Ultimate Guide to Koin (Dependency Injection with Kotlin)",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=EathumJlWh8",
+            "minutes": "30",
+            "description": "30 min · dependency injection in Kotlin with the Koin library: modules, single and factory definitions, and injecting into ViewModels. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "Dagger-Hilt vs. Koin vs. Manual Dependency Injection - Pick THIS",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=_qb87PN7jlI",
+            "minutes": "21",
+            "description": "21 min · the common ways to do dependency injection on Android compared, with the pros and cons of each and a recommendation. From 2025",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Clean Architecture in Practice",
+        "videos": [
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "How to Make a Clean Architecture Cryptocurrency App (MVVM, Use Cases, Compose)",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=EF33KmyprEQ",
+            "minutes": "90",
+            "description": "1h 30m · building a clean architecture app from scratch with Jetpack Compose: data, domain and presentation layers, use cases, repositories, Retrofit and Hilt. From 2021",
+            "type": "video"
+          }
+        ]
+      }
+    ]
+  },
+  "5": {
+    "name": "Data & Networking",
+    "sections": [
+      {
+        "name": "Room & DataStore",
+        "videos": [
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "The FULL Beginner Guide for Room in Android | Local Database Tutorial",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=bOd3wO0uFr8",
+            "minutes": "47",
+            "description": "47 min · the ins and outs of Room, Android's local database library: entities, DAOs, the database, queries returning flows, and wiring it to the UI. From 2023",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "The ULTIMATE Guide to Room Migration in Android",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=hrJZIF7qSSw",
+            "minutes": "33",
+            "description": "33 min · giving Room a migration when the schema changes so existing data is kept, with automatic and manual migrations. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "Android Developers",
+            "name": "DataStore - MAD Skills, videos 2–6",
+            "channel_link": "https://www.youtube.com/@AndroidDevelopers",
+            "link": "https://www.youtube.com/watch?v=mdQjuZbLv9Y&list=PLWz5rJ2EKKc8to3Ere-ePuco69yBUmQ9C&index=2",
+            "minutes": "46",
+            "description": "playlist · 5 videos · 46 min · videos 2–6 of the playlist, watched in order: Jetpack DataStore, the replacement for SharedPreferences: an introduction, Preferences DataStore, Proto DataStore, and best practices in two parts. From 2022",
+            "type": "playlist"
+          }
+        ]
+      },
+      {
+        "name": "HTTP with Retrofit",
+        "videos": [
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "The Ultimate Retrofit Crash Course",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=t6Sql3WMAnk",
+            "minutes": "35",
+            "description": "35 min · making HTTP requests on Android with Retrofit: defining an API interface, converters, GET and POST requests, and handling errors. From 2021",
+            "type": "video"
+          }
+        ]
+      }
+    ]
+  },
+  "6": {
+    "name": "Testing, Performance & Release",
+    "sections": [
+      {
+        "name": "Testing",
+        "videos": [
+          {
+            "channel_name": "Android Developers",
+            "name": "Android Testing Strategies",
+            "channel_link": "https://www.youtube.com/@AndroidDevelopers",
+            "link": "https://www.youtube.com/watch?v=qeFWCYc7u3E",
+            "minutes": "8",
+            "description": "8 min · a testing strategy that scales: the testing pyramid, managing test load and device configurations, and tools such as Robolectric. From 2025",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "The Ultimate Guide to Android Testing (Unit Tests, UI Tests, End-to-End Tests)",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=nDCCwyS0_MQ",
+            "minutes": "70",
+            "description": "1h 10m · testing a clean architecture app: unit tests, integrated UI tests and end-to-end tests. From 2021",
+            "type": "video"
+          },
+          {
+            "channel_name": "Android Developers",
+            "name": "Write your first Compose UI test",
+            "channel_link": "https://www.youtube.com/@AndroidDevelopers",
+            "link": "https://www.youtube.com/watch?v=JyUJZvJ-OV8",
+            "minutes": "7",
+            "description": "7 min · writing a first Compose UI test: finders, assertions, actions and matchers, and a look at the semantics tree. From 2022",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Performance & App Size",
+        "videos": [
+          {
+            "channel_name": "Android Developers",
+            "name": "Performance - MAD Skills, videos 1–5",
+            "channel_link": "https://www.youtube.com/@AndroidDevelopers",
+            "link": "https://www.youtube.com/watch?v=6R0jrJp1Uwg&list=PLWz5rJ2EKKc9T9fxvsrbzg_mflg2EYLZk&index=1",
+            "minutes": "48",
+            "description": "playlist · 5 videos · 48 min · videos 1–5 of the playlist, watched in order: Android Developers on app performance: the metrics that matter, inspecting performance with the profiler and tracing, Baseline Profiles, and monitoring performance in production. From 2022",
+            "type": "playlist"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "I Bet You DON'T Know These 3 Performance Optimizations for your Jetpack Compose UI",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=EVVFhyuVV5g",
+            "minutes": "22",
+            "description": "22 min · three ways to make a Compose UI run more smoothly by cutting unneeded recompositions. From 2022",
+            "type": "video"
+          },
+          {
+            "channel_name": "Philipp Lackner",
+            "name": "Shrink, Optimize and Secure Your App With R8 & ProGuard - Full Guide",
+            "channel_link": "https://www.youtube.com/@PhilippLackner",
+            "link": "https://www.youtube.com/watch?v=bgpyuuzMlo0",
+            "minutes": "18",
+            "description": "18 min · preparing a release build with R8: shrinking code, optimising, obfuscating, and writing keep rules. From 2021",
+            "type": "video"
+          }
+        ]
+      },
+      {
+        "name": "Publishing on Google Play",
+        "videos": [
+          {
+            "channel_name": "Code with Beto",
+            "name": "How to Publish Your App to the Play Store (Step by Step, 2026)",
+            "channel_link": "https://www.youtube.com/@codewithbeto",
+            "link": "https://www.youtube.com/watch?v=wcexBIANCCk",
+            "minutes": "25",
+            "description": "25 min · publishing an Android app on Google Play step by step, from signing a build to testing tracks, store assets, policy forms and the production release. From 2026",
+            "type": "video"
+          }
+        ]
+      }
+    ]
+  }
+}
